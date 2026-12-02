@@ -502,6 +502,7 @@ article.post pre code { background: transparent; padding: 0; border-radius: 0; }
 /* Images */
 article.post img { max-width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 10px; display: block; margin: 32px auto; background: var(--tint); }
 article.post video { display: block; width: 100%; max-width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 10px; margin: 32px auto; background: #000; }
+article.post iframe.yt { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 1px solid var(--rule); border-radius: 10px; margin: 32px auto; background: #000; }
 /* A video as the first content acts like a header image: hug the title,
    drop the header divider */
 article.post > header:has(+ video)::after { background: transparent; height: 0; margin: 14px 0 0; }
