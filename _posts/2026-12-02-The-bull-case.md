@@ -119,7 +119,7 @@ We're reaching a fascinating moment, one that is full of potential. Once, we had
 
 And similarly in this historic moment, for the first time in a while, I'm seeing many people feeling some real discomfort with where things are headed. Some real (not confected) societal tension has returned. And if history has shown us anything, this tension can act as a catalyst for great art.
 
-Simply take a look at the sheer quality of today's memes. They're rapid. And they look like they have a full Hollywood production budget. [Success Kid](https://knowyourmeme.com/memes/success-kid-i-hate-sandcastles) feels like a quaint relic these days. 
+Simply take a look at the [sheer quality of today's memes](https://www.youtube.com/watch?v=-KpG0FGDGIk). They're rapid. And they look like they have a full Hollywood production budget. [Success Kid](https://knowyourmeme.com/memes/success-kid-i-hate-sandcastles) feels like a quaint relic these days. 
 
 We're making things for others to enjoy again. And with AI behind us, we're making lots of these things. They're being built and spreading at the speed of memes.
 
