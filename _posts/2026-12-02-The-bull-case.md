@@ -14,7 +14,7 @@ image: /assets/images/posts/the-bull-case-header.jpg
 
 Now and then, every doomer has to cheer up (just a little) and explore the silver linings. It seems like a rule of the universe. Let's call it [Eeyore](https://en.wikipedia.org/wiki/Eeyore)'s Law. 
 
-Back in September, amid the perfunctory AI-hysteria posts, there was a very interesting moment that passed many of us by.
+Back in September, amid the perfunctory [AI-hysteria posts](https://scottaaronson.blog/?p=10379), there was a very interesting moment that passed many of us by.
 
 DHH (as he's known), the creator of [Ruby on Rails](https://rubyonrails.org/), gave his [opening keynote at the Rails World 2026 conference](https://www.youtube.com/watch?v=vDjW_dRyKXY). He is known as a bit of an outlier figure; comfortable with expressing difficult truths or addressing the elephant in the room, even if that means making others uncomfortable.
 
