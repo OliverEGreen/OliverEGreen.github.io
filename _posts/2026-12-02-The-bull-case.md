@@ -5,6 +5,7 @@ post_id: 20
 permalink: /posts/20/the-bull-case/
 kind: non-technical
 temperature: 0.5
+tagline: "All work and no play makes Jack a dull boy"
 unfinished: true
 image: /assets/images/posts/the-bull-case-header.jpg
 ---
