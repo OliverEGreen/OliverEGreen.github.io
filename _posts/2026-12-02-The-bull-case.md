@@ -97,7 +97,7 @@ As of 2026, vibe coding has truly taken off. The barriers to entry are now lower
 
 Wait, what is this... peculiar feeling — like the opposite of dread?
 
-There were a few moments in the early days when the Internet's conceptual box was broken wide open for me. I encountered websites, like [Tokyoplastic](https://web.archive.org/web/20050602001136/http://www.tokyoplastic.com/), which didn't so much feel designed as *directed*. I was encountering someone with a wild and unruly vision. Websites didn't have to be all menus and hyperlinks; they could be whatever we wanted them to be.
+There were a few moments in the early days when the Internet's conceptual box was broken wide open for me. I encountered websites, like [Tokyoplastic](https://www.youtube.com/watch?v=QlHenky_zaU), which didn't so much feel designed as *directed*. I was encountering someone with a wild and unruly vision. Websites didn't have to be all menus and hyperlinks; they could be whatever we wanted them to be.
 
 That was 2005. But lately, this has started happening again:
 
