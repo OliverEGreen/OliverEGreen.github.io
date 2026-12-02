@@ -6,7 +6,6 @@ permalink: /posts/20/the-bull-case/
 kind: non-technical
 temperature: 0.5
 tagline: "All work and no play makes Jack a dull boy"
-unfinished: true
 image: /assets/images/posts/the-bull-case-header.jpg
 ---
 
@@ -75,7 +74,7 @@ Perhaps too good to last.
 
 Flash *was* powerful, but it also lived as a local plugin that had constant security issues and required regular annoying updates. It was a very leaky execution surface. Steve Jobs, another outspoken renegade, effectively killed off Flash in [one of his final proclamations](https://web.archive.org/web/20100502021750/http://www.apple.com/hotnews/thoughts-on-flash/) (just before dying himself — we'll call that a draw). 
 
-RIP in Peace, Flash.
+[RIP in Peace](https://knowyourmeme.com/memes/rip-in-peace), Flash.
 
 The problem is, the technology that replaced Flash just wasn't expressive enough, and it was hard to use properly. Around 2015, changes to the web saw a [Cambrian Explosion of JavaScript frameworks](https://hackernoon.com/how-it-feels-to-learn-javascript-in-2016-d3a717dd577f) being rapidly developed. Like a cartoon dust-cloud fight, it took several years for the dust to settle on the new shape of the web.
 
