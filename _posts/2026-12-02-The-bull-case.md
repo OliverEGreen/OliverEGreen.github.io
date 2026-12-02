@@ -11,7 +11,7 @@ image: /assets/images/posts/the-bull-case-header.jpg
 
 ![E. H. Shepard's Christopher Robin striding out with a fishing net, Pooh and Piglet following hand in hand, while Eeyore grazes alone]({{ '/assets/images/posts/the-bull-case-header.jpg' | relative_url }})
 
-Now and then, every doomer has to cheer up (just a little) and explore the silver linings. It seems like a rule of the universe. Let's call it Eeyore's Law. 
+Now and then, every doomer has to cheer up (just a little) and explore the silver linings. It seems like a rule of the universe. Let's call it [Eeyore](https://en.wikipedia.org/wiki/Eeyore)'s Law. 
 
 Back in September, amid the perfunctory AI-hysteria posts, there was a very interesting moment that passed many of us by.
 
