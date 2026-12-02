@@ -5,6 +5,7 @@
 
   var places = [
     ['Balls Pond Road', 51.5468, -0.0810],
+    ['Belfast', 54.5973, -5.9301],
     ['Chorlton-cum-Hardy', 53.4419, -2.2766],
     ['Clitheroe', 53.8711, -2.3916],
     ['Cockermouth', 54.6613, -3.3626],
