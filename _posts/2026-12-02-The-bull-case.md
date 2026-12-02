@@ -11,41 +11,45 @@ image: /assets/images/posts/the-bull-case-header.jpg
 
 ![E. H. Shepard's Christopher Robin striding out with a fishing net, Pooh and Piglet following hand in hand, while Eeyore grazes alone]({{ '/assets/images/posts/the-bull-case-header.jpg' | relative_url }})
 
-Now and then, every doomer has to cheer up (just a little) and explore the silver linings. It seems like a rule of the universe. Let's call it [Eeyore](https://en.wikipedia.org/wiki/Eeyore)'s Law. 
+Now and then, every doomer has to cheer up (just a little) and explore the silver linings. It feels like some rule of the universe, so let's name it [Eeyore](https://en.wikipedia.org/wiki/Eeyore)'s Law. 
 
-Back in September, amid the perfunctory [AI-hysteria posts](https://scottaaronson.blog/?p=10379), there was a very interesting moment that passed many of us by.
+Back in September, amid the perfunctory [AI-hysteria posts](https://scottaaronson.blog/?p=10379), there was an interesting moment that passed many of us by.
 
-DHH (as he's known), the creator of [Ruby on Rails](https://rubyonrails.org/), gave his [opening keynote at the Rails World 2026 conference](https://www.youtube.com/watch?v=vDjW_dRyKXY). He is known as a bit of an outlier figure; comfortable with expressing difficult truths or addressing the elephant in the room, even if that means making others uncomfortable.
+DHH (as he's known), the creator of [Ruby on Rails](https://rubyonrails.org/), gave his [opening keynote at the Rails World 2026 conference](https://www.youtube.com/watch?v=vDjW_dRyKXY). He's a bit of an outlier figure; happy to express difficult truths or address the elephant in the room, even if that means making others a little uncomfortable.
 
 <iframe class="yt" src="https://www.youtube-nocookie.com/embed/vDjW_dRyKXY" title="Rails World 2026 Opening Keynote — DHH" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-His [famous memo to employees at Basecamp](https://world.hey.com/dhh/basecamp-s-new-etiquette-regarding-societal-politics-at-work-b44bef69) was a pivotal turning point in Silicon Valley. Essentially: *we're here to work, stop bringing your politics to our office*. This message ruffled more than a few feathers and he was fine with the pushback. Over the years, his leadership has been repeatedly fearless.
+I first heard of DHH after his [famous memo to employees at Basecamp](https://world.hey.com/dhh/basecamp-s-new-etiquette-regarding-societal-politics-at-work-b44bef69). This was something of a pivotal moment in Silicon Valley culture. Software employee activism was nearing its peak. 
 
-And so now, in the midst of widespread anxiety regarding our future, he gave a speech full of a rare, inspiring and radical optimism for humans in the future of tech. 
+His response? Essentially he said: *we're here to work, stop bringing your politics to our office. Keep that to your spare time*. This message ruffled more than a few feathers and he was fine with the pushback — nearly a third, 20 of their 58 employees, left in protest. 
 
-His was the message we'd been crying out for. Now, more than ever, we needed a saviour, and so this keynote really resonated with me. DHH delivers a message of hope — yes, also major change on the horizon — but reasons to hope that seem credible. Not just "cope" and not naive.
+Over the years, his leadership has been unusually fearless. And now, in the midst of widespread anxiety regarding our future, DHH returned to deliver a speech full of a rare, inspiring and radical optimism for humans in the face of future technology.
 
-Furthermore, he wasn't peddling the same tired prophecy of techno-utopia we've been hearing about since the 1960s. Sure, I think there's some value to the idea and a chance that it will come to pass... but utopia (like the vision of angels playing harps on clouds in heaven) can ring a little boring and... stale?
+The gist of it was: *now is not the time to roll over and play dead. We're finally automating a lot of the clerical work and unleashing you to create cool things like never before. It will be weird and uncomfortable for a while. That's fine. Don't mourn the past, but embrace the future and build cool shit now!*
+
+DHH delivers a message of hope — yes, also major change on the horizon — but reasons to hope that seem credible. Not "cope". No naïve platitudes.
+
+Furthermore, he wasn't peddling the same tired prophecy of techno-utopia we've been hearing about since the 1960s. Sure, I think there's some value to the idea. And even a chance that it will come to pass. But utopia, like visions of angels sitting on clouds in heaven, can ring a little boring and... stale.
 
 Where is the **fun**. What becomes of the boisterous creatives??
 
 Harps aren't for everyone. 
 
-So in this post, I'd like to explore another side to things. Let's [drink the Kool-Aid](https://en.wikipedia.org/wiki/Drinking_the_Kool-Aid) together for a moment and explore the radically optimistic angle that takes us back to the Internet's earlier days (you know I love a history lesson).
+So in this post, I'd like to explore another side to things. Let's [drink the Kool-Aid](https://en.wikipedia.org/wiki/Drinking_the_Kool-Aid) together for a moment and explore the radically optimistic angle that takes us back to the Internet's earlier days (you know I love a history lesson!)
 
-Cheers!
+Bottoms up.
 
 ## The Internet — not just for agents
 
 DHH's pep talk gives us a bit of direction for how our tech sector may change in the years ahead. And it's had me thinking a lot about where onlineland is going. 
 
-Firstly — yes, I do believe the foretold Agentic Internet will come to pass. The purest form of many organisations will be a server and a wallet. Entirely automated away down to their bare essentials. It's true, agents will help us carry out many everyday tasks like inexhaustible personal assistants. Long live the [MCP](https://modelcontextprotocol.io/).
+Firstly — yes, I do believe the foretold [Agentic Internet](https://agenticinternet.com/) will come to pass. The purest form of many organisations will be a server and a wallet. Automated away down to their bare essentials. It's likely that agents will help us carry out many everyday tasks like inexhaustible personal assistants. [Long live the MCP](https://chrlschn.dev/blog/2026/03/mcp-is-dead-long-live-mcp/).
 
-Some have heralded this as the web's final form, and confidently predict that we won't need UI or UX. Instead, the web will slowly effervesce into an invisible layer that intelligently augments our lives in the abstract, so we can be outside paddling canoes or whatever.
+Some have heralded this as the web's final form, and confidently predict that we won't need UI or UX anymore. Instead, our Internet will slowly effervesce into an invisible layer that intelligently augments our lives in the abstract. So we can be outside paddling canoes. Or whatever.
 
-Not so fast.
+But not so fast.
 
-To some it will be obvious, but the Internet has never just been a place to get work done, book flights or enjoy a spot of online shopping (although these same hackneyed use cases are what [every tech demo](https://www.forrester.com/blogs/rabbits-r1-personal-ai-device-pad-exciting-technology-with-an-underwhelming-experience/) tries to get us excited about. Oh yay, finally I can book a flight. Woo...)
+To some, it will be obvious, but the Internet has never just been a place to get work done, book flights or enjoy a spot of online shopping (although these same hackneyed use cases are what [every tech demo](https://www.forrester.com/blogs/rabbits-r1-personal-ai-device-pad-exciting-technology-with-an-underwhelming-experience/) tries to get us excited about. Oh yay, finally I can book a flight. Woo...)
 
 Those people who think the Internet was all about productivity are the same gawping fools who equate public space with malls and shopping. It's dumb. It's a reductive form of shorthand thinking, and it's devoid of imagination. 
 
