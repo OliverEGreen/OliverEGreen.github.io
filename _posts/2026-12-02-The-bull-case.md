@@ -112,10 +112,11 @@ That was 2005. But lately, this has started happening again:
 As for my own work: 
 
 * I built out a [full UI system and font](/fun/ready/) based on the work of [Dieter Rams](https://www.vitsoe.com/gb/about/good-design), purely for fun. I wanted to capture the minimal, restrained yet tactile language his products pioneered. Because why not?
+
+  ![Specimens of Ready and Ready Condensed, my Dieter Rams-inspired font, in Light, Book, Regular and Medium]({{ '/assets/images/posts/bull-case-ready-font.jpg' | relative_url }})
+
 * I made a fully-functioning floating 3D user interface for a marketing website, just because I wanted to make it feel *more alive*.
 * I hand-coded and trained a [range of LLMs](/posts/5/llms-part-1-building-word2vec/) (with no help from external libraries) in order to learn how their internals worked. Just curiosity.
-
-![Ready UI: schedule controls with a segmented picker, toggles, checkboxes, a slider and a stepper in warm greys with orange accents]({{ '/fun/ready/assets/shots/controls-desktop.webp' | relative_url }})
 
 Every week I encounter innumerable fun little side projects, suddenly sprouting up everywhere like mushrooms. 
 
