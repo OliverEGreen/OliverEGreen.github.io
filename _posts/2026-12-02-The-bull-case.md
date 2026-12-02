@@ -80,7 +80,7 @@ The problem is, the technology that replaced Flash just wasn't expressive enough
 
 We were mobile-first now, and SPAs emerged. These complex and heavy beasts stifled innovation for a full decade or so. They were hard enough to use competently, and changing so often that we were all preoccupied with simply making functioning web tech.
 
-Around this time, and to everyone's dismay, the [professional party poopers](https://www.compliant.capital/) (lawyers, lobbyists, politicians) had begun to show up and did their best to ruin what was left of the web (cookie banners).
+Around this time, and to everyone's dismay, the [professional party poopers](https://www.compliant.capital/) (lawyers, lobbyists, politicians) had begun to show up and did their best to ruin what was left of the web.
 
 In short, the Internet became a bit shit, a semi-unusable attention-stealing data-mining state-level surveillance machine from hell.
 
