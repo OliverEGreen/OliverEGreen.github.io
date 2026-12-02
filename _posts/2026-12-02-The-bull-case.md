@@ -27,7 +27,7 @@ Over the years, his leadership has been unusually fearless. And now, in the mids
 
 The gist of it was: *now is not the time to roll over and play dead. We're finally automating a lot of the clerical work and unleashing you to create cool things like never before. It will be weird and uncomfortable for a while. That's fine. Don't mourn the past, but embrace the future and build cool shit now!*
 
-DHH delivers a message of hope — yes, also major change on the horizon — but reasons to hope that seem credible. Not "cope". No naïve platitudes.
+DHH delivers a message of hope — yes, also major change on the horizon — but reasons to hope that seem credible. Not "cope". No naïve platitudes. Just using bold creation to forge our own paths ahead.
 
 Furthermore, he wasn't peddling the same tired prophecy of techno-utopia we've been hearing about since the 1960s. Sure, I think there's some value to the idea. And even a chance that it will come to pass. But utopia, like visions of angels sitting on clouds in heaven, can ring a little boring and... stale.
 
