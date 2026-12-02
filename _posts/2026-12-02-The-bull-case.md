@@ -32,7 +32,7 @@ Where is the **fun**. What becomes of the boisterous creatives??
 
 Harps aren't for everyone. 
 
-So in this post, I'd like to explore another side to things. Let's drink the Kool-Aid together for a moment and explore the radically optimistic angle that takes us back to the Internet's earlier days (you know I love a history lesson).
+So in this post, I'd like to explore another side to things. Let's [drink the Kool-Aid](https://en.wikipedia.org/wiki/Drinking_the_Kool-Aid) together for a moment and explore the radically optimistic angle that takes us back to the Internet's earlier days (you know I love a history lesson).
 
 Cheers!
 
