@@ -64,7 +64,7 @@ And from this psychospace first emerged the Internet of yore. It was a very diff
 
 From this emerged something like a Golden Age of online creativity, much of it centred around platforms like [Newgrounds](https://www.newgrounds.com/). These were safe and fertile territories, not yet spoiled by commerciality. Places where people came together to showcase their creativity, have fun, shitpost and toy around with experimental ideas — purely for the joy of it. If you were there, you know this already.
 
-The very first memes emerged as semi-impenetrable, deeply geeky in-jokes ([all your base](https://knowyourmeme.com/memes/all-your-base-are-belong-to-us)). As participants, we learned to use Macromedia Flash (a powerfully expressive piece of software with a low barrier to entry) to create [online games](/fun/video-games/) and animated series ([Rick and Morty emerged from this](https://www.slashfilm.com/712582/how-justin-roiland-came-up-with-the-idea-for-rick-and-morty/)). And for many happy years, all was good.
+The very first memes emerged as semi-impenetrable, [deeply geeky in-jokes](https://knowyourmeme.com/memes/all-your-base-are-belong-to-us). As participants, we learned to use Macromedia Flash (a powerfully expressive piece of software with a low barrier to entry) to create [online games](/fun/video-games/) and [animated series](https://www.slashfilm.com/712582/how-justin-roiland-came-up-with-the-idea-for-rick-and-morty/). And for many happy years, all was good.
 
 <figure class="inset">
 <a href="{{ '/fun/video-games/' | relative_url }}"><img src="{{ '/assets/images/projects/flash-games.jpg' | relative_url }}" alt="Menu screen of The Ultimate Gamer Challenge, one of the Flash games I made with my brother as a teenager"></a>
