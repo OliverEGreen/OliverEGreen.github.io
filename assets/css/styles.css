@@ -516,6 +516,11 @@ main tr:last-child td { border-bottom: 0; }
 main th + th, main td + td { border-left: 1px solid var(--rule); }
 article.post figure { margin: 32px 0; }
 article.post figcaption { font-family: var(--sans); font-size: 13.5px; color: var(--ink-faint); margin-top: 10px; text-align: center; }
+/* In-prose figure: same 480px cap as inline images, optional link wrapper */
+article.post figure.inset > a, article.post figure.inset > img { display: block; max-width: min(100%, 480px); margin: 0 auto; }
+article.post figure.inset > a { background: none; text-decoration: none; }
+article.post figure.inset img { margin: 0 auto; transition: opacity .15s ease; }
+article.post figure.inset > a:hover img { opacity: .88; }
 article.post hr { border: 0; height: 1px; background: var(--rule); margin: 44px 0; }
 
 .post-nav { margin-top: 28px; }

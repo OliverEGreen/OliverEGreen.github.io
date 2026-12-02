@@ -66,7 +66,10 @@ From this emerged something like a Golden Age of online creativity, much of it c
 
 The very first memes emerged as semi-impenetrable, deeply geeky in-jokes ([all your base](https://knowyourmeme.com/memes/all-your-base-are-belong-to-us)). As participants, we learned to use Macromedia Flash (a powerfully expressive piece of software with a low barrier to entry) to create [online games](/fun/video-games/) and animated series ([Rick and Morty emerged from this](https://www.slashfilm.com/712582/how-justin-roiland-came-up-with-the-idea-for-rick-and-morty/)). And for many happy years, all was good.
 
-![Menu screen of The Ultimate Gamer Challenge, one of the Flash games I made with my brother as a teenager]({{ '/assets/images/projects/flash-games.jpg' | relative_url }})
+<figure class="inset">
+<a href="{{ '/fun/video-games/' | relative_url }}"><img src="{{ '/assets/images/projects/flash-games.jpg' | relative_url }}" alt="Menu screen of The Ultimate Gamer Challenge, one of the Flash games I made with my brother as a teenager"></a>
+<figcaption>My own Flash games from 2005–08</figcaption>
+</figure>
 
 Perhaps too good to last.
 
@@ -99,11 +102,12 @@ There were a few moments in the early days when the Internet's conceptual box wa
 That was 2005. But lately, this has started happening again:
 
 * [Felix Rieseberg](https://felixrieseberg.com/) — the personal website of a software engineer at Anthropic, built agentically. It's a rainy bedroom in East Berlin. And perhaps a cheeky nod to [Microsoft Bob](https://technologizer.com/2010/03/29/microsoft-bob/).
+
+  ![Felix Rieseberg's website: a rainy night-time bedroom desk with a CRT television, a lamp and a city skyline through the window]({{ '/assets/images/posts/bull-case-felix-rieseberg.jpg' | relative_url }})
+
 * [Psychoscript](https://psychoscript.com/) — ostensibly, a small advertising site for a new scripting language. Although to be honest I'm not quite sure (click the face!). When's the last time you didn't even know what a website was? I'm lost and I'm loving it!
 
-![Felix Rieseberg's website: a rainy night-time bedroom desk with a CRT television, a lamp and a city skyline through the window]({{ '/assets/images/posts/bull-case-felix-rieseberg.jpg' | relative_url }})
-
-![Psychoscript mid-trip: a melting purple-and-teal landscape under a moon-faced sun, a giant eyeball planet and a walking computer, all in the rain]({{ '/assets/images/posts/bull-case-psychoscript.jpg' | relative_url }})
+  ![Psychoscript mid-trip: a melting purple-and-teal landscape under a moon-faced sun, a giant eyeball planet and a walking computer, all in the rain]({{ '/assets/images/posts/bull-case-psychoscript.jpg' | relative_url }})
 
 As for my own work: 
 
@@ -111,7 +115,7 @@ As for my own work:
 * I made a fully-functioning floating 3D user interface for a marketing website, just because I wanted to make it feel *more alive*.
 * I hand-coded and trained a [range of LLMs](/posts/5/llms-part-1-building-word2vec/) (with no help from external libraries) in order to learn how their internals worked. Just curiosity.
 
-![Ready, my Dieter Rams-inspired design system and font]({{ '/fun/ready/assets/card.jpg' | relative_url }})
+![Ready UI: schedule controls with a segmented picker, toggles, checkboxes, a slider and a stepper in warm greys with orange accents]({{ '/fun/ready/assets/shots/controls-desktop.webp' | relative_url }})
 
 Every week I encounter innumerable fun little side projects, suddenly sprouting up everywhere like mushrooms. 
 
