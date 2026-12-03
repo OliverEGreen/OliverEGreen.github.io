@@ -16,58 +16,97 @@ image: /assets/images/projects/flash-games.jpg
 </figure>
 <p>As a teenager I built online Flash games with my brother—he wrote all the ActionScript, I handled creative vision, graphics and animation.</p>
 <p>We found an audience and ended up selling our games to several American and Canadian gaming companies—a hobby that quietly turned into a small business with full creative control.</p>
-<p>The ones I worked on, in order. You can still play them: click a title and it opens on Newgrounds, where it runs in your browser with nothing to install.</p>
+<p>Across three years and roughly twenty games—multiplayer leaderboards, antigravity simulations, robot opponents, upgrade systems—I picked up the rudiments of graphic design, animation and UI/UX. I still see gaming as the pinnacle of UX: it exists purely for its own joy.</p>
+<p>These are the ones I worked on, in order. You can still play them: each opens on Newgrounds, where it runs in your browser with nothing to install.</p>
 <ol>
-    <li><a href="https://www.newgrounds.com/portal/view/250687" target="_blank" rel="noopener">Fun Hats</a> (2005)</li>
-    <li><a href="https://www.newgrounds.com/portal/view/263565" target="_blank" rel="noopener">Gundomination</a> (2005)</li>
-    <li><a href="https://www.newgrounds.com/portal/view/310771" target="_blank" rel="noopener">Battle Pirates</a> (2006)</li>
-    <li><a href="https://www.newgrounds.com/portal/view/357910" target="_blank" rel="noopener">Santa in Hell</a> (2007)</li>
-    <li><a href="https://www.newgrounds.com/portal/view/370688" target="_blank" rel="noopener">Rocket Car</a> (2007)</li>
-    <li><a href="https://www.newgrounds.com/portal/view/458381" target="_blank" rel="noopener">Rocket Car 2</a> (2007)</li>
-    <li><a href="https://www.newgrounds.com/portal/view/412338" target="_blank" rel="noopener">Bomb Detonator</a> (2007)</li>
-    <li><a href="https://www.newgrounds.com/portal/view/469248" target="_blank" rel="noopener">The Ultimate Gamer Challenge</a> (2008)</li>
-    <li><a href="https://www.newgrounds.com/portal/view/526063" target="_blank" rel="noopener">Fruit Catcher</a> (2008). This one needs the Newgrounds Player app on Windows.</li>
-    <li><a href="https://www.newgrounds.com/portal/view/500497" target="_blank" rel="noopener">Hansjürgen von Eckleburt's Excellent Ice Cream Adventure</a> (2008)</li>
+    <li><a href="#fun-hats">Fun Hats</a> (2005)</li>
+    <li><a href="#gundomination">Gundomination</a> (2005)</li>
+    <li><a href="#battle-pirates">Battle Pirates</a> (2006)</li>
+    <li><a href="#santa-in-hell">Santa in Hell</a> (2007)</li>
+    <li><a href="#rocket-car">Rocket Car</a> (2007)</li>
+    <li><a href="#rocket-car-2">Rocket Car 2</a> (2007)</li>
+    <li><a href="#bomb-detonator">Bomb Detonator</a> (2007)</li>
+    <li><a href="#the-ultimate-gamer-challenge">The Ultimate Gamer Challenge</a> (2008)</li>
+    <li><a href="#fruit-catcher">Fruit Catcher</a> (2008)</li>
+    <li><a href="#ice-cream-adventure">Hansjürgen von Eckleburt's Excellent Ice Cream Adventure</a> (2008)</li>
 </ol>
+
+<h2 id="fun-hats">Fun Hats (2005)</h2>
+<p>The Wild West has been taken over by an evil corporation called Fun Hats, and it's your job to shoot your way through its cowboys.</p>
+<div class="project-pair">
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/fun-hats.jpg' | relative_url }}" alt="Fun Hats title screen: a wooden saloon wall with a hanging Fun Hats sign and bullet holes">
+    </figure>
+</div>
+<p><a href="https://www.newgrounds.com/portal/view/250687" target="_blank" rel="noopener">Play Fun Hats on Newgrounds</a>.</p>
+
+<h2 id="gundomination">Gundomination (2005)</h2>
+<p>After a long night in the pub, Heero is hammered and ready for violence: punch buildings, kick cars and swat aircraft across several levels.</p>
+<div class="project-pair">
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/gundomination.jpg' | relative_url }}" alt="Gundomination loading screen: a red heavy-metal logo over a black background">
+    </figure>
+</div>
+<p><a href="https://www.newgrounds.com/portal/view/263565" target="_blank" rel="noopener">Play Gundomination on Newgrounds</a>.</p>
+
+<h2 id="battle-pirates">Battle Pirates (2006)</h2>
+<p>An artillery game. Build a pirate crew and blast the enemy off the seven seas, against the computer or a friend. Four months of work.</p>
 <div class="project-pair">
     <figure>
         <img src="{{ '/assets/images/projects/flash-pirates.jpg' | relative_url }}" alt="Pirates: a gold-lettered menu screen with a galleon on the high seas">
-        <figcaption>Pirates</figcaption>
     </figure>
+</div>
+<p><a href="https://www.newgrounds.com/portal/view/310771" target="_blank" rel="noopener">Play Battle Pirates on Newgrounds</a>.</p>
+
+<h2 id="santa-in-hell">Santa in Hell (2007)</h2>
+<p>Three months of work, and a chance to experiment with graphical styles.</p>
+<div class="project-pair">
     <figure>
         <img src="{{ '/assets/images/projects/flash-santa.jpg' | relative_url }}" alt="Santa In Hell: Father Christmas wreathed in flame on the title screen">
-        <figcaption>Santa In Hell</figcaption>
     </figure>
 </div>
+<p><a href="https://www.newgrounds.com/portal/view/357910" target="_blank" rel="noopener">Play Santa in Hell on Newgrounds</a>.</p>
+
+<h2 id="rocket-car">Rocket Car (2007)</h2>
+<p>A platform-puzzle game across 30 levels of moving platforms and obstacles. Our biggest hit, with over 530,000 plays on Newgrounds alone.</p>
 <div class="project-pair">
     <figure>
-        <img src="{{ '/assets/images/projects/flash-rocketcar.jpg' | relative_url }}" alt="Rocketcar 2 mid-level: a pink car leaping factory chimneys against a blue sky">
-        <figcaption>Rocketcar 2</figcaption>
+        <img src="{{ '/assets/images/projects/flash-shots/rocket-car.jpg' | relative_url }}" alt="Rocket Car main menu: Play, Instructions and Credits buttons on purple">
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-hansjurgen.jpg' | relative_url }}" alt="Hansjürgen, one of roughly twenty games from the family Flash workshop">
-        <figcaption>Hansjürgen</figcaption>
+        <iframe class="yt" src="https://www.youtube-nocookie.com/embed/dcpXitJwJQs" title="Rocket Car playthrough" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <figcaption>A playthrough on YouTube</figcaption>
     </figure>
 </div>
+<p><a href="https://www.newgrounds.com/portal/view/370688" target="_blank" rel="noopener">Play Rocket Car on Newgrounds</a>.</p>
+
+<h2 id="rocket-car-2">Rocket Car 2 (2007)</h2>
+<p>The sequel, with the engine, graphics and gameplay overhauled: new kinds of level, bosses, a choice of cars and high scores.</p>
 <div class="project-pair">
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/01.jpg' | relative_url }}" alt="Fruit Catcher title screen: hot-air balloons over an orange treetop frame">
-        <figcaption>Fruit Catcher</figcaption>
+        <img src="{{ '/assets/images/projects/flash-rocketcar.jpg' | relative_url }}" alt="Rocket Car 2 mid-level: a pink car leaping factory chimneys against a blue sky">
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/02.jpg' | relative_url }}" alt="Fruit Catcher mid-game: balloons drifting over a sunset lake, 'Bananarama!' bonus">
-        <figcaption>Fruit Catcher</figcaption>
+        <iframe class="yt" src="https://www.youtube-nocookie.com/embed/CwFz45CASIY" title="Rocket Car 2 walkthrough, levels 1–25" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <figcaption>Walkthrough, levels 1–25</figcaption>
     </figure>
 </div>
+<p><a href="https://www.newgrounds.com/portal/view/458381" target="_blank" rel="noopener">Play Rocket Car 2 on Newgrounds</a>.</p>
+
+<h2 id="bomb-detonator">Bomb Detonator (2007)</h2>
+<p>A short mini-game: chase down bombs and deactivate them before they detonate.</p>
 <div class="project-pair">
     <figure>
         <img src="{{ '/assets/images/projects/flash-shots/03.jpg' | relative_url }}" alt="Bomb Detonator menu: a lit bomb in the title over an old map">
-        <figcaption>Bomb Detonator</figcaption>
     </figure>
     <figure>
         <img src="{{ '/assets/images/projects/flash-shots/04.jpg' | relative_url }}" alt="Top-down driving level: a yellow buggy dodging white trucks on sand">
     </figure>
 </div>
+<p><a href="https://www.newgrounds.com/portal/view/412338" target="_blank" rel="noopener">Play Bomb Detonator on Newgrounds</a>.</p>
+
+<h2 id="the-ultimate-gamer-challenge">The Ultimate Gamer Challenge (2008)</h2>
+<p>Twenty mini-games that test the skills games demand of you.</p>
 <div class="project-pair">
     <figure>
         <img src="{{ '/assets/images/projects/flash-shots/05.jpg' | relative_url }}" alt="A pirate with a cannon on a grassy cliff, aiming at a target in the sky">
@@ -78,7 +117,7 @@ image: /assets/images/projects/flash-games.jpg
 </div>
 <div class="project-pair">
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/07.jpg' | relative_url }}" alt="Falling letter blocks above a 'Book Sale Today!' banner and a silhouetted queue">
+        <img src="{{ '/assets/images/projects/flash-shots/07.jpg' | relative_url }}" alt="Falling letter blocks above a Book Sale Today banner and a silhouetted queue">
     </figure>
     <figure>
         <img src="{{ '/assets/images/projects/flash-shots/08.jpg' | relative_url }}" alt="A growing beanstalk climbing past a planet, with a click counter">
@@ -86,24 +125,35 @@ image: /assets/images/projects/flash-games.jpg
 </div>
 <div class="project-pair">
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/09.jpg' | relative_url }}" alt="Spoof instant-messenger windows: 'omg type lol into google'">
+        <img src="{{ '/assets/images/projects/flash-shots/09.jpg' | relative_url }}" alt="Spoof instant-messenger windows: omg type lol into google">
     </figure>
     <figure>
         <img src="{{ '/assets/images/projects/flash-shots/10.jpg' | relative_url }}" alt="Keen Eyes! minigame: three coloured balls on a scratchy black background">
     </figure>
 </div>
+<p><a href="https://www.newgrounds.com/portal/view/469248" target="_blank" rel="noopener">Play The Ultimate Gamer Challenge on Newgrounds</a>.</p>
+
+<h2 id="fruit-catcher">Fruit Catcher (2008)</h2>
+<p>A mini arcade game of balloons and explosions: fight through levels, enemies and power-ups.</p>
 <div class="project-pair">
     <figure>
-        <iframe class="yt" src="https://www.youtube-nocookie.com/embed/dcpXitJwJQs" title="Rocket Car playthrough" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        <figcaption>Rocket Car, played on YouTube</figcaption>
+        <img src="{{ '/assets/images/projects/flash-shots/01.jpg' | relative_url }}" alt="Fruit Catcher title screen: hot-air balloons over an orange treetop frame">
     </figure>
     <figure>
-        <iframe class="yt" src="https://www.youtube-nocookie.com/embed/CwFz45CASIY" title="Rocket Car 2 walkthrough, levels 1–25" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        <figcaption>Rocket Car 2, levels 1–25</figcaption>
+        <img src="{{ '/assets/images/projects/flash-shots/02.jpg' | relative_url }}" alt="Fruit Catcher mid-game: balloons drifting over a sunset lake, with a Bananarama bonus">
     </figure>
 </div>
-<figure>
-    <iframe class="yt" src="https://www.youtube-nocookie.com/embed/LZnF3dEjKNM" title="Ice Cream Adventure playthrough" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-    <figcaption>Hansjürgen von Eckleburt's Excellent Ice Cream Adventure</figcaption>
-</figure>
-<p>Across three years and roughly twenty games—multiplayer leaderboards, antigravity simulations, robot opponents, upgrade systems—I picked up the rudiments of graphic design, animation and UI/UX. I still see gaming as the pinnacle of UX: it exists purely for its own joy.</p>
+<p><a href="https://www.newgrounds.com/portal/view/526063" target="_blank" rel="noopener">Play Fruit Catcher on Newgrounds</a>. It needs the Newgrounds Player app on Windows.</p>
+
+<h2 id="ice-cream-adventure">Hansjürgen von Eckleburt's Excellent Ice Cream Adventure (2008)</h2>
+<p>It's hot out. Keep your ice cream from melting by staying beneath the clouds, and jump on enemies Mario-style.</p>
+<div class="project-pair">
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-hansjurgen.jpg' | relative_url }}" alt="Hansjürgen, mid-adventure on the beach">
+    </figure>
+    <figure>
+        <iframe class="yt" src="https://www.youtube-nocookie.com/embed/LZnF3dEjKNM" title="Ice Cream Adventure playthrough" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <figcaption>A playthrough on YouTube</figcaption>
+    </figure>
+</div>
+<p><a href="https://www.newgrounds.com/portal/view/500497" target="_blank" rel="noopener">Play Hansjürgen von Eckleburt's Excellent Ice Cream Adventure on Newgrounds</a>.</p>
