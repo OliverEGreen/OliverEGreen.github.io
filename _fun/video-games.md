@@ -32,6 +32,7 @@ image: /assets/images/projects/flash-games.jpg
 </ol>
 
 
+
 <h2 id="fun-hats">Fun Hats (2005)</h2>
 <p>The Wild West has been taken over by an evil corporation called Fun Hats, and it's your job to shoot your way through its cowboys.</p>
 <div class="project-pair">
@@ -39,7 +40,7 @@ image: /assets/images/projects/flash-games.jpg
         <img src="{{ '/assets/images/projects/flash-shots/fun-hats.jpg' | relative_url }}" alt="Fun Hats title screen: a wooden saloon wall with a hanging Fun Hats sign and bullet holes">
     </figure>
 </div>
-<p><a href="https://www.newgrounds.com/portal/view/250687" target="_blank" rel="noopener">Play Fun Hats on Newgrounds</a>.</p>
+<p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/250687" target="_blank" rel="noopener">Play Fun Hats <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
 
 <h2 id="gundomination">Gundomination (2005)</h2>
 <p>After a long night in the pub, Heero is hammered and ready for violence: punch buildings, kick cars and swat aircraft across several levels.</p>
@@ -48,7 +49,7 @@ image: /assets/images/projects/flash-games.jpg
         <img src="{{ '/assets/images/projects/flash-shots/gundomination.jpg' | relative_url }}" alt="Gundomination loading screen: a red heavy-metal logo over a black background">
     </figure>
 </div>
-<p><a href="https://www.newgrounds.com/portal/view/263565" target="_blank" rel="noopener">Play Gundomination on Newgrounds</a>.</p>
+<p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/263565" target="_blank" rel="noopener">Play Gundomination <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
 
 <h2 id="battle-pirates">Battle Pirates (2006)</h2>
 <p>An artillery game. Build a pirate crew and blast the enemy off the seven seas, against the computer or a friend. Four months of work.</p>
@@ -57,7 +58,7 @@ image: /assets/images/projects/flash-games.jpg
         <img src="{{ '/assets/images/projects/flash-pirates.jpg' | relative_url }}" alt="Pirates: a gold-lettered menu screen with a galleon on the high seas">
     </figure>
 </div>
-<p><a href="https://www.newgrounds.com/portal/view/310771" target="_blank" rel="noopener">Play Battle Pirates on Newgrounds</a>.</p>
+<p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/310771" target="_blank" rel="noopener">Play Battle Pirates <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
 
 <h2 id="santa-in-hell">Santa in Hell (2007)</h2>
 <p>Three months of work, and a chance to experiment with graphical styles.</p>
@@ -66,7 +67,7 @@ image: /assets/images/projects/flash-games.jpg
         <img src="{{ '/assets/images/projects/flash-santa.jpg' | relative_url }}" alt="Santa In Hell: Father Christmas wreathed in flame on the title screen">
     </figure>
 </div>
-<p><a href="https://www.newgrounds.com/portal/view/357910" target="_blank" rel="noopener">Play Santa in Hell on Newgrounds</a>.</p>
+<p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/357910" target="_blank" rel="noopener">Play Santa in Hell <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
 
 <h2 id="rocket-car">Rocket Car (2007)</h2>
 <p>A platform-puzzle game across 30 levels of moving platforms and obstacles. Our biggest hit, with over 530,000 plays on Newgrounds alone.</p>
@@ -83,14 +84,14 @@ image: /assets/images/projects/flash-games.jpg
         <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/rocket-car-level3.jpg' | relative_url }}">
             <source src="{{ '/assets/videos/flash/rocket-car.mp4' | relative_url }}" type="video/mp4">
         </video>
-        <figcaption>A short playthrough: levels 1 and 2</figcaption>
+        <figcaption>A playthrough: levels 1 to 5</figcaption>
     </figure>
     <figure>
         <iframe class="yt" src="https://www.youtube-nocookie.com/embed/dcpXitJwJQs" title="Rocket Car playthrough" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         <figcaption>A longer playthrough on YouTube</figcaption>
     </figure>
 </div>
-<p><a href="https://www.newgrounds.com/portal/view/370688" target="_blank" rel="noopener">Play Rocket Car on Newgrounds</a>.</p>
+<p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/370688" target="_blank" rel="noopener">Play Rocket Car <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
 
 <h2 id="rocket-car-2">Rocket Car 2 (2007)</h2>
 <p>The sequel, with the engine, graphics and gameplay overhauled: new kinds of level, bosses, a choice of cars and high scores.</p>
@@ -114,7 +115,7 @@ image: /assets/images/projects/flash-games.jpg
         <figcaption>Walkthrough on YouTube, levels 1–25</figcaption>
     </figure>
 </div>
-<p><a href="https://www.newgrounds.com/portal/view/458381" target="_blank" rel="noopener">Play Rocket Car 2 on Newgrounds</a>.</p>
+<p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/458381" target="_blank" rel="noopener">Play Rocket Car 2 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
 
 <h2 id="bomb-detonator">Bomb Detonator (2007)</h2>
 <p>A short mini-game: chase down bombs and deactivate them before they detonate.</p>
@@ -136,10 +137,10 @@ image: /assets/images/projects/flash-games.jpg
         <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/bomb-detonator-level7.jpg' | relative_url }}">
             <source src="{{ '/assets/videos/flash/bomb-detonator.mp4' | relative_url }}" type="video/mp4">
         </video>
-        <figcaption>A playthrough: seven levels in 45 seconds</figcaption>
+        <figcaption>A playthrough: seven levels, 485 points</figcaption>
     </figure>
 </div>
-<p><a href="https://www.newgrounds.com/portal/view/412338" target="_blank" rel="noopener">Play Bomb Detonator on Newgrounds</a>.</p>
+<p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/412338" target="_blank" rel="noopener">Play Bomb Detonator <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
 
 <h2 id="the-ultimate-gamer-challenge">The Ultimate Gamer Challenge (2008)</h2>
 <p>Twenty mini-games that test the skills games demand of you.</p>
@@ -167,7 +168,7 @@ image: /assets/images/projects/flash-games.jpg
         <img src="{{ '/assets/images/projects/flash-shots/10.jpg' | relative_url }}" alt="Keen Eyes! minigame: three coloured balls on a scratchy black background">
     </figure>
 </div>
-<p><a href="https://www.newgrounds.com/portal/view/469248" target="_blank" rel="noopener">Play The Ultimate Gamer Challenge on Newgrounds</a>.</p>
+<p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/469248" target="_blank" rel="noopener">Play The Ultimate Gamer Challenge <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
 
 <h2 id="fruit-catcher">Fruit Catcher (2008)</h2>
 <p>A mini arcade game of balloons and explosions: fight through levels, enemies and power-ups.</p>
@@ -179,7 +180,7 @@ image: /assets/images/projects/flash-games.jpg
         <img src="{{ '/assets/images/projects/flash-shots/02.jpg' | relative_url }}" alt="Fruit Catcher mid-game: balloons drifting over a sunset lake, with a Bananarama bonus">
     </figure>
 </div>
-<p><a href="https://www.newgrounds.com/portal/view/526063" target="_blank" rel="noopener">Play Fruit Catcher on Newgrounds</a>. It needs the Newgrounds Player app on Windows.</p>
+<p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/526063" target="_blank" rel="noopener">Play Fruit Catcher <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a><span class="play-note">Needs the Newgrounds Player app on Windows.</span></p>
 
 <h2 id="ice-cream-adventure">Hansjürgen von Eckleburt's Excellent Ice Cream Adventure (2008)</h2>
 <p>It's hot out. Keep your ice cream from melting by staying beneath the clouds, and jump on enemies Mario-style.</p>
@@ -194,4 +195,4 @@ image: /assets/images/projects/flash-games.jpg
         <figcaption>A playthrough on YouTube</figcaption>
     </figure>
 </div>
-<p><a href="https://www.newgrounds.com/portal/view/500497" target="_blank" rel="noopener">Play Hansjürgen von Eckleburt's Excellent Ice Cream Adventure on Newgrounds</a>.</p>
+<p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/500497" target="_blank" rel="noopener">Play Ice Cream Adventure <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
