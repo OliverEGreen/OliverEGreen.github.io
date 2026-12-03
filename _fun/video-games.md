@@ -16,18 +16,18 @@ image: /assets/images/projects/flash-games.jpg
 </figure>
 <p>As a teenager I built online Flash games with my brother—he wrote all the ActionScript, I handled creative vision, graphics and animation.</p>
 <p>We found an audience and ended up selling our games to several American and Canadian gaming companies—a hobby that quietly turned into a small business with full creative control.</p>
-<p>The ones I worked on, in order. Most are still playable on Newgrounds:</p>
+<p>The ones I worked on, in order. You can still play them: click a title and it opens on Newgrounds, where it runs in your browser with nothing to install.</p>
 <ol>
-    <li><a href="https://www.newgrounds.com/portal/view/250687">Fun Hats</a> (2005)</li>
-    <li><a href="https://www.newgrounds.com/portal/view/263565">Gundomination</a> (2005)</li>
-    <li><a href="https://www.newgrounds.com/portal/view/310771">Battle Pirates</a> (2006)</li>
-    <li><a href="https://www.newgrounds.com/portal/view/357910">Santa in Hell</a> (2007)</li>
-    <li><a href="https://www.newgrounds.com/portal/view/370688">Rocket Car</a> (2007)</li>
-    <li><a href="https://www.newgrounds.com/portal/view/458381">Rocket Car 2</a> (2007)</li>
-    <li><a href="https://www.newgrounds.com/portal/view/412338">Bomb Detonator</a> (2007)</li>
-    <li><a href="https://www.newgrounds.com/portal/view/469248">The Ultimate Gamer Challenge</a> (2008)</li>
-    <li><a href="https://www.newgrounds.com/portal/view/526063">Fruit Catcher</a> (2008)</li>
-    <li><a href="https://www.newgrounds.com/portal/view/500497">Hansjürgen von Eckleburt's Excellent Ice Cream Adventure</a> (2008)</li>
+    <li><a href="https://www.newgrounds.com/portal/view/250687" target="_blank" rel="noopener">Fun Hats</a> (2005)</li>
+    <li><a href="https://www.newgrounds.com/portal/view/263565" target="_blank" rel="noopener">Gundomination</a> (2005)</li>
+    <li><a href="https://www.newgrounds.com/portal/view/310771" target="_blank" rel="noopener">Battle Pirates</a> (2006)</li>
+    <li><a href="https://www.newgrounds.com/portal/view/357910" target="_blank" rel="noopener">Santa in Hell</a> (2007)</li>
+    <li><a href="https://www.newgrounds.com/portal/view/370688" target="_blank" rel="noopener">Rocket Car</a> (2007)</li>
+    <li><a href="https://www.newgrounds.com/portal/view/458381" target="_blank" rel="noopener">Rocket Car 2</a> (2007)</li>
+    <li><a href="https://www.newgrounds.com/portal/view/412338" target="_blank" rel="noopener">Bomb Detonator</a> (2007)</li>
+    <li><a href="https://www.newgrounds.com/portal/view/469248" target="_blank" rel="noopener">The Ultimate Gamer Challenge</a> (2008)</li>
+    <li><a href="https://www.newgrounds.com/portal/view/526063" target="_blank" rel="noopener">Fruit Catcher</a> (2008). This one needs the Newgrounds Player app on Windows.</li>
+    <li><a href="https://www.newgrounds.com/portal/view/500497" target="_blank" rel="noopener">Hansjürgen von Eckleburt's Excellent Ice Cream Adventure</a> (2008)</li>
 </ol>
 <div class="project-pair">
     <figure>
