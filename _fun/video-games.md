@@ -188,8 +188,17 @@ image: /assets/images/projects/flash-games.jpg
     <figure>
         <img src="{{ '/assets/images/projects/flash-hansjurgen.jpg' | relative_url }}" alt="Hansjürgen, mid-adventure on the beach">
     </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/ice-cream-combo.jpg' | relative_url }}" alt="Hansjürgen carrying a parcel through the shade of a cloud, with a 2 COMBO! bonus after stomping two crabs">
+    </figure>
 </div>
 <div class="project-pair">
+    <figure>
+        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/ice-cream-crab-stomp.jpg' | relative_url }}">
+            <source src="{{ '/assets/videos/flash/ice-cream-adventure.mp4' | relative_url }}" type="video/mp4">
+        </video>
+        <figcaption>A playthrough: keeping to the shade and stomping crabs</figcaption>
+    </figure>
     <figure>
         <iframe class="yt" src="https://www.youtube-nocookie.com/embed/LZnF3dEjKNM" title="Ice Cream Adventure playthrough" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         <figcaption>A playthrough on YouTube</figcaption>
