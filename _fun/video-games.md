@@ -31,6 +31,7 @@ image: /assets/images/projects/flash-games.jpg
     <li><a href="#ice-cream-adventure">Hansjürgen von Eckleburt's Excellent Ice Cream Adventure</a> (2008)</li>
 </ol>
 
+
 <h2 id="fun-hats">Fun Hats (2005)</h2>
 <p>The Wild West has been taken over by an evil corporation called Fun Hats, and it's your job to shoot your way through its cowboys.</p>
 <div class="project-pair">
@@ -74,8 +75,19 @@ image: /assets/images/projects/flash-games.jpg
         <img src="{{ '/assets/images/projects/flash-shots/rocket-car.jpg' | relative_url }}" alt="Rocket Car main menu: Play, Instructions and Credits buttons on purple">
     </figure>
     <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-level1.jpg' | relative_url }}" alt="Rocket Car level 1: the blue car firing its rocket up towards the exit door">
+    </figure>
+</div>
+<div class="project-pair">
+    <figure>
+        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/rocket-car-level3.jpg' | relative_url }}">
+            <source src="{{ '/assets/videos/flash/rocket-car.mp4' | relative_url }}" type="video/mp4">
+        </video>
+        <figcaption>A short playthrough: levels 1 and 2</figcaption>
+    </figure>
+    <figure>
         <iframe class="yt" src="https://www.youtube-nocookie.com/embed/dcpXitJwJQs" title="Rocket Car playthrough" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        <figcaption>A playthrough on YouTube</figcaption>
+        <figcaption>A longer playthrough on YouTube</figcaption>
     </figure>
 </div>
 <p><a href="https://www.newgrounds.com/portal/view/370688" target="_blank" rel="noopener">Play Rocket Car on Newgrounds</a>.</p>
@@ -87,8 +99,19 @@ image: /assets/images/projects/flash-games.jpg
         <img src="{{ '/assets/images/projects/flash-rocketcar.jpg' | relative_url }}" alt="Rocket Car 2 mid-level: a pink car leaping factory chimneys against a blue sky">
     </figure>
     <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-2-level1.jpg' | relative_url }}" alt="Rocket Car 2 level 1: the pink car rocketing up from a small platform">
+    </figure>
+</div>
+<div class="project-pair">
+    <figure>
+        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/rocket-car-2-level1.jpg' | relative_url }}">
+            <source src="{{ '/assets/videos/flash/rocket-car-2.mp4' | relative_url }}" type="video/mp4">
+        </video>
+        <figcaption>A short playthrough: choosing a car, then level 1</figcaption>
+    </figure>
+    <figure>
         <iframe class="yt" src="https://www.youtube-nocookie.com/embed/CwFz45CASIY" title="Rocket Car 2 walkthrough, levels 1–25" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        <figcaption>Walkthrough, levels 1–25</figcaption>
+        <figcaption>Walkthrough on YouTube, levels 1–25</figcaption>
     </figure>
 </div>
 <p><a href="https://www.newgrounds.com/portal/view/458381" target="_blank" rel="noopener">Play Rocket Car 2 on Newgrounds</a>.</p>
@@ -100,7 +123,20 @@ image: /assets/images/projects/flash-games.jpg
         <img src="{{ '/assets/images/projects/flash-shots/03.jpg' | relative_url }}" alt="Bomb Detonator menu: a lit bomb in the title over an old map">
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/04.jpg' | relative_url }}" alt="Top-down driving level: a yellow buggy dodging white trucks on sand">
+        <img src="{{ '/assets/images/projects/flash-shots/04.jpg' | relative_url }}" alt="Bomb Detonator: the yellow buggy dodging white trucks on sand">
+    </figure>
+</div>
+<div class="project-pair">
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/bomb-detonator-bombs.jpg' | relative_url }}" alt="Bomb Detonator level 2: the buggy between two bombs ringed in green">
+    </figure>
+</div>
+<div class="project-pair">
+    <figure>
+        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/bomb-detonator-level7.jpg' | relative_url }}">
+            <source src="{{ '/assets/videos/flash/bomb-detonator.mp4' | relative_url }}" type="video/mp4">
+        </video>
+        <figcaption>A playthrough: seven levels in 45 seconds</figcaption>
     </figure>
 </div>
 <p><a href="https://www.newgrounds.com/portal/view/412338" target="_blank" rel="noopener">Play Bomb Detonator on Newgrounds</a>.</p>
@@ -151,6 +187,8 @@ image: /assets/images/projects/flash-games.jpg
     <figure>
         <img src="{{ '/assets/images/projects/flash-hansjurgen.jpg' | relative_url }}" alt="Hansjürgen, mid-adventure on the beach">
     </figure>
+</div>
+<div class="project-pair">
     <figure>
         <iframe class="yt" src="https://www.youtube-nocookie.com/embed/LZnF3dEjKNM" title="Ice Cream Adventure playthrough" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         <figcaption>A playthrough on YouTube</figcaption>

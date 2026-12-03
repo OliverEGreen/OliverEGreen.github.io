@@ -662,6 +662,7 @@ article.post .project img:hover, article.post.project-page img:hover {
 .project-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 20px 0 24px; }
 article.post .project-pair img { height: 210px; margin: 0; }
 article.post .project-pair iframe.yt { max-width: 100%; margin: 0; }
+article.post .project-pair video { max-width: 100%; margin: 0; }
 @media (max-width: 600px) {
   article.post .project img { height: 220px; }
   .project-pair { grid-template-columns: 1fr; }
