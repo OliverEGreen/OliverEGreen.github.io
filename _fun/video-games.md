@@ -17,7 +17,7 @@ image: /assets/images/projects/flash-games.jpg
 <p>As a teenager I built online Flash games with my brother—he wrote all the ActionScript, I handled creative vision, graphics and animation.</p>
 <p>We found an audience and ended up selling our games to several American and Canadian gaming companies—a hobby that quietly turned into a small business with full creative control.</p>
 <p>Across three years and roughly twenty games—multiplayer leaderboards, antigravity simulations, robot opponents, upgrade systems—I picked up the rudiments of graphic design, animation and UI/UX. I still see gaming as the pinnacle of UX: it exists purely for its own joy.</p>
-<p>These are the ones I worked on, in order. You can still play them: each opens on Newgrounds, where it runs in your browser with nothing to install.</p>
+<p>These are the ones I worked on, in order. Between them they've been played around 2.5 million times and reviewed more than 2,300 times. You can still play them: each opens on Newgrounds, where it runs in your browser with nothing to install.</p>
 <ol>
     <li><a href="#fun-hats">Fun Hats</a> (2005)</li>
     <li><a href="#gundomination">Gundomination</a> (2005)</li>
@@ -70,7 +70,7 @@ image: /assets/images/projects/flash-games.jpg
 <p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/357910" target="_blank" rel="noopener">Play Santa in Hell <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
 
 <h2 id="rocket-car">Rocket Car (2007)</h2>
-<p>A platform-puzzle game across 30 levels of moving platforms and obstacles. Our biggest hit, with over 530,000 plays on Newgrounds alone.</p>
+<p>A platform-puzzle game across 30 levels of moving platforms and obstacles. Our biggest hit on Newgrounds, with over 530,000 plays there alone.</p>
 <div class="project-pair">
     <figure>
         <img src="{{ '/assets/images/projects/flash-shots/rocket-car.jpg' | relative_url }}" alt="Rocket Car main menu: Play, Instructions and Credits buttons on purple">
@@ -118,7 +118,7 @@ image: /assets/images/projects/flash-games.jpg
 <p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/458381" target="_blank" rel="noopener">Play Rocket Car 2 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
 
 <h2 id="bomb-detonator">Bomb Detonator (2007)</h2>
-<p>A short mini-game: chase down bombs and deactivate them before they detonate.</p>
+<p>A short mini-game: chase down bombs and deactivate them before they detonate. Small, but our most played: more than 900,000 plays.</p>
 <div class="project-pair">
     <figure>
         <img src="{{ '/assets/images/projects/flash-shots/03.jpg' | relative_url }}" alt="Bomb Detonator menu: a lit bomb in the title over an old map">
@@ -143,7 +143,7 @@ image: /assets/images/projects/flash-games.jpg
 <p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/412338" target="_blank" rel="noopener">Play Bomb Detonator <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
 
 <h2 id="the-ultimate-gamer-challenge">The Ultimate Gamer Challenge (2008)</h2>
-<p>Twenty mini-games that test the skills games demand of you.</p>
+<p>Twenty mini-games that test the skills games demand of you. The best loved of all our games, rated 4.25 out of 5 on Newgrounds.</p>
 <div class="project-pair">
     <figure>
         <img src="{{ '/assets/images/projects/flash-shots/05.jpg' | relative_url }}" alt="A pirate with a cannon on a grassy cliff, aiming at a target in the sky">
