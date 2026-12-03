@@ -79,4 +79,14 @@ image: /assets/images/projects/flash-games.jpg
         <img src="{{ '/assets/images/projects/flash-shots/10.jpg' | relative_url }}" alt="Keen Eyes! minigame: three coloured balls on a scratchy black background">
     </figure>
 </div>
+<div class="project-pair">
+    <figure>
+        <iframe class="yt" src="https://www.youtube-nocookie.com/embed/dcpXitJwJQs" title="Rocket Car playthrough" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <figcaption>Rocket Car, played on YouTube</figcaption>
+    </figure>
+    <figure>
+        <iframe class="yt" src="https://www.youtube-nocookie.com/embed/CwFz45CASIY" title="Rocket Car 2 walkthrough, levels 1–25" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <figcaption>Rocket Car 2, levels 1–25</figcaption>
+    </figure>
+</div>
 <p>Across three years and roughly twenty games—multiplayer leaderboards, antigravity simulations, robot opponents, upgrade systems—I picked up the rudiments of graphic design, animation and UI/UX. I still see gaming as the pinnacle of UX: it exists purely for its own joy.</p>
