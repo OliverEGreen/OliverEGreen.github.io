@@ -36,4 +36,47 @@ image: /assets/images/projects/flash-games.jpg
         <figcaption>Hansjürgen</figcaption>
     </figure>
 </div>
+<div class="project-pair">
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/01.jpg' | relative_url }}" alt="Fruit Catcher title screen: hot-air balloons over an orange treetop frame">
+        <figcaption>Fruit Catcher</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/02.jpg' | relative_url }}" alt="Fruit Catcher mid-game: balloons drifting over a sunset lake, 'Bananarama!' bonus">
+        <figcaption>Fruit Catcher</figcaption>
+    </figure>
+</div>
+<div class="project-pair">
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/03.jpg' | relative_url }}" alt="Bomb Detonator menu: a lit bomb in the title over an old map">
+        <figcaption>Bomb Detonator</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/04.jpg' | relative_url }}" alt="Top-down driving level: a yellow buggy dodging white trucks on sand">
+    </figure>
+</div>
+<div class="project-pair">
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/05.jpg' | relative_url }}" alt="A pirate with a cannon on a grassy cliff, aiming at a target in the sky">
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/06.jpg' | relative_url }}" alt="A small ship dodging spiked mines on a dark red field">
+    </figure>
+</div>
+<div class="project-pair">
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/07.jpg' | relative_url }}" alt="Falling letter blocks above a 'Book Sale Today!' banner and a silhouetted queue">
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/08.jpg' | relative_url }}" alt="A growing beanstalk climbing past a planet, with a click counter">
+    </figure>
+</div>
+<div class="project-pair">
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/09.jpg' | relative_url }}" alt="Spoof instant-messenger windows: 'omg type lol into google'">
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/10.jpg' | relative_url }}" alt="Keen Eyes! minigame: three coloured balls on a scratchy black background">
+    </figure>
+</div>
 <p>Across three years and roughly twenty games—multiplayer leaderboards, antigravity simulations, robot opponents, upgrade systems—I picked up the rudiments of graphic design, animation and UI/UX. I still see gaming as the pinnacle of UX: it exists purely for its own joy.</p>
