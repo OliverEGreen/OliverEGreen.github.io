@@ -1,6 +1,6 @@
 ---
 title: Video Games Design
-year: 2005 – 2008
+year: 2005 – 2010
 start: 2005
 kicker: Flash games sold to American & Canadian gaming companies
 order: 3
@@ -16,6 +16,19 @@ image: /assets/images/projects/flash-games.jpg
 </figure>
 <p>As a teenager I built online Flash games with my brother—he wrote all the ActionScript, I handled creative vision, graphics and animation.</p>
 <p>We found an audience and ended up selling our games to several American and Canadian gaming companies—a hobby that quietly turned into a small business with full creative control.</p>
+<p>The ones I worked on, in order. Most are still playable on Newgrounds:</p>
+<ol>
+    <li><a href="https://www.newgrounds.com/portal/view/250687">Fun Hats</a> (2005)</li>
+    <li><a href="https://www.newgrounds.com/portal/view/263565">Gundomination</a> (2005)</li>
+    <li><a href="https://www.newgrounds.com/portal/view/310771">Battle Pirates</a> (2006)</li>
+    <li><a href="https://www.newgrounds.com/portal/view/357910">Santa in Hell</a> (2007)</li>
+    <li><a href="https://www.newgrounds.com/portal/view/370688">Rocket Car</a> (2007)</li>
+    <li><a href="https://www.newgrounds.com/portal/view/412338">Bomb Detonator</a> (2007)</li>
+    <li><a href="https://www.newgrounds.com/portal/view/458381">Rocket Car 2</a> (2008)</li>
+    <li><a href="https://www.newgrounds.com/portal/view/469248">The Ultimate Gamer Challenge</a> (2008)</li>
+    <li><a href="https://www.newgrounds.com/portal/view/500497">Hansjürgen von Eckleburt's Excellent Ice Cream Adventure</a> (2009)</li>
+    <li><a href="https://www.newgrounds.com/portal/view/526063">Fruit Catcher</a> (2010)</li>
+</ol>
 <div class="project-pair">
     <figure>
         <img src="{{ '/assets/images/projects/flash-pirates.jpg' | relative_url }}" alt="Pirates: a gold-lettered menu screen with a galleon on the high seas">
@@ -89,4 +102,8 @@ image: /assets/images/projects/flash-games.jpg
         <figcaption>Rocket Car 2, levels 1–25</figcaption>
     </figure>
 </div>
+<figure>
+    <iframe class="yt" src="https://www.youtube-nocookie.com/embed/LZnF3dEjKNM" title="Ice Cream Adventure playthrough" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <figcaption>Hansjürgen von Eckleburt's Excellent Ice Cream Adventure</figcaption>
+</figure>
 <p>Across three years and roughly twenty games—multiplayer leaderboards, antigravity simulations, robot opponents, upgrade systems—I picked up the rudiments of graphic design, animation and UI/UX. I still see gaming as the pinnacle of UX: it exists purely for its own joy.</p>
