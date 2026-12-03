@@ -1,6 +1,6 @@
 ---
 title: Video Games Design
-year: 2005 – 2010
+year: 2005 – 2008
 start: 2005
 kicker: Flash games sold to American & Canadian gaming companies
 order: 3
@@ -23,11 +23,11 @@ image: /assets/images/projects/flash-games.jpg
     <li><a href="https://www.newgrounds.com/portal/view/310771">Battle Pirates</a> (2006)</li>
     <li><a href="https://www.newgrounds.com/portal/view/357910">Santa in Hell</a> (2007)</li>
     <li><a href="https://www.newgrounds.com/portal/view/370688">Rocket Car</a> (2007)</li>
+    <li><a href="https://www.newgrounds.com/portal/view/458381">Rocket Car 2</a> (2007)</li>
     <li><a href="https://www.newgrounds.com/portal/view/412338">Bomb Detonator</a> (2007)</li>
-    <li><a href="https://www.newgrounds.com/portal/view/458381">Rocket Car 2</a> (2008)</li>
     <li><a href="https://www.newgrounds.com/portal/view/469248">The Ultimate Gamer Challenge</a> (2008)</li>
-    <li><a href="https://www.newgrounds.com/portal/view/500497">Hansjürgen von Eckleburt's Excellent Ice Cream Adventure</a> (2009)</li>
-    <li><a href="https://www.newgrounds.com/portal/view/526063">Fruit Catcher</a> (2010)</li>
+    <li><a href="https://www.newgrounds.com/portal/view/526063">Fruit Catcher</a> (2008)</li>
+    <li><a href="https://www.newgrounds.com/portal/view/500497">Hansjürgen von Eckleburt's Excellent Ice Cream Adventure</a> (2008)</li>
 </ol>
 <div class="project-pair">
     <figure>

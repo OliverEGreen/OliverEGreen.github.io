@@ -71,7 +71,7 @@ The very first memes emerged as semi-impenetrable, [deeply geeky in-jokes](https
 
 <figure class="inset">
 <a href="{{ '/fun/video-games/' | relative_url }}"><img src="{{ '/assets/images/projects/flash-games.jpg' | relative_url }}" alt="Menu screen of The Ultimate Gamer Challenge, one of the Flash games I made with my brother as a teenager"></a>
-<figcaption>My own Flash games from 2005–10</figcaption>
+<figcaption>My own Flash games from 2005–08</figcaption>
 </figure>
 
 Perhaps too good to last.
