@@ -678,6 +678,9 @@ article.post .play-note { font-size: 13.5px; color: var(--ink-faint); }
 .shot-track {
   display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory;
   scroll-behavior: smooth; overscroll-behavior-x: contain; scrollbar-width: none;
+  /* Fade the left and right edges; the arrow buttons sit outside the track, so they stay solid. */
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 56px, #000 calc(100% - 56px), transparent);
+          mask-image: linear-gradient(to right, transparent, #000 56px, #000 calc(100% - 56px), transparent);
 }
 .shot-track::-webkit-scrollbar { display: none; }
 article.post .shot-track figure { flex: 0 0 auto; margin: 0; scroll-snap-align: center; }

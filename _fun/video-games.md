@@ -113,6 +113,10 @@ image: /assets/images/projects/flash-games.jpg
         <figcaption>Homing Parrot Strike: Polly wants blood</figcaption>
     </figure>
     <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-gold-shoppe-levels.jpg' | relative_url }}" alt="The Gold Shoppe levels list: Movie Theatre, Big Ben, Pirate Bay and Ghost Ship, with prices" loading="lazy">
+        <figcaption>Levels for sale</figcaption>
+    </figure>
+    <figure>
         <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-audio.jpg' | relative_url }}" alt="Options: sound and music volume sliders" loading="lazy">
         <figcaption>Audio options</figcaption>
     </figure>
@@ -127,6 +131,58 @@ image: /assets/images/projects/flash-games.jpg
     <figure>
         <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-save-data.jpg' | relative_url }}" alt="Save, load and delete game data, with a warning about Flash storage space" loading="lazy">
         <figcaption>Saving and loading</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-credits.jpg' | relative_url }}" alt="The credits rolling between two galleons" loading="lazy">
+        <figcaption>The credits</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-credits-end.jpg' | relative_url }}" alt="The end of the credits: Back to Main Menu, CorkySurprise.com, TalkLikeAPirate.com, Contact" loading="lazy">
+        <figcaption>Copyright CorkySurprise.com 2006</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-match-settings.jpg' | relative_url }}" alt="Match setup: the Outcasts versus the Cowboys, with turn time and health settings" loading="lazy">
+        <figcaption>Setting up a match</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-level-select.jpg' | relative_url }}" alt="Choosing a level: The Moon, Indirect Fight or PegLeg Island" loading="lazy">
+        <figcaption>Choosing a level</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-tip-quick-match.jpg' | relative_url }}" alt="Loading tip: no time to set up a match? Choose Quick Match" loading="lazy">
+        <figcaption>Loading tip: Quick Match</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-tip-customise-match.jpg' | relative_url }}" alt="Loading tip: fully customise your match, with turn time and health" loading="lazy">
+        <figcaption>Loading tip: customise your match</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-tip-beach-ball.jpg' | relative_url }}" alt="Loading tip: using the beach ball, which looks harmless but is packed full of explosives" loading="lazy">
+        <figcaption>Loading tip: the beach ball</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-barrel-flings.jpg' | relative_url }}" alt="A barrel blast flinging gold and bottles across the sky, with Billy the Kid hit for 84" loading="lazy">
+        <figcaption>A barrel goes off</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-scruffy-meets-elvis.jpg' | relative_url }}" alt="Banner: Scruffy the Carpenter has gone to meet Elvis" loading="lazy">
+        <figcaption>Scruffy the Carpenter has gone to meet Elvis</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-weapon-menu.jpg' | relative_url }}" alt="The weapon panel open with Treasure Strike selected: launches a pirate ship to drop treasure chests" loading="lazy">
+        <figcaption>Choosing the Treasure Strike</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-treasure-ship.jpg' | relative_url }}" alt="A pirate ship sailing across the sky to drop treasure chests" loading="lazy">
+        <figcaption>The Treasure Strike ship</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-scruffy-flung.jpg' | relative_url }}" alt="Pirates and debris flung through the air after a blast" loading="lazy">
+        <figcaption>Scruffy goes flying</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-after-match-stats.jpg' | relative_url }}" alt="After-match stats: the Cowboys won, with pirate of the match, most boring and worst aim" loading="lazy">
+        <figcaption>After-match stats</figcaption>
     </figure>
 </div>
 </div>
@@ -147,61 +203,65 @@ image: /assets/images/projects/flash-games.jpg
         <figcaption>’Twas New Year’s Eve, and through the night came strange signs that all was not right</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/santa-02-failed-to-think.jpg' | relative_url }}" alt="Santa in his armchair: it seemed Santa had failed to think" loading="lazy">
+        <img src="{{ '/assets/images/projects/flash-shots/santa-02-previously-christmas-eve.jpg' | relative_url }}" alt="Previously (Christmas Eve), in white on black" loading="lazy">
+        <figcaption>Previously (Christmas Eve)</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/santa-03-failed-to-think.jpg' | relative_url }}" alt="Santa in his armchair: it seemed Santa had failed to think" loading="lazy">
         <figcaption>It seemed Santa had failed to think</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/santa-03-drive-and-drink.jpg' | relative_url }}" alt="Santa's hand round a bottle: that he could not drive and drink" loading="lazy">
+        <img src="{{ '/assets/images/projects/flash-shots/santa-04-drive-and-drink.jpg' | relative_url }}" alt="Santa's hand round a bottle: that he could not drive and drink" loading="lazy">
         <figcaption>That he could not drive and drink</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/santa-04-dumping-the-presents.jpg' | relative_url }}" alt="The sleigh across the moon: dumping the presents" loading="lazy">
+        <img src="{{ '/assets/images/projects/flash-shots/santa-05-dumping-the-presents.jpg' | relative_url }}" alt="The sleigh across the moon: dumping the presents" loading="lazy">
         <figcaption>Dumping the presents</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/santa-05-of-each-child.jpg' | relative_url }}" alt="Santa's list of children" loading="lazy">
+        <img src="{{ '/assets/images/projects/flash-shots/santa-06-of-each-child.jpg' | relative_url }}" alt="Santa's list of children" loading="lazy">
         <figcaption>Of each child</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/santa-06-over-the-african-wild.jpg' | relative_url }}" alt="The sleigh over the moon: over the arid African wild" loading="lazy">
+        <img src="{{ '/assets/images/projects/flash-shots/santa-07-over-the-african-wild.jpg' | relative_url }}" alt="The sleigh over the moon: over the arid African wild" loading="lazy">
         <figcaption>Over the arid African wild</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/santa-07-crashed-into-a-wall.jpg' | relative_url }}" alt="Santa behind police tape: he crashed into a wall and fell" loading="lazy">
+        <img src="{{ '/assets/images/projects/flash-shots/santa-08-crashed-into-a-wall.jpg' | relative_url }}" alt="Santa behind police tape: he crashed into a wall and fell" loading="lazy">
         <figcaption>He crashed into a wall and fell</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/santa-08-stuck-in-hell.jpg' | relative_url }}" alt="And now Santa Claus is stuck in hell, in white on black" loading="lazy">
+        <img src="{{ '/assets/images/projects/flash-shots/santa-09-stuck-in-hell.jpg' | relative_url }}" alt="And now Santa Claus is stuck in hell, in white on black" loading="lazy">
         <figcaption>And now Santa Claus is stuck in hell</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/santa-09-title.jpg' | relative_url }}" alt="Santa In Hell title screen: Santa chained up over Play, Credits and More Games" loading="lazy">
+        <img src="{{ '/assets/images/projects/flash-shots/santa-10-title.jpg' | relative_url }}" alt="Santa In Hell title screen: Santa chained up over Play, Credits and More Games" loading="lazy">
         <figcaption>The title screen</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/santa-10-your-last-chance.jpg' | relative_url }}" alt="A hanging sign in the tutorial: your last chance" loading="lazy">
+        <img src="{{ '/assets/images/projects/flash-shots/santa-11-your-last-chance.jpg' | relative_url }}" alt="A hanging sign in the tutorial: your last chance" loading="lazy">
         <figcaption>The tutorial</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/santa-11-hoop-over-lava.jpg' | relative_url }}" alt="A hoop hanging over a pit of lava" loading="lazy">
+        <img src="{{ '/assets/images/projects/flash-shots/santa-12-hoop-over-lava.jpg' | relative_url }}" alt="A hoop hanging over a pit of lava" loading="lazy">
         <figcaption>A hoop to swing across the lava</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/santa-12-the-bull.jpg' | relative_url }}" alt="Santa facing a black bull by an arched door" loading="lazy">
+        <img src="{{ '/assets/images/projects/flash-shots/santa-13-the-bull.jpg' | relative_url }}" alt="Santa facing a black bull by an arched door" loading="lazy">
         <figcaption>The bull</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/santa-13-crushers.jpg' | relative_url }}" alt="Three crushers above a rock ledge" loading="lazy">
+        <img src="{{ '/assets/images/projects/flash-shots/santa-14-crushers.jpg' | relative_url }}" alt="Three crushers above a rock ledge" loading="lazy">
         <figcaption>Crushers</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/santa-14-boulder.jpg' | relative_url }}" alt="A glowing boulder rolling towards Santa" loading="lazy">
+        <img src="{{ '/assets/images/projects/flash-shots/santa-15-boulder.jpg' | relative_url }}" alt="A glowing boulder rolling towards Santa" loading="lazy">
         <figcaption>Boulders</figcaption>
     </figure>
 </div>
 </div>
 <figure class="game-video">
-        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/santa-11-hoop-over-lava.jpg' | relative_url }}">
+        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/santa-12-hoop-over-lava.jpg' | relative_url }}">
             <source src="{{ '/assets/videos/flash/santa-in-hell.mp4' | relative_url }}" type="video/mp4">
         </video>
         <figcaption>A playthrough: buttons, a hoop over the lava and the bull’s cave</figcaption>
@@ -213,12 +273,36 @@ image: /assets/images/projects/flash-games.jpg
 <div class="shot-carousel">
 <div class="shot-track">
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/rocket-car.jpg' | relative_url }}" alt="Rocket Car main menu: Play, Instructions and Credits buttons on purple" loading="lazy">
+        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-menu.jpg' | relative_url }}" alt="Rocket Car main menu: Play More Games, Play, Instructions and Credits on purple" loading="lazy">
         <figcaption>The main menu</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-level1.jpg' | relative_url }}" alt="Rocket Car level 1: the blue car firing its rocket up towards the exit door" loading="lazy">
+        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-level1.jpg' | relative_url }}" alt="Level 1: the blue car on a ramp beside an exit door, on sky blue" loading="lazy">
         <figcaption>Level 1</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-level2.jpg' | relative_url }}" alt="Level 2: battlements and a ramp on purple" loading="lazy">
+        <figcaption>Level 2</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-level3.jpg' | relative_url }}" alt="Level 3: tall white walls and a rocket booster on violet" loading="lazy">
+        <figcaption>Level 3</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-level4.jpg' | relative_url }}" alt="Level 4: a bank of black bars between pink clouds" loading="lazy">
+        <figcaption>Level 4</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-level5.jpg' | relative_url }}" alt="Level 5: a spiked mine and a sun on rose pink" loading="lazy">
+        <figcaption>Level 5</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-level19.jpg' | relative_url }}" alt="Level 19: white ledges and a red switch on blue" loading="lazy">
+        <figcaption>Level 19</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-level28.jpg' | relative_url }}" alt="Level 28: spiked mines over a wavy white track on dark green" loading="lazy">
+        <figcaption>Level 28</figcaption>
     </figure>
 </div>
 </div>
@@ -279,6 +363,10 @@ image: /assets/images/projects/flash-games.jpg
         <figcaption>Level 14</figcaption>
     </figure>
     <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-2-level16.jpg' | relative_url }}" alt="Level 16: a pirate ship silhouetted against a setting sun on green" loading="lazy">
+        <figcaption>Level 16: the pirate ship</figcaption>
+    </figure>
+    <figure>
         <img src="{{ '/assets/images/projects/flash-shots/rocket-car-2-level17.jpg' | relative_url }}" alt="Level 17: a turquoise castle among clouds and spiked mines" loading="lazy">
         <figcaption>Level 17</figcaption>
     </figure>
@@ -293,6 +381,18 @@ image: /assets/images/projects/flash-games.jpg
     <figure>
         <img src="{{ '/assets/images/projects/flash-shots/rocket-car-2-level22.jpg' | relative_url }}" alt="Level 22: the car rocketing through a cloud of spiked mines" loading="lazy">
         <figcaption>Level 22</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-2-level23.jpg' | relative_url }}" alt="Level 23: a giant octopus behind the platforms" loading="lazy">
+        <figcaption>Level 23: the octopus</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-2-level24.jpg' | relative_url }}" alt="Level 24: a giant whale swimming past" loading="lazy">
+        <figcaption>Level 24: the whale</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-2-level31.jpg' | relative_url }}" alt="Level 31: the final boss, a spiked star on wheels" loading="lazy">
+        <figcaption>Level 31: the final boss</figcaption>
     </figure>
 </div>
 </div>
@@ -391,12 +491,52 @@ image: /assets/images/projects/flash-games.jpg
 <div class="shot-carousel">
 <div class="shot-track">
     <figure>
-        <img src="{{ '/assets/images/projects/flash-hansjurgen.jpg' | relative_url }}" alt="Hansjürgen, mid-adventure on the beach" loading="lazy">
-        <figcaption>Hansjürgen on the beach</figcaption>
+        <img src="{{ '/assets/images/projects/flash-shots/ice-cream-title.jpg' | relative_url }}" alt="Title screen: Hans-Jürgen von Eckleburt's Excellent Ice Cream Adventure, with a crab and an ice cream" loading="lazy">
+        <figcaption>The title screen</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/ice-cream-combo.jpg' | relative_url }}" alt="Hansjürgen carrying a parcel through the shade of a cloud, with a 2 COMBO! bonus after stomping two crabs" loading="lazy">
-        <figcaption>A two-crab combo</figcaption>
+        <img src="{{ '/assets/images/projects/flash-shots/ice-cream-erik-get-over-here.jpg' | relative_url }}" alt="Erik calls out: Hey! Hansjurgen, get over here!" loading="lazy">
+        <figcaption>Erik needs a word</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/ice-cream-erik-errands.jpg' | relative_url }}" alt="Erik by his shop: I need you to run some errands for me" loading="lazy">
+        <figcaption>Running errands</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/ice-cream-crab-and-seagull.jpg' | relative_url }}" alt="Hansjürgen on the beach facing a crab, with a seagull overhead" loading="lazy">
+        <figcaption>Crabs and seagulls</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/ice-cream-letter.jpg' | relative_url }}" alt="Hansjürgen carrying a letter towards a crab" loading="lazy">
+        <figcaption>Delivering a letter</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/ice-cream-oh-noez.jpg' | relative_url }}" alt="OH NOEZ! The letter dropped between two crabs" loading="lazy">
+        <figcaption>OH NOEZ!</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/ice-cream-back-at-the-shop.jpg' | relative_url }}" alt="Back at the shop with $450" loading="lazy">
+        <figcaption>Back at the shop</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/ice-cream-shop.jpg' | relative_url }}" alt="A hand reaching for the ice cream shop menu" loading="lazy">
+        <figcaption>The ice cream shop</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/ice-cream-shop-prices.jpg' | relative_url }}" alt="The ice cream shop menu with prices for each cone" loading="lazy">
+        <figcaption>Choosing a cone</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/ice-cream-select.jpg' | relative_url }}" alt="Select an ice cream, with arrows either side of a cone" loading="lazy">
+        <figcaption>Select an ice cream</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/ice-cream-cone.jpg' | relative_url }}" alt="A cone bursting out of a yellow starburst" loading="lazy">
+        <figcaption>Ice cream!</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/ice-cream-game-over.jpg' | relative_url }}" alt="Game over: cash earned $250" loading="lazy">
+        <figcaption>Game over</figcaption>
     </figure>
 </div>
 </div>
