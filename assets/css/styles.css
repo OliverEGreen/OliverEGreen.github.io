@@ -682,8 +682,9 @@ article.post .play-note { font-size: 13.5px; color: var(--ink-faint); }
 .shot-track::-webkit-scrollbar { display: none; }
 article.post .shot-track figure { flex: 0 0 auto; margin: 0; scroll-snap-align: center; }
 /* Fixed-height strip; each screenshot keeps its own shape (the ratio is only a placeholder until it loads). */
-article.post .shot-track img { height: 230px; width: auto; max-width: none; aspect-ratio: auto var(--ar, 14 / 11); margin: 0; }
-article.post .shot-track figcaption { max-width: 100%; }
+article.post .shot-track img { height: 115px; width: auto; max-width: none; aspect-ratio: auto var(--ar, 14 / 11); margin: 0; }
+/* Captions show in the lightbox, not under the thumbnails. */
+article.post .shot-track figcaption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 /* Round dark arrow buttons with a white ring, used over carousels and in the lightbox. */
 .shot-btn, .lightbox-step {
   width: 44px; height: 44px; padding: 0; border-radius: 50%;
@@ -695,11 +696,12 @@ article.post .shot-track figcaption { max-width: 100%; }
 .shot-btn svg, .lightbox-step svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
 .shot-btn:hover, .lightbox-step:hover { background: rgba(22, 21, 18, 0.95); }
 .shot-btn:focus-visible, .lightbox-step:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
-.shot-btn { position: absolute; top: var(--btn-top, 45%); transform: translateY(-50%); z-index: 2; }
+.shot-btn { position: absolute; top: var(--btn-top, 50%); transform: translateY(-50%); z-index: 2; width: 34px; height: 34px; }
+.shot-btn svg { width: 17px; height: 17px; }
 .shot-btn:active { transform: translateY(-50%) scale(.94); }
-.shot-btn.prev { left: 12px; }
-.shot-btn.next { right: 12px; }
-@media (max-width: 600px) { article.post .shot-track img { height: 180px; } }
+.shot-btn.prev { left: 8px; }
+.shot-btn.next { right: 8px; }
+@media (max-width: 600px) { article.post .shot-track img { height: 96px; } }
 
 article.post p.projects-fun-link { font-family: var(--sans); font-size: 14.5px; color: var(--ink-soft); margin-top: 44px; }
 

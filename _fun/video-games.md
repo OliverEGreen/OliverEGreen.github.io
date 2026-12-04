@@ -34,134 +34,183 @@ image: /assets/images/projects/flash-games.jpg
 
 
 <h2 id="fun-hats">Fun Hats (2005)</h2>
-<p>The Wild West has been taken over by an evil corporation called Fun Hats, and it's your job to shoot your way through its cowboys.</p>
-<div class="project-pair">
-    <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/fun-hats.jpg' | relative_url }}" alt="Fun Hats title screen: a wooden saloon wall with a hanging Fun Hats sign and bullet holes" loading="lazy">
-    </figure>
-</div>
 <p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/250687" target="_blank" rel="noopener">Play Fun Hats <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
-
-<h2 id="gundomination">Gundomination (2005)</h2>
-<p>After a long night in the pub, Heero is hammered and ready for violence: punch buildings, kick cars and swat aircraft across several levels.</p>
-<div class="shot-carousel" style="--ar: 4 / 3">
+<p>The Wild West has been taken over by an evil corporation called Fun Hats, and it's your job to shoot your way through its cowboys.</p>
+<div class="shot-carousel">
 <div class="shot-track">
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/gundomination.jpg' | relative_url }}" alt="Gundomination loading screen: a red heavy-metal logo over a black background" loading="lazy">
-        <figcaption>The loading screen</figcaption>
+        <img src="{{ '/assets/images/projects/flash-shots/fun-hats.jpg' | relative_url }}" alt="Fun Hats title screen: a wooden saloon wall with a hanging Fun Hats sign and bullet holes" loading="lazy">
+        <figcaption>The title screen</figcaption>
+    </figure>
+</div>
+</div>
+
+<h2 id="gundomination">Gundomination (2005)</h2>
+<p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/263565" target="_blank" rel="noopener">Play Gundomination <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
+<p>After a long night in the pub, Heero is hammered and ready for violence: punch buildings, kick cars and swat aircraft across several levels.</p>
+<div class="shot-carousel">
+<div class="shot-track">
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/gundomination-title.jpg' | relative_url }}" alt="Gundomination title: a red heavy-metal logo and Press Space over a black background" loading="lazy">
+        <figcaption>The title screen</figcaption>
     </figure>
     <figure>
         <img src="{{ '/assets/images/projects/flash-shots/gundomination-menu.jpg' | relative_url }}" alt="Gundomination main menu: Play, Options and Credits on a frosted panel" loading="lazy">
         <figcaption>The main menu</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/gundomination-intro.jpg' | relative_url }}" alt="Intro cutscene: a boy in a green shirt playing with a toy robot by a window" loading="lazy">
-        <figcaption>The intro: a boy and his toy robot</figcaption>
+        <img src="{{ '/assets/images/projects/flash-shots/gundomination-police.jpg' | relative_url }}" alt="Heero the giant robot in a city under a full moon, with a police helicopter and police cars" loading="lazy">
+        <figcaption>The police turn up</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/gundomination-level1.jpg' | relative_url }}" alt="Heero the giant robot stomping through a city at night beside a crane" loading="lazy">
-        <figcaption>Level 1: the city</figcaption>
+        <img src="{{ '/assets/images/projects/flash-shots/gundomination-night.jpg' | relative_url }}" alt="Heero among ruined towers on a dark night" loading="lazy">
+        <figcaption>Late at night</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/gundomination-collapse.jpg' | relative_url }}" alt="A tower block toppling as Heero punches through it" loading="lazy">
-        <figcaption>Buildings come down</figcaption>
-    </figure>
-    <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/gundomination-army.jpg' | relative_url }}" alt="Heero facing helicopter gunships and tanks under a full moon" loading="lazy">
-        <figcaption>The army arrives</figcaption>
-    </figure>
-    <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/gundomination-bombers.jpg' | relative_url }}" alt="A stealth bomber flying over the city at night" loading="lazy">
-        <figcaption>Stealth bombers</figcaption>
+        <img src="{{ '/assets/images/projects/flash-shots/gundomination-gunship.jpg' | relative_url }}" alt="An army gunship and a tank attacking Heero" loading="lazy">
+        <figcaption>The army</figcaption>
     </figure>
     <figure>
         <img src="{{ '/assets/images/projects/flash-shots/gundomination-ufo.jpg' | relative_url }}" alt="A flying saucer over the city under a blood-red sky" loading="lazy">
-        <figcaption>The UFO level</figcaption>
+        <figcaption>The UFOs arrive</figcaption>
     </figure>
 </div>
 </div>
-<div class="project-pair">
-    <figure>
-        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/gundomination-intro.jpg' | relative_url }}">
+<figure class="game-video">
+        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/gundomination-menu.jpg' | relative_url }}">
             <source src="{{ '/assets/videos/flash/gundomination.mp4' | relative_url }}" type="video/mp4">
         </video>
         <figcaption>A playthrough: the title, the intro and level 1</figcaption>
-    </figure>
-    <figure>
-        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/gundomination-army.jpg' | relative_url }}">
-            <source src="{{ '/assets/videos/flash/gundomination-2.mp4' | relative_url }}" type="video/mp4">
-        </video>
-        <figcaption>Later on: police, the army, then stealth bombers</figcaption>
-    </figure>
-</div>
-<p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/263565" target="_blank" rel="noopener">Play Gundomination <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
+</figure>
 
 <h2 id="battle-pirates">Battle Pirates (2006)</h2>
-<p>An artillery game. Build a pirate crew and blast the enemy off the seven seas, against the computer or a friend. Four months of work.</p>
-<div class="project-pair">
-    <figure>
-        <img src="{{ '/assets/images/projects/flash-pirates.jpg' | relative_url }}" alt="Pirates: a gold-lettered menu screen with a galleon on the high seas" loading="lazy">
-    </figure>
-</div>
 <p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/310771" target="_blank" rel="noopener">Play Battle Pirates <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
-
-<h2 id="santa-in-hell">Santa in Hell (2007)</h2>
-<p>Three months of work, and a chance to experiment with graphical styles.</p>
-<div class="shot-carousel" style="--ar: 14 / 9">
+<p>An artillery game. Build a pirate crew and blast the enemy off the seven seas, against the computer or a friend. Four months of work.</p>
+<div class="shot-carousel">
 <div class="shot-track">
     <figure>
-        <img src="{{ '/assets/images/projects/flash-santa.jpg' | relative_url }}" alt="Santa In Hell: Father Christmas wreathed in flame on the title screen" loading="lazy">
-        <figcaption>The title screen</figcaption>
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-intro.jpg' | relative_url }}" alt="Pirates intro: a cutlass forming the P of the logo on a desert island" loading="lazy">
+        <figcaption>The intro</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/santa-drink.jpg' | relative_url }}" alt="Story intro: a wine bottle beside the line That he could not drive and drink" loading="lazy">
-        <figcaption>The story, told in rhyme</figcaption>
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-main-menu.jpg' | relative_url }}" alt="Pirates main menu: Play, Gold Shoppe, Instructions, Options and More Games beside a galleon" loading="lazy">
+        <figcaption>The main menu</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/santa-sleigh.jpg' | relative_url }}" alt="Santa's sleigh crossing a full moon over the African wild" loading="lazy">
-        <figcaption>Over the African wild</figcaption>
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-instructions.jpg' | relative_url }}" alt="Instructions page on creating and modifying teams" loading="lazy">
+        <figcaption>Instructions</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/santa-crash.jpg' | relative_url }}" alt="Santa crashing his sleigh into a wall" loading="lazy">
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-tips.jpg' | relative_url }}" alt="Hints and tips: careless pirates might slip, pirates can't swim, powerful shots" loading="lazy">
+        <figcaption>Hints and tips</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-gold-shoppe.jpg' | relative_url }}" alt="The Gold Shoppe weapons list: shotgun, rum bottle, homing parrot strike, Davey Jones's Locker" loading="lazy">
+        <figcaption>The Gold Shoppe</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-parrot-strike.jpg' | relative_url }}" alt="Buying a Homing Parrot Strike, which fires a legion of parrots" loading="lazy">
+        <figcaption>Homing Parrot Strike: Polly wants blood</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-audio.jpg' | relative_url }}" alt="Options: sound and music volume sliders" loading="lazy">
+        <figcaption>Audio options</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-pirate-names.jpg' | relative_url }}" alt="Choosing pirate names: Redbeard, Peg Leg Pete, Salty Sam" loading="lazy">
+        <figcaption>Naming your crew</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-customise.jpg' | relative_url }}" alt="Customising a pirate's look, with a preview window" loading="lazy">
+        <figcaption>Customising your pirates</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-save-data.jpg' | relative_url }}" alt="Save, load and delete game data, with a warning about Flash storage space" loading="lazy">
+        <figcaption>Saving and loading</figcaption>
+    </figure>
+</div>
+</div>
+<figure class="game-video">
+        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/battle-pirates-treasure-ship.jpg' | relative_url }}">
+            <source src="{{ '/assets/videos/flash/battle-pirates.mp4' | relative_url }}" type="video/mp4">
+        </video>
+        <figcaption>A match against the computer: the Outcasts take on the Cowboys</figcaption>
+</figure>
+
+<h2 id="santa-in-hell">Santa in Hell (2007)</h2>
+<p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/357910" target="_blank" rel="noopener">Play Santa in Hell <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
+<p>Three months of work, and a chance to experiment with graphical styles.</p>
+<div class="shot-carousel">
+<div class="shot-track">
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/santa-01-twas-new-years-eve.jpg' | relative_url }}" alt="A snowy rooftop: Twas New Year's Eve, and through the night came strange signs that all was not right" loading="lazy">
+        <figcaption>’Twas New Year’s Eve, and through the night came strange signs that all was not right</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/santa-02-failed-to-think.jpg' | relative_url }}" alt="Santa in his armchair: it seemed Santa had failed to think" loading="lazy">
+        <figcaption>It seemed Santa had failed to think</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/santa-03-drive-and-drink.jpg' | relative_url }}" alt="Santa's hand round a bottle: that he could not drive and drink" loading="lazy">
+        <figcaption>That he could not drive and drink</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/santa-04-dumping-the-presents.jpg' | relative_url }}" alt="The sleigh across the moon: dumping the presents" loading="lazy">
+        <figcaption>Dumping the presents</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/santa-05-of-each-child.jpg' | relative_url }}" alt="Santa's list of children" loading="lazy">
+        <figcaption>Of each child</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/santa-06-over-the-african-wild.jpg' | relative_url }}" alt="The sleigh over the moon: over the arid African wild" loading="lazy">
+        <figcaption>Over the arid African wild</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/santa-07-crashed-into-a-wall.jpg' | relative_url }}" alt="Santa behind police tape: he crashed into a wall and fell" loading="lazy">
         <figcaption>He crashed into a wall and fell</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/santa-button.jpg' | relative_url }}" alt="Santa pressing a green button on a rock ledge in a fiery cavern" loading="lazy">
-        <figcaption>Pressing a button to open the way</figcaption>
+        <img src="{{ '/assets/images/projects/flash-shots/santa-08-stuck-in-hell.jpg' | relative_url }}" alt="And now Santa Claus is stuck in hell, in white on black" loading="lazy">
+        <figcaption>And now Santa Claus is stuck in hell</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/santa-hoop.jpg' | relative_url }}" alt="A hoop hanging over a pit of lava, with Santa about to swing" loading="lazy">
+        <img src="{{ '/assets/images/projects/flash-shots/santa-09-title.jpg' | relative_url }}" alt="Santa In Hell title screen: Santa chained up over Play, Credits and More Games" loading="lazy">
+        <figcaption>The title screen</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/santa-10-your-last-chance.jpg' | relative_url }}" alt="A hanging sign in the tutorial: your last chance" loading="lazy">
+        <figcaption>The tutorial</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/santa-11-hoop-over-lava.jpg' | relative_url }}" alt="A hoop hanging over a pit of lava" loading="lazy">
         <figcaption>A hoop to swing across the lava</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/santa-bull.jpg' | relative_url }}" alt="Santa near a black bull and an arched door in a dark cave" loading="lazy">
-        <figcaption>The black bull's cave</figcaption>
+        <img src="{{ '/assets/images/projects/flash-shots/santa-12-the-bull.jpg' | relative_url }}" alt="Santa facing a black bull by an arched door" loading="lazy">
+        <figcaption>The bull</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/santa-boulder.jpg' | relative_url }}" alt="A glowing boulder rolling towards Santa by an arched door" loading="lazy">
+        <img src="{{ '/assets/images/projects/flash-shots/santa-13-crushers.jpg' | relative_url }}" alt="Three crushers above a rock ledge" loading="lazy">
+        <figcaption>Crushers</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/santa-14-boulder.jpg' | relative_url }}" alt="A glowing boulder rolling towards Santa" loading="lazy">
         <figcaption>Boulders</figcaption>
     </figure>
 </div>
 </div>
-<div class="project-pair">
-    <figure>
-        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/santa-hoop.jpg' | relative_url }}">
+<figure class="game-video">
+        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/santa-11-hoop-over-lava.jpg' | relative_url }}">
             <source src="{{ '/assets/videos/flash/santa-in-hell.mp4' | relative_url }}" type="video/mp4">
         </video>
-        <figcaption>A playthrough: buttons, a hoop over the lava and the bull's cave</figcaption>
-    </figure>
-    <figure>
-        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/santa-sleigh.jpg' | relative_url }}">
-            <source src="{{ '/assets/videos/flash/santa-in-hell-intro.mp4' | relative_url }}" type="video/mp4">
-        </video>
-        <figcaption>The title, the story so far and the tutorial</figcaption>
-    </figure>
-</div>
-<p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/357910" target="_blank" rel="noopener">Play Santa in Hell <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
+        <figcaption>A playthrough: buttons, a hoop over the lava and the bull’s cave</figcaption>
+</figure>
 
 <h2 id="rocket-car">Rocket Car (2007)</h2>
+<p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/370688" target="_blank" rel="noopener">Play Rocket Car <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
 <p>A platform-puzzle game across 30 levels of moving platforms and obstacles. Our biggest hit on Newgrounds, with over 530,000 plays there alone.</p>
-<div class="shot-carousel" style="--ar: 7 / 4">
+<div class="shot-carousel">
 <div class="shot-track">
     <figure>
         <img src="{{ '/assets/images/projects/flash-shots/rocket-car.jpg' | relative_url }}" alt="Rocket Car main menu: Play, Instructions and Credits buttons on purple" loading="lazy">
@@ -171,183 +220,125 @@ image: /assets/images/projects/flash-games.jpg
         <img src="{{ '/assets/images/projects/flash-shots/rocket-car-level1.jpg' | relative_url }}" alt="Rocket Car level 1: the blue car firing its rocket up towards the exit door" loading="lazy">
         <figcaption>Level 1</figcaption>
     </figure>
-    <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-level14.jpg' | relative_url }}" alt="Level 14: tilting white platforms on a green background" loading="lazy">
-        <figcaption>Level 14: tilting platforms</figcaption>
-    </figure>
-    <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-level15.jpg' | relative_url }}" alt="Level 15: black bars sliding across a teal sky above a ramp" loading="lazy">
-        <figcaption>Level 15: deadly black bars</figcaption>
-    </figure>
-    <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-level21.jpg' | relative_url }}" alt="Level 21: platforms above a row of striped pillars on purple" loading="lazy">
-        <figcaption>Level 21</figcaption>
-    </figure>
-    <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-level22.jpg' | relative_url }}" alt="Level 22: spinning crosses of blue panels on red" loading="lazy">
-        <figcaption>Level 22: spinning blades</figcaption>
-    </figure>
-    <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-level23.jpg' | relative_url }}" alt="Level 23: spiked mines among small platforms on magenta" loading="lazy">
-        <figcaption>Level 23: mines</figcaption>
-    </figure>
-    <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-level25.jpg' | relative_url }}" alt="Level 25: a row of spiked mines across a brown sky" loading="lazy">
-        <figcaption>Level 25</figcaption>
-    </figure>
-    <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-level29.jpg' | relative_url }}" alt="Level 29: a white maze of corridors on black" loading="lazy">
-        <figcaption>Level 29: the maze</figcaption>
-    </figure>
-    <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-thanks.jpg' | relative_url }}" alt="The ending: thanks for playing, in white on black" loading="lazy">
-        <figcaption>The end</figcaption>
-    </figure>
 </div>
 </div>
-<div class="project-pair">
-    <figure>
+<figure class="game-video">
         <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/rocket-car-level3.jpg' | relative_url }}">
             <source src="{{ '/assets/videos/flash/rocket-car.mp4' | relative_url }}" type="video/mp4">
         </video>
         <figcaption>A playthrough: levels 1 to 5</figcaption>
-    </figure>
-    <figure>
-        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/rocket-car-level29.jpg' | relative_url }}">
-            <source src="{{ '/assets/videos/flash/rocket-car-ending.mp4' | relative_url }}" type="video/mp4">
-        </video>
-        <figcaption>The last two levels and the ending</figcaption>
-    </figure>
-</div>
-<div class="project-pair">
-    <figure>
-        <iframe class="yt" src="https://www.youtube-nocookie.com/embed/dcpXitJwJQs" title="Rocket Car playthrough" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        <figcaption>A longer playthrough on YouTube</figcaption>
-    </figure>
-</div>
-<p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/370688" target="_blank" rel="noopener">Play Rocket Car <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
+</figure>
 
 <h2 id="rocket-car-2">Rocket Car 2 (2007)</h2>
+<p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/458381" target="_blank" rel="noopener">Play Rocket Car 2 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
 <p>The sequel, with the engine, graphics and gameplay overhauled: new kinds of level, bosses, a choice of cars and high scores.</p>
-<div class="shot-carousel" style="--ar: 7 / 5">
+<div class="shot-carousel">
 <div class="shot-track">
     <figure>
-        <img src="{{ '/assets/images/projects/flash-rocketcar.jpg' | relative_url }}" alt="Rocket Car 2 mid-level: a pink car leaping factory chimneys against a blue sky" loading="lazy">
-        <figcaption>Level 2: the factory</figcaption>
+        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-2-menu.jpg' | relative_url }}" alt="Rocket Car II menu: the blue car over Play, Highscores and More Games" loading="lazy">
+        <figcaption>The main menu</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-2-level1.jpg' | relative_url }}" alt="Rocket Car 2 level 1: the pink car rocketing up from a small platform" loading="lazy">
+        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-2-car-select.jpg' | relative_url }}" alt="Select a car: eight cars to choose from" loading="lazy">
+        <figcaption>Choose a car</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-2-level1.jpg' | relative_url }}" alt="Level 1: platforms over blue stars and factory chimneys" loading="lazy">
         <figcaption>Level 1</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-2-level4.jpg' | relative_url }}" alt="Level 4: a crescent moon over a conveyor and spiked mines on violet" loading="lazy">
+        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-2-level3.jpg' | relative_url }}" alt="Level 3: mountains in violet" loading="lazy">
+        <figcaption>Level 3</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-2-level4.jpg' | relative_url }}" alt="Level 4: a crescent moon over a conveyor and a spiked mine" loading="lazy">
         <figcaption>Level 4</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-2-level7.jpg' | relative_url }}" alt="Level 7: a city skyline on a floating island" loading="lazy">
-        <figcaption>Level 7</figcaption>
+        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-2-level6.jpg' | relative_url }}" alt="Level 6: a floating island city in pink" loading="lazy">
+        <figcaption>Level 6</figcaption>
     </figure>
     <figure>
         <img src="{{ '/assets/images/projects/flash-shots/rocket-car-2-level8.jpg' | relative_url }}" alt="Level 8: bunting strung between red pillars, with spiked mines" loading="lazy">
         <figcaption>Level 8</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-2-level16.jpg' | relative_url }}" alt="Level 16: a pirate ship silhouetted against a setting sun on green" loading="lazy">
-        <figcaption>Level 16: the pirate ship</figcaption>
+        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-2-level10.jpg' | relative_url }}" alt="Level 10: a desert dusk with pyramids" loading="lazy">
+        <figcaption>Level 10</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-2-level11.jpg' | relative_url }}" alt="Level 11: a flying saucer among golden clouds" loading="lazy">
+        <figcaption>Level 11</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-2-level12.jpg' | relative_url }}" alt="Level 12: a domed temple in a golden desert" loading="lazy">
+        <figcaption>Level 12</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-2-level14.jpg' | relative_url }}" alt="Level 14: green hills and pine trees under a crescent moon" loading="lazy">
+        <figcaption>Level 14</figcaption>
     </figure>
     <figure>
         <img src="{{ '/assets/images/projects/flash-shots/rocket-car-2-level17.jpg' | relative_url }}" alt="Level 17: a turquoise castle among clouds and spiked mines" loading="lazy">
-        <figcaption>Level 17: the castle</figcaption>
+        <figcaption>Level 17</figcaption>
     </figure>
     <figure>
         <img src="{{ '/assets/images/projects/flash-shots/rocket-car-2-level20.jpg' | relative_url }}" alt="Level 20: hot-air balloons drifting behind white walls" loading="lazy">
-        <figcaption>Level 20: balloons</figcaption>
+        <figcaption>Level 20</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-2-level23.jpg' | relative_url }}" alt="Level 23: a giant octopus silhouette under the platforms" loading="lazy">
-        <figcaption>Level 23: the octopus</figcaption>
+        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-2-level21.jpg' | relative_url }}" alt="Level 21: a purple city skyline and a tipping platform" loading="lazy">
+        <figcaption>Level 21</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-2-level24.jpg' | relative_url }}" alt="Level 24: a whale silhouette in a deep red sea" loading="lazy">
-        <figcaption>Level 24: the whale</figcaption>
-    </figure>
-    <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-2-level27.jpg' | relative_url }}" alt="Level 27: brown hills with telegraph wires and a spiked mine" loading="lazy">
-        <figcaption>Level 27</figcaption>
-    </figure>
-    <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-2-boss.jpg' | relative_url }}" alt="Level 31: the final boss, a star on wheels, below two long shelves" loading="lazy">
-        <figcaption>Level 31: the final boss</figcaption>
+        <img src="{{ '/assets/images/projects/flash-shots/rocket-car-2-level22.jpg' | relative_url }}" alt="Level 22: the car rocketing through a cloud of spiked mines" loading="lazy">
+        <figcaption>Level 22</figcaption>
     </figure>
 </div>
 </div>
-<div class="project-pair">
-    <figure>
-        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/rocket-car-2-level4.jpg' | relative_url }}">
+<figure class="game-video">
+        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/rocket-car-2-level17.jpg' | relative_url }}">
             <source src="{{ '/assets/videos/flash/rocket-car-2.mp4' | relative_url }}" type="video/mp4">
         </video>
-        <figcaption>A playthrough: choosing a car, then levels 1 to 5</figcaption>
-    </figure>
-    <figure>
-        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/rocket-car-2-boss.jpg' | relative_url }}">
-            <source src="{{ '/assets/videos/flash/rocket-car-2-late.mp4' | relative_url }}" type="video/mp4">
-        </video>
-        <figcaption>Level 30, then the final boss</figcaption>
-    </figure>
-</div>
-<div class="project-pair">
-    <figure>
-        <iframe class="yt" src="https://www.youtube-nocookie.com/embed/CwFz45CASIY" title="Rocket Car 2 walkthrough, levels 1–25" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        <figcaption>Walkthrough on YouTube, levels 1–25</figcaption>
-    </figure>
-</div>
-<p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/458381" target="_blank" rel="noopener">Play Rocket Car 2 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
+        <figcaption>A playthrough: levels 16 and 17</figcaption>
+</figure>
 
 <h2 id="bomb-detonator">Bomb Detonator (2007)</h2>
+<p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/412338" target="_blank" rel="noopener">Play Bomb Detonator <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
 <p>A short mini-game: chase down bombs and deactivate them before they detonate. Small, but our most played: more than 900,000 plays.</p>
 <div class="shot-carousel">
 <div class="shot-track">
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/03.jpg' | relative_url }}" alt="Bomb Detonator menu: a lit bomb in the title over an old map" loading="lazy">
+        <img src="{{ '/assets/images/projects/flash-shots/bomb-detonator-menu.jpg' | relative_url }}" alt="Bomb Detonator menu: a lit bomb in the title over an old map" loading="lazy">
         <figcaption>The main menu</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/04.jpg' | relative_url }}" alt="Bomb Detonator: the yellow buggy dodging white trucks on sand" loading="lazy">
-        <figcaption>Dodging trucks</figcaption>
+        <img src="{{ '/assets/images/projects/flash-shots/bomb-detonator-level1.jpg' | relative_url }}" alt="Level 1: the yellow buggy heading past a white truck" loading="lazy">
+        <figcaption>Level 1</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/bomb-detonator-bombs.jpg' | relative_url }}" alt="Bomb Detonator level 2: the buggy between two bombs ringed in green" loading="lazy">
-        <figcaption>Two bombs at once</figcaption>
+        <img src="{{ '/assets/images/projects/flash-shots/bomb-detonator-level3-bomb.jpg' | relative_url }}" alt="Level 3: the buggy heading for a bomb in a blue ring" loading="lazy">
+        <figcaption>Heading for a bomb</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/bomb-detonator-defuse.jpg' | relative_url }}" alt="The buggy driving over a bomb ringed in green" loading="lazy">
-        <figcaption>Defusing a bomb</figcaption>
-    </figure>
-    <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/bomb-detonator-level4.jpg' | relative_url }}" alt="A big level 4 banner over the buggy's tyre tracks" loading="lazy">
-        <figcaption>Level 4</figcaption>
-    </figure>
-    <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/bomb-detonator-invincible.jpg' | relative_url }}" alt="The buggy on a pale green ground after an invincibility pickup" loading="lazy">
-        <figcaption>Invincible for a few seconds</figcaption>
-    </figure>
-    <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/bomb-detonator-trucks.jpg' | relative_url }}" alt="Two white trucks closing in on the buggy near a bomb" loading="lazy">
+        <img src="{{ '/assets/images/projects/flash-shots/bomb-detonator-level5.jpg' | relative_url }}" alt="Level 5: two trucks closing in on the buggy" loading="lazy">
         <figcaption>Trucks closing in</figcaption>
     </figure>
-</div>
-</div>
-<div class="project-pair">
     <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/bomb-detonator-game-over.jpg' | relative_url }}" alt="The You Lost screen: survived 46 seconds, 125 points" loading="lazy">
+        <figcaption>Game over</figcaption>
+    </figure>
+</div>
+</div>
+<figure class="game-video">
         <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/bomb-detonator-level3.jpg' | relative_url }}">
             <source src="{{ '/assets/videos/flash/bomb-detonator.mp4' | relative_url }}" type="video/mp4">
         </video>
         <figcaption>A playthrough: the first five levels</figcaption>
-    </figure>
-</div>
-<p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/412338" target="_blank" rel="noopener">Play Bomb Detonator <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
+</figure>
 
 <h2 id="the-ultimate-gamer-challenge">The Ultimate Gamer Challenge (2008)</h2>
+<p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/469248" target="_blank" rel="noopener">Play The Ultimate Gamer Challenge <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
 <p>Twenty mini-games that test the skills games demand of you. The best loved of all our games, rated 4.25 out of 5 on Newgrounds.</p>
 <div class="shot-carousel">
 <div class="shot-track">
@@ -377,64 +368,41 @@ image: /assets/images/projects/flash-games.jpg
     </figure>
 </div>
 </div>
-<p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/469248" target="_blank" rel="noopener">Play The Ultimate Gamer Challenge <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
 
 <h2 id="fruit-catcher">Fruit Catcher (2008)</h2>
+<p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/526063" target="_blank" rel="noopener">Play Fruit Catcher <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a><span class="play-note">Needs the Newgrounds Player app on Windows.</span></p>
 <p>A mini arcade game of balloons and explosions: fight through levels, enemies and power-ups.</p>
-<div class="project-pair">
+<div class="shot-carousel">
+<div class="shot-track">
     <figure>
         <img src="{{ '/assets/images/projects/flash-shots/01.jpg' | relative_url }}" alt="Fruit Catcher title screen: hot-air balloons over an orange treetop frame" loading="lazy">
+        <figcaption>The title screen</figcaption>
     </figure>
     <figure>
         <img src="{{ '/assets/images/projects/flash-shots/02.jpg' | relative_url }}" alt="Fruit Catcher mid-game: balloons drifting over a sunset lake, with a Bananarama bonus" loading="lazy">
+        <figcaption>Bananarama!</figcaption>
     </figure>
 </div>
-<p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/526063" target="_blank" rel="noopener">Play Fruit Catcher <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a><span class="play-note">Needs the Newgrounds Player app on Windows.</span></p>
+</div>
 
 <h2 id="ice-cream-adventure">Hansjürgen von Eckleburt's Excellent Ice Cream Adventure (2008)</h2>
+<p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/500497" target="_blank" rel="noopener">Play Ice Cream Adventure <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
 <p>It's hot out. Keep your ice cream from melting by staying beneath the clouds, and jump on enemies Mario-style.</p>
-<div class="shot-carousel" style="--ar: 7 / 5">
+<div class="shot-carousel">
 <div class="shot-track">
     <figure>
         <img src="{{ '/assets/images/projects/flash-hansjurgen.jpg' | relative_url }}" alt="Hansjürgen, mid-adventure on the beach" loading="lazy">
         <figcaption>Hansjürgen on the beach</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/ice-cream-intro.jpg' | relative_url }}" alt="Hansjürgen by a striped beach hut, with Erik explaining the controls" loading="lazy">
-        <figcaption>Erik explains the rules</figcaption>
-    </figure>
-    <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/ice-cream-post.jpg' | relative_url }}" alt="A crab scuttling past a letterbox and a parcel on the sand" loading="lazy">
-        <figcaption>Parcels to deliver</figcaption>
-    </figure>
-    <figure>
         <img src="{{ '/assets/images/projects/flash-shots/ice-cream-combo.jpg' | relative_url }}" alt="Hansjürgen carrying a parcel through the shade of a cloud, with a 2 COMBO! bonus after stomping two crabs" loading="lazy">
         <figcaption>A two-crab combo</figcaption>
     </figure>
-    <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/ice-cream-seagull.jpg' | relative_url }}" alt="A seagull swooping at Hansjürgen as he jumps between clouds" loading="lazy">
-        <figcaption>Seagulls</figcaption>
-    </figure>
-    <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/ice-cream-oh-noez.jpg' | relative_url }}" alt="OH NOEZ! in big letters as Hansjürgen walks in the sun" loading="lazy">
-        <figcaption>OH NOEZ!</figcaption>
-    </figure>
-    <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/ice-cream-crab.jpg' | relative_url }}" alt="Hansjürgen leaping with a parcel above a crab, next to the letterbox" loading="lazy">
-        <figcaption>Nearly at the letterbox</figcaption>
-    </figure>
 </div>
 </div>
-<div class="project-pair">
-    <figure>
+<figure class="game-video">
         <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/ice-cream-crab-stomp.jpg' | relative_url }}">
             <source src="{{ '/assets/videos/flash/ice-cream-adventure.mp4' | relative_url }}" type="video/mp4">
         </video>
         <figcaption>A playthrough: keeping to the shade and stomping crabs</figcaption>
-    </figure>
-    <figure>
-        <iframe class="yt" src="https://www.youtube-nocookie.com/embed/LZnF3dEjKNM" title="Ice Cream Adventure playthrough" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        <figcaption>A playthrough on YouTube</figcaption>
-    </figure>
-</div>
-<p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/500497" target="_blank" rel="noopener">Play Ice Cream Adventure <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
+</figure>
