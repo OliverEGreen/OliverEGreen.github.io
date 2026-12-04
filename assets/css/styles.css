@@ -596,6 +596,10 @@ article.post.project-page figcaption, article.post .project figcaption {
   transition: background-color .2s ease, color .2s ease;
 }
 .lightbox-close:hover { background: var(--accent-deep); color: var(--bg); }
+.lightbox-step { position: fixed; top: 50%; transform: translateY(-50%); }
+.lightbox-step.prev { left: 16px; }
+.lightbox-step.next { right: 16px; }
+.lightbox-step[hidden] { display: none; }
 
 /* ---------- Project card grid: dark tiles, randomised corners ---------- */
 .pgrid { position: relative; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 18px; margin: 26px 0 12px; }
@@ -676,16 +680,26 @@ article.post .play-note { font-size: 13.5px; color: var(--ink-faint); }
   scroll-behavior: smooth; overscroll-behavior-x: contain; scrollbar-width: none;
 }
 .shot-track::-webkit-scrollbar { display: none; }
-article.post .shot-track figure { flex: 0 0 82%; margin: 0; scroll-snap-align: center; }
-article.post .shot-track img { width: 100%; height: auto; aspect-ratio: var(--ar, 14 / 11); object-fit: cover; margin: 0; }
-.shot-nav { display: flex; align-items: center; justify-content: center; gap: 14px; margin-top: 12px; font-family: var(--sans); font-size: 13.5px; color: var(--ink-faint); font-variant-numeric: tabular-nums; }
-.shot-nav button {
-  width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--rule); background: var(--bg);
-  color: var(--ink); font-size: 17px; line-height: 1; cursor: pointer; transition: background .15s ease, opacity .15s ease;
+article.post .shot-track figure { flex: 0 0 auto; margin: 0; scroll-snap-align: center; }
+/* Fixed-height strip; each screenshot keeps its own shape (the ratio is only a placeholder until it loads). */
+article.post .shot-track img { height: 230px; width: auto; max-width: none; aspect-ratio: auto var(--ar, 14 / 11); margin: 0; }
+article.post .shot-track figcaption { max-width: 100%; }
+/* Round dark arrow buttons with a white ring, used over carousels and in the lightbox. */
+.shot-btn, .lightbox-step {
+  width: 44px; height: 44px; padding: 0; border-radius: 50%;
+  display: grid; place-items: center; cursor: pointer;
+  background: rgba(22, 21, 18, 0.78); border: 2px solid #fff; color: #fff;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+  transition: background-color .15s ease, transform .15s ease;
 }
-.shot-nav button:hover { background: var(--tint); }
-.shot-nav button:disabled { opacity: .35; cursor: default; }
-@media (max-width: 600px) { article.post .shot-track figure { flex-basis: 92%; } }
+.shot-btn svg, .lightbox-step svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.shot-btn:hover, .lightbox-step:hover { background: rgba(22, 21, 18, 0.95); }
+.shot-btn:focus-visible, .lightbox-step:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.shot-btn { position: absolute; top: var(--btn-top, 45%); transform: translateY(-50%); z-index: 2; }
+.shot-btn:active { transform: translateY(-50%) scale(.94); }
+.shot-btn.prev { left: 12px; }
+.shot-btn.next { right: 12px; }
+@media (max-width: 600px) { article.post .shot-track img { height: 180px; } }
 
 article.post p.projects-fun-link { font-family: var(--sans); font-size: 14.5px; color: var(--ink-soft); margin-top: 44px; }
 

@@ -545,39 +545,74 @@
     if (input && err) input.addEventListener('input', function () { err.hidden = true; });
   });
 
-  // 7b) Screenshot carousels: the strip scroll-snaps on its own; add prev/next arrows and an "n / N" counter.
+  // 7b) Screenshot carousels: the strip scroll-snaps on its own; add prev/next buttons over the images,
+  //     left/right keys when focused, wrap-around, and a gentle auto-rotate while the carousel is on screen
+  //     (paused on hover/focus, after a manual step, while the lightbox is open, and for reduced motion).
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var chevron = function (dir) {
+    return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + (dir < 0 ? 'M14.5 5.5 8 12l6.5 6.5' : 'M9.5 5.5 16 12l-6.5 6.5') + '"/></svg>';
+  };
   document.querySelectorAll('.shot-carousel').forEach(function (c) {
     var track = c.querySelector('.shot-track');
     var slides = track ? track.children : [];
     if (slides.length < 2) return;
-    var nav = document.createElement('div');
-    nav.className = 'shot-nav';
-    nav.innerHTML = '<button type="button" aria-label="Previous screenshot">←</button><span aria-live="polite"></span><button type="button" aria-label="Next screenshot">→</button>';
-    c.appendChild(nav);
-    var prev = nav.children[0], count = nav.children[1], next = nav.children[2];
+    var prev = document.createElement('button'), next = document.createElement('button');
+    prev.type = next.type = 'button';
+    prev.className = 'shot-btn prev'; next.className = 'shot-btn next';
+    prev.setAttribute('aria-label', 'Previous screenshot'); next.setAttribute('aria-label', 'Next screenshot');
+    prev.innerHTML = chevron(-1); next.innerHTML = chevron(1);
+    c.appendChild(prev); c.appendChild(next);
+    track.tabIndex = 0;
+    track.setAttribute('aria-label', 'Screenshots: use the left and right arrow keys to move between them');
+    // Centre the buttons on the images (not on images + captions).
+    var placeButtons = function () {
+      var img = track.querySelector('img');
+      if (img && img.offsetHeight) c.style.setProperty('--btn-top', (img.offsetTop + img.offsetHeight / 2) + 'px');
+    };
+    placeButtons();
+    window.addEventListener('resize', placeButtons);
+    var firstImg = track.querySelector('img');
+    if (firstImg) firstImg.addEventListener('load', placeButtons);
+    var n = slides.length;
     var current = function () {
       var mid = track.scrollLeft + track.clientWidth / 2, best = 0, bestD = Infinity;
-      for (var i = 0; i < slides.length; i++) {
+      for (var i = 0; i < n; i++) {
         var s = slides[i], d = Math.abs(s.offsetLeft - track.offsetLeft + s.offsetWidth / 2 - mid);
         if (d < bestD) { bestD = d; best = i; }
       }
       return best;
     };
-    var go = function (i) {
-      var s = slides[Math.max(0, Math.min(slides.length - 1, i))];
-      track.scrollTo({ left: s.offsetLeft - track.offsetLeft - (track.clientWidth - s.offsetWidth) / 2 });
+    var go = function (i, instant) {
+      var s = slides[((i % n) + n) % n];
+      track.scrollTo({ left: s.offsetLeft - track.offsetLeft - (track.clientWidth - s.offsetWidth) / 2, behavior: instant ? 'auto' : 'smooth' });
     };
-    var update = function () {
-      var i = current();
-      count.textContent = (i + 1) + ' / ' + slides.length;
-      prev.disabled = i === 0;
-      next.disabled = i === slides.length - 1;
+    var restUntil = 0, hovering = false, onScreen = false, target = 0, targetT = 0;
+    // Quick repeated clicks build on the slide being scrolled to, not on wherever the strip is mid-animation.
+    var step = function (d) {
+      restUntil = Date.now() + 12000;
+      var from = Date.now() - targetT < 700 ? target : current();
+      target = ((from + d) % n + n) % n; targetT = Date.now();
+      go(target);
     };
-    prev.addEventListener('click', function () { go(current() - 1); });
-    next.addEventListener('click', function () { go(current() + 1); });
-    var raf = 0;
-    track.addEventListener('scroll', function () { if (!raf) raf = requestAnimationFrame(function () { raf = 0; update(); }); });
-    update();
+    c._step = step;
+    c._goTo = function (i) { restUntil = Date.now() + 12000; go(i, true); };
+    c._index = current;
+    prev.addEventListener('click', function () { step(-1); });
+    next.addEventListener('click', function () { step(1); });
+    track.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); step(e.key === 'ArrowLeft' ? -1 : 1); }
+    });
+    c.addEventListener('mouseenter', function () { hovering = true; });
+    c.addEventListener('mouseleave', function () { hovering = false; });
+    track.addEventListener('pointerdown', function () { restUntil = Date.now() + 12000; });
+    if (!reduceMotion && 'IntersectionObserver' in window) {
+      new IntersectionObserver(function (es) { onScreen = es[0].isIntersecting; }, { threshold: 0.6 }).observe(track);
+      setInterval(function () {
+        if (!onScreen || hovering || document.hidden || Date.now() < restUntil) return;
+        if (c.contains(document.activeElement) || document.querySelector('dialog.lightbox[open]')) return;
+        go(current() + 1);
+      }, 4500);
+    }
   });
 
   // 8) Lightbox: click a project image to see it whole, scaled to fit.
@@ -586,18 +621,43 @@
   if (lbTargets.length && window.HTMLDialogElement) {
     var dlg = document.createElement('dialog');
     dlg.className = 'lightbox';
-    dlg.innerHTML = '<figure><img alt=""><figcaption class="lightbox-caption"></figcaption></figure><button class="lightbox-close" aria-label="Close" type="button">\u00d7</button>';
+    dlg.innerHTML = '<figure><img alt=""><figcaption class="lightbox-caption"></figcaption></figure>' +
+      '<button class="lightbox-step prev" aria-label="Previous image" type="button" hidden>' + chevron(-1) + '</button>' +
+      '<button class="lightbox-step next" aria-label="Next image" type="button" hidden>' + chevron(1) + '</button>' +
+      '<button class="lightbox-close" aria-label="Close" type="button">\u00d7</button>';
     document.body.appendChild(dlg);
     var dlgImg = dlg.querySelector('img');
+    var lbPrev = dlg.querySelector('.lightbox-step.prev'), lbNext = dlg.querySelector('.lightbox-step.next');
+    // When opened from a carousel, the lightbox steps through that carousel's images (buttons or arrow keys).
+    var lbSet = null, lbIdx = 0, lbCarousel = null;
+    var show = function (img) {
+      dlgImg.src = img.currentSrc || img.src;
+      dlgImg.alt = img.alt || '';
+      var cap = img.closest('figure') ? img.closest('figure').querySelector('figcaption') : null;
+      dlg.querySelector('.lightbox-caption').textContent = cap ? cap.textContent : '';
+    };
+    var lbStep = function (d) {
+      if (!lbSet) return;
+      lbIdx = (lbIdx + d + lbSet.length) % lbSet.length;
+      show(lbSet[lbIdx]);
+      if (lbCarousel && lbCarousel._goTo) lbCarousel._goTo(lbIdx);
+    };
+    lbPrev.addEventListener('click', function () { lbStep(-1); });
+    lbNext.addEventListener('click', function () { lbStep(1); });
+    dlg.addEventListener('keydown', function (e) {
+      if (lbSet && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')) { e.preventDefault(); lbStep(e.key === 'ArrowLeft' ? -1 : 1); }
+    });
     dlg.querySelector('.lightbox-close').addEventListener('click', function () { dlg.close(); });
     dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
     lbTargets.forEach(function (img) {
       img.style.cursor = 'zoom-in';
       img.addEventListener('click', function () {
-        dlgImg.src = img.currentSrc || img.src;
-        dlgImg.alt = img.alt || '';
-        var cap = img.closest('figure') ? img.closest('figure').querySelector('figcaption') : null;
-        dlg.querySelector('.lightbox-caption').textContent = cap ? cap.textContent : '';
+        var track = img.closest('.shot-track');
+        lbSet = track ? Array.prototype.slice.call(track.querySelectorAll('figure img')) : null;
+        lbCarousel = track ? track.closest('.shot-carousel') : null;
+        lbIdx = lbSet ? lbSet.indexOf(img) : 0;
+        lbPrev.hidden = lbNext.hidden = !lbSet;
+        show(img);
         dlg.showModal();
       });
     });
