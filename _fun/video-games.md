@@ -134,10 +134,10 @@ image: /assets/images/projects/flash-games.jpg
 </div>
 <div class="project-pair">
     <figure>
-        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/bomb-detonator-level7.jpg' | relative_url }}">
+        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/bomb-detonator-level3.jpg' | relative_url }}">
             <source src="{{ '/assets/videos/flash/bomb-detonator.mp4' | relative_url }}" type="video/mp4">
         </video>
-        <figcaption>A playthrough: seven levels, 485 points</figcaption>
+        <figcaption>A playthrough: the first five levels</figcaption>
     </figure>
 </div>
 <p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/412338" target="_blank" rel="noopener">Play Bomb Detonator <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
