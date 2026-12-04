@@ -545,6 +545,41 @@
     if (input && err) input.addEventListener('input', function () { err.hidden = true; });
   });
 
+  // 7b) Screenshot carousels: the strip scroll-snaps on its own; add prev/next arrows and an "n / N" counter.
+  document.querySelectorAll('.shot-carousel').forEach(function (c) {
+    var track = c.querySelector('.shot-track');
+    var slides = track ? track.children : [];
+    if (slides.length < 2) return;
+    var nav = document.createElement('div');
+    nav.className = 'shot-nav';
+    nav.innerHTML = '<button type="button" aria-label="Previous screenshot">←</button><span aria-live="polite"></span><button type="button" aria-label="Next screenshot">→</button>';
+    c.appendChild(nav);
+    var prev = nav.children[0], count = nav.children[1], next = nav.children[2];
+    var current = function () {
+      var mid = track.scrollLeft + track.clientWidth / 2, best = 0, bestD = Infinity;
+      for (var i = 0; i < slides.length; i++) {
+        var s = slides[i], d = Math.abs(s.offsetLeft - track.offsetLeft + s.offsetWidth / 2 - mid);
+        if (d < bestD) { bestD = d; best = i; }
+      }
+      return best;
+    };
+    var go = function (i) {
+      var s = slides[Math.max(0, Math.min(slides.length - 1, i))];
+      track.scrollTo({ left: s.offsetLeft - track.offsetLeft - (track.clientWidth - s.offsetWidth) / 2 });
+    };
+    var update = function () {
+      var i = current();
+      count.textContent = (i + 1) + ' / ' + slides.length;
+      prev.disabled = i === 0;
+      next.disabled = i === slides.length - 1;
+    };
+    prev.addEventListener('click', function () { go(current() - 1); });
+    next.addEventListener('click', function () { go(current() + 1); });
+    var raf = 0;
+    track.addEventListener('scroll', function () { if (!raf) raf = requestAnimationFrame(function () { raf = 0; update(); }); });
+    update();
+  });
+
   // 8) Lightbox: click a project image to see it whole, scaled to fit.
   //    Native <dialog> supplies Esc-to-close and the backdrop for free.
   var lbTargets = document.querySelectorAll('article.post.project-page figure img, article.post .project figure img');

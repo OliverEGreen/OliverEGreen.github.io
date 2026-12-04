@@ -669,6 +669,24 @@ article.post .play-note { font-size: 13.5px; color: var(--ink-faint); }
   article.post .project img { height: 220px; }
   .project-pair { grid-template-columns: 1fr; }
 }
+/* Screenshot carousel: a scroll-snap strip (works without JS); site.js adds arrows and a counter. */
+.shot-carousel { position: relative; margin: 20px 0 24px; }
+.shot-track {
+  display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory;
+  scroll-behavior: smooth; overscroll-behavior-x: contain; scrollbar-width: none;
+}
+.shot-track::-webkit-scrollbar { display: none; }
+article.post .shot-track figure { flex: 0 0 82%; margin: 0; scroll-snap-align: center; }
+article.post .shot-track img { width: 100%; height: auto; aspect-ratio: var(--ar, 14 / 11); object-fit: cover; margin: 0; }
+.shot-nav { display: flex; align-items: center; justify-content: center; gap: 14px; margin-top: 12px; font-family: var(--sans); font-size: 13.5px; color: var(--ink-faint); font-variant-numeric: tabular-nums; }
+.shot-nav button {
+  width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--rule); background: var(--bg);
+  color: var(--ink); font-size: 17px; line-height: 1; cursor: pointer; transition: background .15s ease, opacity .15s ease;
+}
+.shot-nav button:hover { background: var(--tint); }
+.shot-nav button:disabled { opacity: .35; cursor: default; }
+@media (max-width: 600px) { article.post .shot-track figure { flex-basis: 92%; } }
+
 article.post p.projects-fun-link { font-family: var(--sans); font-size: 14.5px; color: var(--ink-soft); margin-top: 44px; }
 
 /* ---------- Contact form ---------- */
