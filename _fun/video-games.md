@@ -259,7 +259,6 @@ image: /assets/images/projects/flash-games-mosaic.jpg
 
 <h2 id="rocket-car">Rocket Car (2007)</h2>
 <p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/370688" target="_blank" rel="noopener">Play Rocket Car <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
-<p>A platform-puzzle game across 30 levels of moving platforms and obstacles. Our biggest hit on Newgrounds, with over 530,000 plays there alone.</p>
 <p>Rocket Car was our first game where I'd say we introduced a new mechanic: it was a platform game that required you to solve puzzles by collecting fuel in your car and then using your limited fuel to fly around, avoid obstacles and turn on switches to reach the escape gate.</p>
 <p>It was a chance for me to teach myself a more minimal graphical style, and I took great joy in designing each of the levels (in retrospect, some of the levels are perhaps a little bit too hard). This was our biggest hit on Newgrounds, where we had over 530,000 plays, and it was syndicated to many other websites (or just stolen).</p>
 <div class="shot-carousel">
