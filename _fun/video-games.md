@@ -25,11 +25,6 @@ image: /assets/images/projects/flash-games-mosaic.jpg
 <h2 id="fun-hats" class="game-title">Fun Hats (2005)</h2>
 <p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/250687" target="_blank" rel="noopener">Play Fun Hats <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
 <p>The Wild West has been taken over by an evil corporation called Fun Hats, and it's your job to shoot your way through its cowboys. Looking back, this one is a bit of a fever dream. It was a bunch of fun, dumb ideas that we had, and we just chucked them all together. The gameplay mechanics are a little shaky, but it was our first introduction to storytelling, characters, visual graphics. Go easy on us. We were just dumb kids.</p>
-<figure class="game-video">
-        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/gundomination-menu.jpg' | relative_url }}">
-            <source src="{{ '/assets/videos/flash/gundomination.mp4' | relative_url }}" type="video/mp4">
-        </video>
-</figure>
 <div class="shot-carousel">
 <div class="shot-track">
     <figure>
@@ -42,6 +37,11 @@ image: /assets/images/projects/flash-games-mosaic.jpg
 <h2 id="gundomination" class="game-title">Gundomination (2005)</h2>
 <p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/263565" target="_blank" rel="noopener">Play Gundomination <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
 <p>After a long night in the pub, Heero is hammered and ready for violence: punch buildings, kick cars and swat aircraft across several levels. This one was pretty quick to put together and has a fairly simple idea: We just wanted to make a rampage game using one of our favourite characters. There was a little bit of Grand Theft Auto's escalation system where the more damage you did, the more trouble you got in, the more that the government brings in the heavy artillery to take you down.</p>
+<figure class="game-video">
+        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/gundomination-menu.jpg' | relative_url }}">
+            <source src="{{ '/assets/videos/flash/gundomination.mp4' | relative_url }}" type="video/mp4">
+        </video>
+</figure>
 <div class="shot-carousel">
 <div class="shot-track">
     <figure>
@@ -427,11 +427,6 @@ image: /assets/images/projects/flash-games-mosaic.jpg
 <h2 id="fruit-catcher" class="game-title">Fruit Catcher (2008)</h2>
 <p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/526063" target="_blank" rel="noopener">Play Fruit Catcher <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a><span class="play-note">Needs the Newgrounds Player app on Windows.</span></p>
 <p>Fruit Catcher was made during a spate of mini-games we created, perhaps deciding to take a break from the bigger, more involved mechanics to release smaller games faster. It's just a slightly original idea where you'd play as a hot air balloon with a cannon attached, and you'd basically go to war and defeat your enemies, shooting cannons at each other in the sky, while simultaneously trying to collect fruit that's falling from the trees above. It didn't make a ton of sense, and it didn't need to make a ton of sense. It was a simple, fun game.</p>
-<figure class="game-video">
-        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/ice-cream-title.jpg' | relative_url }}">
-            <source src="{{ '/assets/videos/flash/ice-cream-adventure.mp4' | relative_url }}" type="video/mp4">
-        </video>
-</figure>
 <div class="shot-carousel">
 <div class="shot-track">
     <figure>
@@ -449,6 +444,11 @@ image: /assets/images/projects/flash-games-mosaic.jpg
 <p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/500497" target="_blank" rel="noopener">Play Ice Cream Adventure <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
 <p>Hans-Jürgen was one of our final mini-games, and clearly I was feeling in a very random mood. I wanted to create a vibrant, silly world the user could step into and lose themselves for a few minutes.</p>
 <p>I experimented with an ice-cream colour palette (obviously) and a kooky style of humour. You run along the beach and collect packages for your friend Erik (who pays you in ice cream) avoiding hostile beach critters along the way. And watch out, it's hot outside and your ice cream is already melting!</p>
+<figure class="game-video">
+        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/ice-cream-title.jpg' | relative_url }}">
+            <source src="{{ '/assets/videos/flash/ice-cream-adventure.mp4' | relative_url }}" type="video/mp4">
+        </video>
+</figure>
 <div class="shot-carousel">
 <div class="shot-track">
     <figure>
