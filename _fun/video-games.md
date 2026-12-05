@@ -437,38 +437,6 @@ image: /assets/images/projects/flash-games.jpg
         <figcaption>A playthrough: the first five levels</figcaption>
 </figure>
 
-<h2 id="the-ultimate-gamer-challenge">The Ultimate Gamer Challenge (2008)</h2>
-<p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/469248" target="_blank" rel="noopener">Play The Ultimate Gamer Challenge <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
-<p>Twenty mini-games that test the skills games demand of you. The best loved of all our games, rated 4.25 out of 5 on Newgrounds.</p>
-<div class="shot-carousel">
-<div class="shot-track">
-    <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/05.jpg' | relative_url }}" alt="A pirate with a cannon on a grassy cliff, aiming at a target in the sky" loading="lazy">
-        <figcaption>Aim</figcaption>
-    </figure>
-    <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/06.jpg' | relative_url }}" alt="A small ship dodging spiked mines on a dark red field" loading="lazy">
-        <figcaption>Dodge</figcaption>
-    </figure>
-    <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/07.jpg' | relative_url }}" alt="Falling letter blocks above a Book Sale Today banner and a silhouetted queue" loading="lazy">
-        <figcaption>Spell</figcaption>
-    </figure>
-    <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/08.jpg' | relative_url }}" alt="A growing beanstalk climbing past a planet, with a click counter" loading="lazy">
-        <figcaption>Click</figcaption>
-    </figure>
-    <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/09.jpg' | relative_url }}" alt="Spoof instant-messenger windows: omg type lol into google" loading="lazy">
-        <figcaption>Type</figcaption>
-    </figure>
-    <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/10.jpg' | relative_url }}" alt="Keen Eyes! minigame: three coloured balls on a scratchy black background" loading="lazy">
-        <figcaption>Keen Eyes!</figcaption>
-    </figure>
-</div>
-</div>
-
 <h2 id="fruit-catcher">Fruit Catcher (2008)</h2>
 <p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/526063" target="_blank" rel="noopener">Play Fruit Catcher <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a><span class="play-note">Needs the Newgrounds Player app on Windows.</span></p>
 <p>A mini arcade game of balloons and explosions: fight through levels, enemies and power-ups.</p>
@@ -545,4 +513,42 @@ image: /assets/images/projects/flash-games.jpg
             <source src="{{ '/assets/videos/flash/ice-cream-adventure.mp4' | relative_url }}" type="video/mp4">
         </video>
         <figcaption>A playthrough: keeping to the shade and stomping crabs</figcaption>
+</figure>
+
+<h2 id="the-ultimate-gamer-challenge">The Ultimate Gamer Challenge (2008)</h2>
+<p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/469248" target="_blank" rel="noopener">Play The Ultimate Gamer Challenge <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
+<p>Twenty mini-games that test the skills games demand of you. The best loved of all our games, rated 4.25 out of 5 on Newgrounds.</p>
+<div class="shot-carousel">
+<div class="shot-track">
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/05.jpg' | relative_url }}" alt="A pirate with a cannon on a grassy cliff, aiming at a target in the sky" loading="lazy">
+        <figcaption>Aim</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/06.jpg' | relative_url }}" alt="A small ship dodging spiked mines on a dark red field" loading="lazy">
+        <figcaption>Dodge</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/07.jpg' | relative_url }}" alt="Falling letter blocks above a Book Sale Today banner and a silhouetted queue" loading="lazy">
+        <figcaption>Spell</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/08.jpg' | relative_url }}" alt="A growing beanstalk climbing past a planet, with a click counter" loading="lazy">
+        <figcaption>Click</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/09.jpg' | relative_url }}" alt="Spoof instant-messenger windows: omg type lol into google" loading="lazy">
+        <figcaption>Type</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/10.jpg' | relative_url }}" alt="Keen Eyes! minigame: three coloured balls on a scratchy black background" loading="lazy">
+        <figcaption>Keen Eyes!</figcaption>
+    </figure>
+</div>
+</div>
+<figure class="game-video">
+        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/ugc-epic-win.jpg' | relative_url }}">
+            <source src="{{ '/assets/videos/flash/ultimate-gamer-challenge-highlights.mp4' | relative_url }}" type="video/mp4">
+        </video>
+        <figcaption>Highlights: a few seconds from each of the twenty challenges, all the way to an Epic Win</figcaption>
 </figure>
