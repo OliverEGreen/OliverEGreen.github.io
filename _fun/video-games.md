@@ -22,9 +22,14 @@ image: /assets/images/projects/flash-games-mosaic.jpg
 
 
 
-<h2 id="fun-hats">Fun Hats (2005)</h2>
+<h2 id="fun-hats" class="game-title">Fun Hats (2005)</h2>
 <p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/250687" target="_blank" rel="noopener">Play Fun Hats <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
 <p>The Wild West has been taken over by an evil corporation called Fun Hats, and it's your job to shoot your way through its cowboys. Looking back, this one is a bit of a fever dream. It was a bunch of fun, dumb ideas that we had, and we just chucked them all together. The gameplay mechanics are a little shaky, but it was our first introduction to storytelling, characters, visual graphics. Go easy on us. We were just dumb kids.</p>
+<figure class="game-video">
+        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/gundomination-menu.jpg' | relative_url }}">
+            <source src="{{ '/assets/videos/flash/gundomination.mp4' | relative_url }}" type="video/mp4">
+        </video>
+</figure>
 <div class="shot-carousel">
 <div class="shot-track">
     <figure>
@@ -34,7 +39,7 @@ image: /assets/images/projects/flash-games-mosaic.jpg
 </div>
 </div>
 
-<h2 id="gundomination">Gundomination (2005)</h2>
+<h2 id="gundomination" class="game-title">Gundomination (2005)</h2>
 <p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/263565" target="_blank" rel="noopener">Play Gundomination <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
 <p>After a long night in the pub, Heero is hammered and ready for violence: punch buildings, kick cars and swat aircraft across several levels. This one was pretty quick to put together and has a fairly simple idea: We just wanted to make a rampage game using one of our favourite characters. There was a little bit of Grand Theft Auto's escalation system where the more damage you did, the more trouble you got in, the more that the government brings in the heavy artillery to take you down.</p>
 <div class="shot-carousel">
@@ -65,17 +70,17 @@ image: /assets/images/projects/flash-games-mosaic.jpg
     </figure>
 </div>
 </div>
-<figure class="game-video">
-        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/gundomination-menu.jpg' | relative_url }}">
-            <source src="{{ '/assets/videos/flash/gundomination.mp4' | relative_url }}" type="video/mp4">
-        </video>
-</figure>
 
-<h2 id="battle-pirates">Battle Pirates (2006)</h2>
+<h2 id="battle-pirates" class="game-title">Battle Pirates (2006)</h2>
 <p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/310771" target="_blank" rel="noopener">Play Battle Pirates <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
 <p>Battle Pirates was a huge step up for us in terms of complexity. Again, it was a tribute to something we loved, the game Worms Armageddon for PC. We wanted to see if we could rebuild that feature by feature, and so many of the mechanics were new to us.</p>
 <p>There was a leaderboard, the ability to save and retrieve your game state so you can come back to it. There was the ability to build custom teams and to customise everything about those teams. And then there was the ability to play against the computer, which was a very deterministic early attempt at some kind of artificial intelligence.</p>
 <p>Overall, I can't believe we pulled it off! Perhaps it was our youthful hard-headedness that meant we'd just find a solution wherever we had to. It worked. And it's still kind of fun to play. I'm very proud of this one.</p>
+<figure class="game-video">
+        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/battle-pirates-main-menu.jpg' | relative_url }}">
+            <source src="{{ '/assets/videos/flash/battle-pirates.mp4' | relative_url }}" type="video/mp4">
+        </video>
+</figure>
 <div class="shot-carousel">
 <div class="shot-track">
     <figure>
@@ -176,16 +181,16 @@ image: /assets/images/projects/flash-games-mosaic.jpg
     </figure>
 </div>
 </div>
-<figure class="game-video">
-        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/battle-pirates-main-menu.jpg' | relative_url }}">
-            <source src="{{ '/assets/videos/flash/battle-pirates.mp4' | relative_url }}" type="video/mp4">
-        </video>
-</figure>
 
-<h2 id="santa-in-hell">Santa in Hell (2007)</h2>
+<h2 id="santa-in-hell" class="game-title">Santa in Hell (2007)</h2>
 <p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/357910" target="_blank" rel="noopener">Play Santa in Hell <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
 <p>Santa in Hell was based on one of those cheeky, youthful ideas. We were only a few months away from Christmas and I thought perhaps we could release something in time for the holiday season.</p>
 <p>It was inspired by another game we loved, Abe's Oddysee, and we borrowed some of its dark humour and game mechanics. It was also the first time we'd ever done an introductory cutscene to a game, so we got to play around with a different visual style and more directorial storytelling.</p>
+<figure class="game-video">
+        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/santa-10-title.jpg' | relative_url }}">
+            <source src="{{ '/assets/videos/flash/santa-in-hell.mp4' | relative_url }}" type="video/mp4">
+        </video>
+</figure>
 <div class="shot-carousel">
 <div class="shot-track">
     <figure>
@@ -250,16 +255,16 @@ image: /assets/images/projects/flash-games-mosaic.jpg
     </figure>
 </div>
 </div>
-<figure class="game-video">
-        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/santa-10-title.jpg' | relative_url }}">
-            <source src="{{ '/assets/videos/flash/santa-in-hell.mp4' | relative_url }}" type="video/mp4">
-        </video>
-</figure>
 
-<h2 id="rocket-car">Rocket Car (2007)</h2>
+<h2 id="rocket-car" class="game-title">Rocket Car (2007)</h2>
 <p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/370688" target="_blank" rel="noopener">Play Rocket Car <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
 <p>Rocket Car was our first game where I'd say we introduced a new mechanic: it was a platform game that required you to solve puzzles by collecting fuel in your car and then using your limited fuel to fly around, avoid obstacles and turn on switches to reach the escape gate.</p>
 <p>It was a chance for me to teach myself a more minimal graphical style, and I took great joy in designing each of the levels (in retrospect, some of the levels are perhaps a little bit too hard). This was our biggest hit on Newgrounds, where we had over 530,000 plays, and it was syndicated to many other websites (or just stolen).</p>
+<figure class="game-video">
+        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/rocket-car-menu.jpg' | relative_url }}">
+            <source src="{{ '/assets/videos/flash/rocket-car.mp4' | relative_url }}" type="video/mp4">
+        </video>
+</figure>
 <div class="shot-carousel">
 <div class="shot-track">
     <figure>
@@ -296,15 +301,15 @@ image: /assets/images/projects/flash-games-mosaic.jpg
     </figure>
 </div>
 </div>
-<figure class="game-video">
-        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/rocket-car-menu.jpg' | relative_url }}">
-            <source src="{{ '/assets/videos/flash/rocket-car.mp4' | relative_url }}" type="video/mp4">
-        </video>
-</figure>
 
-<h2 id="rocket-car-2">Rocket Car 2 (2007)</h2>
+<h2 id="rocket-car-2" class="game-title">Rocket Car 2 (2007)</h2>
 <p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/458381" target="_blank" rel="noopener">Play Rocket Car 2 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
 <p>The sequel to Rocket Car, and personally the game I'm most proud of. I feel we achieved a real level of refinement in the graphical style, the gameplay. We got the balance of difficulties right. We introduced new game mechanics such as anti-gravity and boss battles. And it even had a pretty solid original soundtrack composed for it. So this game is very close to my heart. I hope you'll have fun playing it if you do.</p>
+<figure class="game-video">
+        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/rocket-car-2-menu.jpg' | relative_url }}">
+            <source src="{{ '/assets/videos/flash/rocket-car-2.mp4' | relative_url }}" type="video/mp4">
+        </video>
+</figure>
 <div class="shot-carousel">
 <div class="shot-track">
     <figure>
@@ -385,15 +390,15 @@ image: /assets/images/projects/flash-games-mosaic.jpg
     </figure>
 </div>
 </div>
-<figure class="game-video">
-        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/rocket-car-2-menu.jpg' | relative_url }}">
-            <source src="{{ '/assets/videos/flash/rocket-car-2.mp4' | relative_url }}" type="video/mp4">
-        </video>
-</figure>
 
-<h2 id="bomb-detonator">Bomb Detonator (2007)</h2>
+<h2 id="bomb-detonator" class="game-title">Bomb Detonator (2007)</h2>
 <p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/412338" target="_blank" rel="noopener">Play Bomb Detonator <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
 <p>We put Bomb Detonator together pretty rapidly. It was a simple minigame with simple mechanics. You would try and beat the clock, avoid the enemy agents, and give yourself as much time as possible before the bomb eventually exploded. Despite its simplicity, something about this game resonated with people and it became my most played game, garnering nearly 1 million plays.</p>
+<figure class="game-video">
+        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/bomb-detonator-menu.jpg' | relative_url }}">
+            <source src="{{ '/assets/videos/flash/bomb-detonator.mp4' | relative_url }}" type="video/mp4">
+        </video>
+</figure>
 <div class="shot-carousel">
 <div class="shot-track">
     <figure>
@@ -418,15 +423,15 @@ image: /assets/images/projects/flash-games-mosaic.jpg
     </figure>
 </div>
 </div>
-<figure class="game-video">
-        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/bomb-detonator-menu.jpg' | relative_url }}">
-            <source src="{{ '/assets/videos/flash/bomb-detonator.mp4' | relative_url }}" type="video/mp4">
-        </video>
-</figure>
 
-<h2 id="fruit-catcher">Fruit Catcher (2008)</h2>
+<h2 id="fruit-catcher" class="game-title">Fruit Catcher (2008)</h2>
 <p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/526063" target="_blank" rel="noopener">Play Fruit Catcher <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a><span class="play-note">Needs the Newgrounds Player app on Windows.</span></p>
 <p>Fruit Catcher was made during a spate of mini-games we created, perhaps deciding to take a break from the bigger, more involved mechanics to release smaller games faster. It's just a slightly original idea where you'd play as a hot air balloon with a cannon attached, and you'd basically go to war and defeat your enemies, shooting cannons at each other in the sky, while simultaneously trying to collect fruit that's falling from the trees above. It didn't make a ton of sense, and it didn't need to make a ton of sense. It was a simple, fun game.</p>
+<figure class="game-video">
+        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/ice-cream-title.jpg' | relative_url }}">
+            <source src="{{ '/assets/videos/flash/ice-cream-adventure.mp4' | relative_url }}" type="video/mp4">
+        </video>
+</figure>
 <div class="shot-carousel">
 <div class="shot-track">
     <figure>
@@ -440,7 +445,7 @@ image: /assets/images/projects/flash-games-mosaic.jpg
 </div>
 </div>
 
-<h2 id="ice-cream-adventure">Hansjürgen von Eckleburt's Excellent Ice Cream Adventure (2008)</h2>
+<h2 id="ice-cream-adventure" class="game-title">Hansjürgen von Eckleburt's Excellent Ice Cream Adventure (2008)</h2>
 <p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/500497" target="_blank" rel="noopener">Play Ice Cream Adventure <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
 <p>Hans-Jürgen was one of our final mini-games, and clearly I was feeling in a very random mood. I wanted to create a vibrant, silly world the user could step into and lose themselves for a few minutes.</p>
 <p>I experimented with an ice-cream colour palette (obviously) and a kooky style of humour. You run along the beach and collect packages for your friend Erik (who pays you in ice cream) avoiding hostile beach critters along the way. And watch out, it's hot outside and your ice cream is already melting!</p>
@@ -496,15 +501,15 @@ image: /assets/images/projects/flash-games-mosaic.jpg
     </figure>
 </div>
 </div>
-<figure class="game-video">
-        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/ice-cream-title.jpg' | relative_url }}">
-            <source src="{{ '/assets/videos/flash/ice-cream-adventure.mp4' | relative_url }}" type="video/mp4">
-        </video>
-</figure>
 
-<h2 id="the-ultimate-gamer-challenge">The Ultimate Gamer Challenge (2008)</h2>
+<h2 id="the-ultimate-gamer-challenge" class="game-title">The Ultimate Gamer Challenge (2008)</h2>
 <p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/469248" target="_blank" rel="noopener">Play The Ultimate Gamer Challenge <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
 <p>This was our final masterpiece! A game about gaming. Test your skills as a true gamer, completing 20 different mini-games and ranking yourself against the rest of the Internet. We had so much fun making this, and it was our most-beloved entry on Newgrounds, scoring 4.25/5.</p>
+<figure class="game-video">
+        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/ugc-home.jpg' | relative_url }}">
+            <source src="{{ '/assets/videos/flash/ultimate-gamer-challenge-highlights.mp4' | relative_url }}" type="video/mp4">
+        </video>
+</figure>
 <div class="shot-carousel">
 <div class="shot-track">
     <figure>
@@ -601,8 +606,3 @@ image: /assets/images/projects/flash-games-mosaic.jpg
     </figure>
 </div>
 </div>
-<figure class="game-video">
-        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/ugc-home.jpg' | relative_url }}">
-            <source src="{{ '/assets/videos/flash/ultimate-gamer-challenge-highlights.mp4' | relative_url }}" type="video/mp4">
-        </video>
-</figure>

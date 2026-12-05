@@ -614,7 +614,9 @@
     var b = document.createElement('button');
     b.type = 'button'; b.className = 'video-play';
     b.setAttribute('aria-label', 'Play video');
-    b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5v14L19 12z"/></svg>';
+    // An equilateral triangle, so its centre of mass and the centre of its bounding circle are the same point,
+    // and that point sits on the centre of the button. The round-joined stroke softens the corners.
+    b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.25 5.5v13L19.51 12z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>';
     f.appendChild(b);
     b.addEventListener('click', function () { v.play(); });
     v.addEventListener('play', function () { b.hidden = true; });

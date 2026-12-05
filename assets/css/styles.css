@@ -674,32 +674,38 @@ article.post .project-pair iframe.yt { max-width: 100%; margin: 0; }
 article.post .project-pair video { max-width: 100%; margin: 0; }
 article.post p.play-action { font-family: var(--sans); display: flex; align-items: center; flex-wrap: wrap; gap: 14px; margin: 18px 0 30px; }
 article.post .play-note { font-size: 13.5px; color: var(--ink-faint); }
+/* Game sections: the title and its Play button share a line where they fit (the button drops below when they
+   don't), and these titles carry no permalink dot. */
+article.post h2.game-title { display: inline-block; vertical-align: middle; margin: 6px 14px 6px 0; }
+article.post h2.game-title .head-dot { display: none; }
+article.post h2.game-title + p.play-action { display: inline-flex; vertical-align: middle; margin: 6px 0; }
+article.post h2.game-title + p.play-action + * { margin-top: 18px; }
 @media (max-width: 600px) {
   article.post .project img { height: 220px; }
   .project-pair { grid-template-columns: 1fr; }
 }
 /* Screenshot carousel: a scroll-snap strip (works without JS); site.js adds arrows and a counter. */
 .shot-carousel { position: relative; margin: 30px 0 24px; }
-/* A playthrough video right under a carousel sits as close to it as the screenshots sit to each other. */
-.shot-carousel:has(+ figure.game-video) { margin-bottom: 14px; }
-article.post .shot-carousel + figure.game-video, article.post .shot-carousel + figure.game-video video { margin-top: 0; }
 /* Big central play button over a game video's poster (added by site.js). */
-article.post figure.game-video { position: relative; margin-bottom: 32px; }
-article.post figure.game-video video { margin-bottom: 0; }
+article.post figure.game-video { position: relative; margin: 30px 0 32px; }
+article.post figure.game-video video { margin: 0 auto; }
+/* The screenshot carousel follows the video, as close to it as the screenshots sit to each other. */
+article.post figure.game-video:has(+ .shot-carousel) { margin-bottom: 14px; }
+article.post figure.game-video + .shot-carousel { margin: 0 0 32px; }
 .video-play {
   position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
-  width: 80px; height: 80px; padding: 0; border-radius: 50%;
-  display: grid; place-items: center; cursor: pointer;
+  width: 60px; height: 60px; padding: 0; border-radius: 50%; box-sizing: border-box;
+  display: grid; place-items: center; cursor: pointer; line-height: 0;
   background: rgba(22, 21, 18, 0.82); border: 3px solid #fff; color: #fff;
   box-shadow: 0 6px 22px rgba(0, 0, 0, 0.55), 0 2px 6px rgba(0, 0, 0, 0.35);
   transition: background-color .15s ease, transform .15s ease;
 }
 .video-play[hidden] { display: none; }
-/* The triangle's centre of mass sits on the centre of the circle (see the path in site.js). */
-.video-play svg { display: block; width: 36px; height: 36px; fill: currentColor; }
+/* The triangle's centre sits on the centre of the circle (see the path in site.js). */
+.video-play svg { display: block; width: 34px; height: 34px; fill: currentColor; }
 .video-play:hover { background: rgba(22, 21, 18, 0.96); transform: translate(-50%, -50%) scale(1.08); }
 .video-play:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
-@media (max-width: 600px) { .video-play { width: 64px; height: 64px; } .video-play svg { width: 29px; height: 29px; } }
+@media (max-width: 600px) { .video-play { width: 52px; height: 52px; } .video-play svg { width: 30px; height: 30px; } }
 .shot-track {
   display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory;
   scroll-behavior: smooth; overscroll-behavior-x: contain; scrollbar-width: none;
