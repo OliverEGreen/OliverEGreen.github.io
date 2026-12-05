@@ -37,11 +37,84 @@ image: /assets/images/projects/flash-games-mosaic.jpg
 <h2 id="fun-hats" class="game-title">Fun Hats (2005)</h2>
 <p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/250687" target="_blank" rel="noopener" aria-label="Play Fun Hats on Newgrounds">Play <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
 <p>The Wild West has been taken over by an evil corporation called Fun Hats, and it's your job to shoot your way through its cowboys. Looking back, this one is a bit of a fever dream. It was a bunch of fun, dumb ideas that we had, and we just chucked them all together. The gameplay mechanics are a little shaky, but it was our first introduction to storytelling, characters, visual graphics. Go easy on us. We were just dumb kids.</p>
+<figure class="game-video">
+        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/fun-hats-menu.jpg' | relative_url }}">
+            <source src="{{ '/assets/videos/flash/fun-hats.mp4' | relative_url }}" type="video/mp4">
+        </video>
+</figure>
 <div class="shot-carousel">
 <div class="shot-track">
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/fun-hats.jpg' | relative_url }}" alt="Fun Hats title screen: a wooden saloon wall with a hanging Fun Hats sign and bullet holes" loading="lazy">
+        <img src="{{ '/assets/images/projects/flash-shots/fun-hats-title.jpg' | relative_url }}" alt="Fun Hats title screen: a wooden saloon wall with a hanging Fun Hats sign and bullet holes" loading="lazy">
         <figcaption>The title screen</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/fun-hats-menu.jpg' | relative_url }}" alt="The main menu on the saloon wall: Start, Options and Controls" loading="lazy">
+        <figcaption>The main menu</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/fun-hats-perfect-idea.jpg' | relative_url }}" alt="Opening cutscene: a businessman at his desk shouting that he has a perfect idea" loading="lazy">
+        <figcaption>&ldquo;I&rsquo;ve got a perfect idea!&rdquo;</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/fun-hats-next-generation.jpg' | relative_url }}" alt="Cutscene: a cowboy hat with a smiley badge in a starburst, the next generation of hats" loading="lazy">
+        <figcaption>The next generation of hats</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/fun-hats-mind-control.jpg' | relative_url }}" alt="Cutscene: a hat on a head with spiral eyes, hats that take over minds and control wallets" loading="lazy">
+        <figcaption>Hats that control minds</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/fun-hats-american-wave.jpg' | relative_url }}" alt="Cutscene: a map of the United States covered in smiley faces" loading="lazy">
+        <figcaption>The American wave</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/fun-hats-wanted.jpg' | relative_url }}" alt="Cutscene: a scatter of Wanted posters showing the cowboy hero" loading="lazy">
+        <figcaption>Wanted</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/fun-hats-saloon.jpg' | relative_url }}" alt="Gameplay: the cowboy shooting a hatted gunman behind a table in the saloon" loading="lazy">
+        <figcaption>Saloon shootout</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/fun-hats-bartender.jpg' | relative_url }}" alt="Gameplay: a bartender in a Fun Hat firing two pistols from behind the bar" loading="lazy">
+        <figcaption>The bartender</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/fun-hats-street-cart.jpg' | relative_url }}" alt="Gameplay: a gunman hiding behind a fruit cart in the street" loading="lazy">
+        <figcaption>The street cart</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/fun-hats-train-wizard.jpg' | relative_url }}" alt="Gameplay: the cowboy on a train roof with a wizard flying overhead" loading="lazy">
+        <figcaption>A wizard on the train roof</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/fun-hats-boss-cutscene.jpg' | relative_url }}" alt="Cutscene: the boss in close-up, saying he had every right to sell your culture" loading="lazy">
+        <figcaption>&ldquo;I had every right to sell your culture!&rdquo;</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/fun-hats-boss-fight.jpg' | relative_url }}" alt="Gameplay: the cowboy and the boss facing each other with guns drawn in the rain" loading="lazy">
+        <figcaption>The boss fight</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/fun-hats-dragon.jpg' | relative_url }}" alt="Gameplay: the cowboy firing at a red dragon" loading="lazy">
+        <figcaption>The dragon</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/fun-hats-ending.jpg' | relative_url }}" alt="Ending text: and so the Wild West returned to its peaceful ways, and Fun Hats were never heard of again" loading="lazy">
+        <figcaption>The ending</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/fun-hats-or-were-they.jpg' | relative_url }}" alt="Ending text on black: Or were they?" loading="lazy">
+        <figcaption>Or were they?</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/fun-hats-credits.jpg' | relative_url }}" alt="Credits screen: Art and Animations under the Fun Hats logo" loading="lazy">
+        <figcaption>Credits</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/fun-hats-final-stats.jpg' | relative_url }}" alt="Final stats: time played, shots fired, shots hit, hit percentage and score" loading="lazy">
+        <figcaption>Final stats</figcaption>
     </figure>
 </div>
 </div>
@@ -439,15 +512,40 @@ image: /assets/images/projects/flash-games-mosaic.jpg
 <h2 id="fruit-catcher" class="game-title">Fruit Catcher (2008)</h2>
 <p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/526063" target="_blank" rel="noopener" aria-label="Play Fruit Catcher on Newgrounds">Play <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
 <p>Fruit Catcher was made during a spate of mini-games we created, perhaps deciding to take a break from the bigger, more involved mechanics to release smaller games faster. It's just a slightly original idea where you'd play as a hot air balloon with a cannon attached, and you'd basically go to war and defeat your enemies, shooting cannons at each other in the sky, while simultaneously trying to collect fruit that's falling from the trees above. It didn't make a ton of sense, and it didn't need to make a ton of sense. It was a simple, fun game.</p>
+<figure class="game-video">
+        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/fruit-catcher-title.jpg' | relative_url }}">
+            <source src="{{ '/assets/videos/flash/fruit-catcher.mp4' | relative_url }}" type="video/mp4">
+        </video>
+</figure>
 <div class="shot-carousel">
 <div class="shot-track">
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/01.jpg' | relative_url }}" alt="Fruit Catcher title screen: hot-air balloons over an orange treetop frame" loading="lazy">
+        <img src="{{ '/assets/images/projects/flash-shots/fruit-catcher-title.jpg' | relative_url }}" alt="Fruit Catcher title screen: hot-air balloons over an orange treetop frame, with the menu" loading="lazy">
         <figcaption>The title screen</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/02.jpg' | relative_url }}" alt="Fruit Catcher mid-game: balloons drifting over a sunset lake, with a Bananarama bonus" loading="lazy">
-        <figcaption>Bananarama!</figcaption>
+        <img src="{{ '/assets/images/projects/flash-shots/fruit-catcher-select.jpg' | relative_url }}" alt="The Select a Balloon screen with five balloon colours" loading="lazy">
+        <figcaption>Select a balloon</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/fruit-catcher-level1.jpg' | relative_url }}" alt="Level 1: the blue balloon over a sunset lake" loading="lazy">
+        <figcaption>Level 1</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/fruit-catcher-level3.jpg' | relative_url }}" alt="Level 3 begins, with the sky turning red" loading="lazy">
+        <figcaption>Level 3</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/fruit-catcher-decoy.jpg' | relative_url }}" alt="Two striped enemy balloons and a ghostly decoy closing in at dusk" loading="lazy">
+        <figcaption>Enemies and a decoy</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/fruit-catcher-zeppelin.jpg' | relative_url }}" alt="A zeppelin and an enemy balloon attacking under the moon" loading="lazy">
+        <figcaption>The zeppelin attacks</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/fruit-catcher-game-over.jpg' | relative_url }}" alt="Game Over screen with an end score of 7,169" loading="lazy">
+        <figcaption>Game over: 7,169</figcaption>
     </figure>
 </div>
 </div>
