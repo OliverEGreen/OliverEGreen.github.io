@@ -394,7 +394,7 @@ image: /assets/images/projects/flash-games-mosaic.jpg
 
 <h2 id="bomb-detonator">Bomb Detonator (2007)</h2>
 <p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/412338" target="_blank" rel="noopener">Play Bomb Detonator <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
-<p>A short mini-game: chase down bombs and deactivate them before they detonate. Small, but our most played: more than 900,000 plays.</p>
+<p>We put Bomb Detonator together pretty rapidly. It was a simple minigame with simple mechanics. You would try and beat the clock, avoid the enemy agents, and give yourself as much time as possible before the bomb eventually exploded. Despite its simplicity, something about this game resonated with people and it became my most played game, garnering nearly 1 million plays.</p>
 <div class="shot-carousel">
 <div class="shot-track">
     <figure>
