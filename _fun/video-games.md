@@ -26,7 +26,7 @@ image: /assets/images/projects/flash-games-mosaic.jpg
 
 <h2 id="fun-hats">Fun Hats (2005)</h2>
 <p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/250687" target="_blank" rel="noopener">Play Fun Hats <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
-<p>The Wild West has been taken over by an evil corporation called Fun Hats, and it's your job to shoot your way through its cowboys.</p>
+<p>The Wild West has been taken over by an evil corporation called Fun Hats, and it's your job to shoot your way through its cowboys. Looking back, this one is a bit of a fever dream. It was a bunch of fun, dumb ideas that we had, and we just chucked them all together. The gameplay mechanics are a little shaky, but it was our first introduction to storytelling, characters, visual graphics. Go easy on us. We were just dumb kids.</p>
 <div class="shot-carousel">
 <div class="shot-track">
     <figure>
