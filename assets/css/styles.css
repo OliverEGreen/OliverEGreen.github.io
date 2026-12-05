@@ -667,14 +667,14 @@ article.post .project img:hover, article.post.project-page img:hover {
 article.post .project-pair img { height: 210px; margin: 0; }
 article.post .project-pair iframe.yt { max-width: 100%; margin: 0; }
 article.post .project-pair video { max-width: 100%; margin: 0; }
-article.post p.play-action { font-family: var(--sans); display: flex; align-items: center; flex-wrap: wrap; gap: 14px; margin: 18px 0 8px; }
+article.post p.play-action { font-family: var(--sans); display: flex; align-items: center; flex-wrap: wrap; gap: 14px; margin: 18px 0 18px; }
 article.post .play-note { font-size: 13.5px; color: var(--ink-faint); }
 @media (max-width: 600px) {
   article.post .project img { height: 220px; }
   .project-pair { grid-template-columns: 1fr; }
 }
 /* Screenshot carousel: a scroll-snap strip (works without JS); site.js adds arrows and a counter. */
-.shot-carousel { position: relative; margin: 20px 0 24px; }
+.shot-carousel { position: relative; margin: 30px 0 24px; }
 .shot-track {
   display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory;
   scroll-behavior: smooth; overscroll-behavior-x: contain; scrollbar-width: none;
