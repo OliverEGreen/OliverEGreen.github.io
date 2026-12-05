@@ -38,7 +38,7 @@ image: /assets/images/projects/flash-games-mosaic.jpg
 
 <h2 id="gundomination">Gundomination (2005)</h2>
 <p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/263565" target="_blank" rel="noopener">Play Gundomination <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
-<p>After a long night in the pub, Heero is hammered and ready for violence: punch buildings, kick cars and swat aircraft across several levels.</p>
+<p>After a long night in the pub, Heero is hammered and ready for violence: punch buildings, kick cars and swat aircraft across several levels. This one was pretty quick to put together and has a fairly simple idea: We just wanted to make a rampage game using one of our favourite characters. There was a little bit of Grand Theft Auto's escalation system where the more damage you did, the more trouble you got in, the more that the government brings in the heavy artillery to take you down.</p>
 <div class="shot-carousel">
 <div class="shot-track">
     <figure>
