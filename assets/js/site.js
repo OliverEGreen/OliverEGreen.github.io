@@ -165,6 +165,11 @@
     h.parentNode.insertBefore(tear, h);
     tearLines.push(tear);
   });
+  // A tear line written into the page itself (one before the first
+  // section, where none is added automatically) is sized like the rest
+  Array.prototype.forEach.call(document.querySelectorAll('article.post .tear-line'), function (t) {
+    if (tearLines.indexOf(t) < 0) tearLines.push(t);
+  });
   if (tearLines.length) {
     // Equal perforation pitch: pick the dot period nearest 10px that
     // divides the full-bleed width exactly, and phase the pattern so dot

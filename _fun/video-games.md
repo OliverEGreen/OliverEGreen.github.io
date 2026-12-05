@@ -30,7 +30,7 @@ image: /assets/images/projects/flash-games-mosaic.jpg
 <p>It really started as just a passion project. But, somehow, some budding Internet business mogul was willing to pay for one of our earlier games. This took us completely by surprise. And that was just the start of it. As we grew, so did our games become more ambitious, fully featured and of a higher quality. We'd found an audience and ended up selling our games to several American and Canadian gaming companies. Our hobby had turned into a small business, one in which we'd retained full creative control.</p>
 <p>Below is a chronological library of all the games I worked on. It's a real mixed-bag. Some of them were tributes to our favourite games growing up (Abe's Oddysee, or Worms Armageddon) while others were more original.</p>
 <p>The early internet was a different time, not that many people were putting out content back then, so whatever you did could easily garner a lot of attention. Our games saw around 2.5 million organic plays and over 2,300 user reviews. Despite their age, you can still play most of them by clicking the links below.</p>
-<hr>
+<div class="tear-line" aria-hidden="true"></div>
 
 
 
