@@ -505,7 +505,7 @@ image: /assets/images/projects/flash-games-mosaic.jpg
 
 <h2 id="the-ultimate-gamer-challenge">The Ultimate Gamer Challenge (2008)</h2>
 <p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/469248" target="_blank" rel="noopener">Play The Ultimate Gamer Challenge <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
-<p>Twenty mini-games that test the skills games demand of you. The best loved of all our games, rated 4.25 out of 5 on Newgrounds.</p>
+<p>This was our final masterpiece! A game about gaming. Test your skills as a true gamer, completing 20 different mini-games and ranking yourself against the rest of the Internet. We had so much fun making this, and it was our most-beloved entry on Newgrounds, scoring 4.25/5.</p>
 <div class="shot-carousel">
 <div class="shot-track">
     <figure>
