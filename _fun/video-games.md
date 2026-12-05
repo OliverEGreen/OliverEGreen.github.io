@@ -521,28 +521,92 @@ image: /assets/images/projects/flash-games.jpg
 <div class="shot-carousel">
 <div class="shot-track">
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/05.jpg' | relative_url }}" alt="A pirate with a cannon on a grassy cliff, aiming at a target in the sky" loading="lazy">
-        <figcaption>Aim</figcaption>
+        <img src="{{ '/assets/images/projects/flash-shots/ugc-home.jpg' | relative_url }}" alt="Title screen of The Ultimate Gamer Challenge, a monkey peeking in beside Play, Instructions and Credz!" loading="lazy">
+        <figcaption>Home screen</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/06.jpg' | relative_url }}" alt="A small ship dodging spiked mines on a dark red field" loading="lazy">
-        <figcaption>Dodge</figcaption>
+        <img src="{{ '/assets/images/projects/flash-shots/ugc-menu.jpg' | relative_url }}" alt="The challenge menu on challenge 6, Multi-Tasking, showing complete: 20/20" loading="lazy">
+        <figcaption>Challenge menu</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/07.jpg' | relative_url }}" alt="Falling letter blocks above a Book Sale Today banner and a silhouetted queue" loading="lazy">
-        <figcaption>Spell</figcaption>
+        <img src="{{ '/assets/images/projects/flash-shots/ugc-01.jpg' | relative_url }}" alt="A beanstalk growing up into a starry sky, with a click counter" loading="lazy">
+        <figcaption>1. Speed Trial</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/08.jpg' | relative_url }}" alt="A growing beanstalk climbing past a planet, with a click counter" loading="lazy">
-        <figcaption>Click</figcaption>
+        <img src="{{ '/assets/images/projects/flash-shots/ugc-02.jpg' | relative_url }}" alt="A small ship flying through a dark red maze past spiked mines" loading="lazy">
+        <figcaption>2. Maneuverability Test</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/09.jpg' | relative_url }}" alt="Spoof instant-messenger windows: omg type lol into google" loading="lazy">
-        <figcaption>Type</figcaption>
+        <img src="{{ '/assets/images/projects/flash-shots/ugc-03.jpg' | relative_url }}" alt="Letter blocks raining down on a Book Sale Today! banner and a queue of shoppers" loading="lazy">
+        <figcaption>3. Dexterity Trial</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/10.jpg' | relative_url }}" alt="Keen Eyes! minigame: three coloured balls on a scratchy black background" loading="lazy">
-        <figcaption>Keen Eyes!</figcaption>
+        <img src="{{ '/assets/images/projects/flash-shots/ugc-04.jpg' | relative_url }}" alt="Afro Cactaur jumping as a spiked pendulum swings past" loading="lazy">
+        <figcaption>4. Timing</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/ugc-05.jpg' | relative_url }}" alt="An anime girl on a space station, with four chat-up lines to choose from" loading="lazy">
+        <figcaption>5. Dating Game</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/ugc-06.jpg' | relative_url }}" alt="A game of pong half hidden behind spoof MSN chat windows" loading="lazy">
+        <figcaption>6. Multi-Tasking</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/ugc-07.jpg' | relative_url }}" alt="Defending a green field against waves of attackers, with upgrades to buy" loading="lazy">
+        <figcaption>7. Planning Ahead</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/ugc-08.jpg' | relative_url }}" alt="Keen Eyes!: coloured shapes on a scratchy black background, click the spinning hexagon" loading="lazy">
+        <figcaption>8. Eyesight Test</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/ugc-09.jpg' | relative_url }}" alt="A crosshair over a warehouse yard with pop-up targets" loading="lazy">
+        <figcaption>9. Accuracy</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/ugc-10.jpg' | relative_url }}" alt="Simon says: build an envelope out of matches" loading="lazy">
+        <figcaption>10. Simon Says</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/ugc-11.jpg' | relative_url }}" alt="A cyborg pirate with a mini cannon on a cliff, aiming at a target in the sky" loading="lazy">
+        <figcaption>11. Projectile Physics</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/ugc-12.jpg' | relative_url }}" alt="The number 51117723, to remember for two seconds" loading="lazy">
+        <figcaption>12. Memory Challenge</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/ugc-13.jpg' | relative_url }}" alt="A spelling, grammar and 1337 quiz question" loading="lazy">
+        <figcaption>13. Punctuation and Grammar</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/ugc-14.jpg' | relative_url }}" alt="An escape room with a lamp, two clocks and a locked door" loading="lazy">
+        <figcaption>14. Problem Solving</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/ugc-15.jpg' | relative_url }}" alt="A rocket car hunting for the exit in a blue maze" loading="lazy">
+        <figcaption>15. Pathfinding</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/ugc-16.jpg' | relative_url }}" alt="A rocket car flying over a purple level under a crescent moon" loading="lazy">
+        <figcaption>16. Rocket Car</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/ugc-17.jpg' | relative_url }}" alt="Circular pong with one paddle and a 191 combo" loading="lazy">
+        <figcaption>17. Sports Skills</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/ugc-18.jpg' | relative_url }}" alt="Platforms dragged into place to guide a ball to the exit" loading="lazy">
+        <figcaption>18. Problem Solving</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/ugc-19.jpg' | relative_url }}" alt="A cowboy shoot-out at the moment of the draw" loading="lazy">
+        <figcaption>19. Reaction Time</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/ugc-20.jpg' | relative_url }}" alt="A monkey running through the jungle ahead of a crocodile" loading="lazy">
+        <figcaption>20. Quick Decisions</figcaption>
     </figure>
 </div>
 </div>
