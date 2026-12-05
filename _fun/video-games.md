@@ -26,9 +26,9 @@ image: /assets/images/projects/flash-games-mosaic.jpg
     <li><a href="#rocket-car">Rocket Car</a> (2007)</li>
     <li><a href="#rocket-car-2">Rocket Car 2</a> (2007)</li>
     <li><a href="#bomb-detonator">Bomb Detonator</a> (2007)</li>
-    <li><a href="#the-ultimate-gamer-challenge">The Ultimate Gamer Challenge</a> (2008)</li>
     <li><a href="#fruit-catcher">Fruit Catcher</a> (2008)</li>
     <li><a href="#ice-cream-adventure">Hansjürgen von Eckleburt's Excellent Ice Cream Adventure</a> (2008)</li>
+    <li><a href="#the-ultimate-gamer-challenge">The Ultimate Gamer Challenge</a> (2008)</li>
 </ol>
 
 
