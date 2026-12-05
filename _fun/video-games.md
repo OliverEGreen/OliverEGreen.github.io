@@ -69,7 +69,6 @@ image: /assets/images/projects/flash-games-mosaic.jpg
         <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/gundomination-menu.jpg' | relative_url }}">
             <source src="{{ '/assets/videos/flash/gundomination.mp4' | relative_url }}" type="video/mp4">
         </video>
-        <figcaption>A playthrough: the title, the intro and level 1</figcaption>
 </figure>
 
 <h2 id="battle-pirates">Battle Pirates (2006)</h2>
@@ -182,7 +181,6 @@ image: /assets/images/projects/flash-games-mosaic.jpg
         <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/battle-pirates-main-menu.jpg' | relative_url }}">
             <source src="{{ '/assets/videos/flash/battle-pirates.mp4' | relative_url }}" type="video/mp4">
         </video>
-        <figcaption>A match against the computer: the Outcasts take on the Cowboys</figcaption>
 </figure>
 
 <h2 id="santa-in-hell">Santa in Hell (2007)</h2>
@@ -258,7 +256,6 @@ image: /assets/images/projects/flash-games-mosaic.jpg
         <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/santa-10-title.jpg' | relative_url }}">
             <source src="{{ '/assets/videos/flash/santa-in-hell.mp4' | relative_url }}" type="video/mp4">
         </video>
-        <figcaption>A playthrough: buttons, a hoop over the lava and the bull’s cave</figcaption>
 </figure>
 
 <h2 id="rocket-car">Rocket Car (2007)</h2>
@@ -306,7 +303,6 @@ image: /assets/images/projects/flash-games-mosaic.jpg
         <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/rocket-car-menu.jpg' | relative_url }}">
             <source src="{{ '/assets/videos/flash/rocket-car.mp4' | relative_url }}" type="video/mp4">
         </video>
-        <figcaption>A playthrough: levels 1 to 5</figcaption>
 </figure>
 
 <h2 id="rocket-car-2">Rocket Car 2 (2007)</h2>
@@ -396,7 +392,6 @@ image: /assets/images/projects/flash-games-mosaic.jpg
         <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/rocket-car-2-menu.jpg' | relative_url }}">
             <source src="{{ '/assets/videos/flash/rocket-car-2.mp4' | relative_url }}" type="video/mp4">
         </video>
-        <figcaption>A playthrough: levels 16 and 17</figcaption>
 </figure>
 
 <h2 id="bomb-detonator">Bomb Detonator (2007)</h2>
@@ -430,7 +425,6 @@ image: /assets/images/projects/flash-games-mosaic.jpg
         <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/bomb-detonator-menu.jpg' | relative_url }}">
             <source src="{{ '/assets/videos/flash/bomb-detonator.mp4' | relative_url }}" type="video/mp4">
         </video>
-        <figcaption>A playthrough: the first five levels</figcaption>
 </figure>
 
 <h2 id="fruit-catcher">Fruit Catcher (2008)</h2>
@@ -508,7 +502,6 @@ image: /assets/images/projects/flash-games-mosaic.jpg
         <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/ice-cream-title.jpg' | relative_url }}">
             <source src="{{ '/assets/videos/flash/ice-cream-adventure.mp4' | relative_url }}" type="video/mp4">
         </video>
-        <figcaption>A playthrough: keeping to the shade and stomping crabs</figcaption>
 </figure>
 
 <h2 id="the-ultimate-gamer-challenge">The Ultimate Gamer Challenge (2008)</h2>
@@ -614,5 +607,4 @@ image: /assets/images/projects/flash-games-mosaic.jpg
         <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/ugc-home.jpg' | relative_url }}">
             <source src="{{ '/assets/videos/flash/ultimate-gamer-challenge-highlights.mp4' | relative_url }}" type="video/mp4">
         </video>
-        <figcaption>Highlights: a few seconds from each of the twenty challenges, all the way to an Epic Win</figcaption>
 </figure>
