@@ -9,7 +9,7 @@ image: /assets/images/projects/flash-games-mosaic.jpg
 
 <figure>
 
-    <img class="mosaic" src="{{ '/assets/images/projects/flash-games-mosaic.jpg' | relative_url }}" alt="A mosaic of screenshots from ten of our Flash games: The Ultimate Gamer Challenge, Gundomination, Fruit Catcher, Santa in Hell, Battle Pirates, Fun Hats, Rocket Car 2, the Ice Cream Adventure, Rocket Car and Bomb Detonator">
+    <img class="mosaic" src="{{ '/assets/images/projects/flash-games-mosaic.jpg' | relative_url }}" alt="A mosaic of screenshots from ten of our Flash games: The Ultimate Gamer Challenge, Santa in Hell, Battle Pirates, Gundomination, the Ice Cream Adventure, Fruit Catcher, Fun Hats, Bomb Detonator, Rocket Car 2 and Rocket Car">
 
     <figcaption>Ten of our Flash games</figcaption>
 
