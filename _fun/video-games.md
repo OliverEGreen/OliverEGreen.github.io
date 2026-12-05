@@ -7,10 +7,22 @@ order: 3
 image: /assets/images/projects/flash-games-mosaic.jpg
 ---
 
-<figure>
-
+<figure class="mosaic-fig">
     <img class="mosaic" src="{{ '/assets/images/projects/flash-games-mosaic.jpg' | relative_url }}" alt="A mosaic of screenshots from nine of our Flash games: The Ultimate Gamer Challenge, Santa in Hell, Battle Pirates, Gundomination, the Ice Cream Adventure, Fruit Catcher, Rocket Car 2, Bomb Detonator and Rocket Car">
-
+    <nav class="mosaic-links" aria-label="Jump to a game">
+        <a href="#the-ultimate-gamer-challenge" aria-label="Jump to The Ultimate Gamer Challenge" title="The Ultimate Gamer Challenge"></a>
+        <a href="#santa-in-hell" aria-label="Jump to Santa in Hell" title="Santa in Hell"></a>
+        <a href="#battle-pirates" aria-label="Jump to Battle Pirates" title="Battle Pirates"></a>
+        <a href="#gundomination" aria-label="Jump to Gundomination" title="Gundomination"></a>
+        <a href="#ice-cream-adventure" aria-label="Jump to Ice Cream Adventure" title="Ice Cream Adventure"></a>
+        <a href="#fruit-catcher" aria-label="Jump to Fruit Catcher" title="Fruit Catcher"></a>
+        <a href="#santa-in-hell" aria-label="Jump to Santa in Hell" title="Santa in Hell"></a>
+        <a href="#the-ultimate-gamer-challenge" aria-label="Jump to The Ultimate Gamer Challenge" title="The Ultimate Gamer Challenge"></a>
+        <a href="#rocket-car-2" aria-label="Jump to Rocket Car 2" title="Rocket Car 2"></a>
+        <a href="#bomb-detonator" aria-label="Jump to Bomb Detonator" title="Bomb Detonator"></a>
+        <a href="#ice-cream-adventure" aria-label="Jump to Ice Cream Adventure" title="Ice Cream Adventure"></a>
+        <a href="#rocket-car" aria-label="Jump to Rocket Car" title="Rocket Car"></a>
+    </nav>
 </figure>
 <p>Back in the early 2000s (shudder), I somehow fell into the habit of making Flash games with my little brother. It was his fault, really.</p>
 <p>But the gig appealed to my budding love for art, graphic design and general nonsense. Slowly, through evenings, half-terms and other school breaks, I taught myself the basics of UI design, user interaction and different styles of animation (like frame-by-frame or tweening).</p>

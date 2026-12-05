@@ -663,6 +663,13 @@ article.post.project-page img.mosaic { height: auto; object-fit: fill; border: 0
 /* It sits straight under the title, without the header's divider line. */
 article.post > header:has(+ figure img.mosaic)::after { background: transparent; height: 0; margin: 0; }
 article.post.project-page img.mosaic:hover { transform: none; box-shadow: none; }
+/* Each tile of the mosaic is a link to its game's section: a grid of empty links laid over the image, matching its
+   4 x 3 tiles (372 x 292 px with 8 px gaps in a 1512 x 892 image). */
+article.post figure.mosaic-fig { position: relative; }
+.mosaic-links { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(4, 1fr); grid-template-rows: repeat(3, 1fr); column-gap: 0.529%; row-gap: 0.897%; }
+article.post .mosaic-links a { display: block; background: none; text-decoration: none; border-radius: 2.7% / 3.4%; transition: box-shadow .15s ease, background-color .15s ease; }
+article.post .mosaic-links a:hover { background: rgba(255, 255, 255, 0.12); box-shadow: inset 0 0 0 3px #fff, 0 4px 16px rgba(38, 35, 28, 0.25); }
+article.post .mosaic-links a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 article.post .project img:hover, article.post.project-page img:hover {
   transform: scale(1.015);
   box-shadow: 0 10px 30px rgba(38, 35, 28, 0.14);
