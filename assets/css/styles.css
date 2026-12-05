@@ -666,6 +666,8 @@ article.post.project-page img.mosaic:hover { transform: none; box-shadow: none; 
 /* Each tile of the mosaic is a link to its game's section: a grid of empty links laid over the image, matching its
    4 x 3 tiles (372 x 292 px with 8 px gaps in a 1512 x 892 image). */
 article.post figure.mosaic-fig { position: relative; }
+/* On this page a tile's link glides down to its section instead of jumping. */
+@media (prefers-reduced-motion: no-preference) { html:has(.mosaic-links) { scroll-behavior: smooth; } }
 .mosaic-links { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(4, 1fr); grid-template-rows: repeat(3, 1fr); column-gap: 0.529%; row-gap: 0.897%; }
 /* Each link shows its own tile (the mosaic again, as a sprite), so a tile can lift off the image on hover. */
 article.post .mosaic-links a {
@@ -742,6 +744,9 @@ article.post figure.game-video + .shot-carousel { margin: 0 0 32px; }
           mask-image: linear-gradient(to right, #000 calc(100% - 56px), transparent);
 }
 .shot-carousel.at-start .shot-btn.prev { display: none; }
+/* Every screenshot fits (class set by site.js): nothing to scroll, so no arrows and no edge fades. */
+.shot-carousel.fits .shot-btn { display: none; }
+.shot-carousel.fits .shot-track { -webkit-mask-image: none; mask-image: none; }
 .shot-track::-webkit-scrollbar { display: none; }
 /* position: relative keeps each hidden caption inside its own figure; without it the captions of off-screen
    screenshots are placed against the whole carousel and stretch the page sideways. */

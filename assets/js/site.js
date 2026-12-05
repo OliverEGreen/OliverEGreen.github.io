@@ -554,9 +554,15 @@
     var track = c.querySelector('.shot-track');
     if (!track) return;
     // At the far left there is nothing to go back to: CSS hides the left arrow and the left-edge fade.
-    var edge = function () { c.classList.toggle('at-start', track.scrollLeft <= 2); };
+    // When every screenshot fits in the strip there is nothing to scroll at all: CSS hides both arrows and the fades.
+    var edge = function () {
+      c.classList.toggle('at-start', track.scrollLeft <= 2);
+      c.classList.toggle('fits', track.scrollWidth <= track.clientWidth + 1);
+    };
     edge();
     track.addEventListener('scroll', edge, { passive: true });
+    window.addEventListener('resize', edge);
+    Array.prototype.forEach.call(track.querySelectorAll('img'), function (im) { im.addEventListener('load', edge); });
     var slides = track.children;
     if (slides.length < 2) return;
     var prev = document.createElement('button'), next = document.createElement('button');
