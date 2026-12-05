@@ -77,6 +77,9 @@ image: /assets/images/projects/flash-games-mosaic.jpg
 <h2 id="battle-pirates">Battle Pirates (2006)</h2>
 <p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/310771" target="_blank" rel="noopener">Play Battle Pirates <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
 <p>An artillery game. Build a pirate crew and blast the enemy off the seven seas, against the computer or a friend. Four months of work.</p>
+<p>Battle Pirates was a huge step up for us in terms of complexity. Again, it was a tribute to something we loved, the game Worms Armageddon for PC. We wanted to see if we could rebuild that feature by feature, and so many of the mechanics were new to us.</p>
+<p>There was a leaderboard, the ability to save and retrieve your game state so you can come back to it. There was the ability to build custom teams and to customise everything about those teams. And then there was the ability to play against the computer, which was a very deterministic early attempt at some kind of artificial intelligence.</p>
+<p>Overall, I can't believe we pulled it off! Perhaps it was our youthful hard-headedness that meant we'd just find a solution wherever we had to. It worked. And it's still kind of fun to play. I'm very proud of this one.</p>
 <div class="shot-carousel">
 <div class="shot-track">
     <figure>
