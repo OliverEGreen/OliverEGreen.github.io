@@ -20,18 +20,7 @@ image: /assets/images/projects/flash-games-mosaic.jpg
 <p>It really started as just a passion project. But, somehow, some budding Internet business mogul was willing to pay for one of our earlier games. This took us completely by surprise. And that was just the start of it. As we grew, so did our games become more ambitious, fully featured and of a higher quality. We'd found an audience and ended up selling our games to several American and Canadian gaming companies. Our hobby had turned into a small business, one in which we'd retained full creative control.</p>
 <p>Below is a chronological library of all the games I worked on. It's a real mixed-bag. Some of them were tributes to our favourite games growing up (Abe's Oddysee, or Worms Armageddon) while others were more original.</p>
 <p>The early internet was a different time, not that many people were putting out content back then, so whatever you did could easily garner a lot of attention. Our games saw around 2.5 million organic plays and over 2,300 user reviews. Despite their age, you can still play most of them by clicking the links below.</p>
-<ol>
-    <li><a href="#fun-hats">Fun Hats</a> (2005)</li>
-    <li><a href="#gundomination">Gundomination</a> (2005)</li>
-    <li><a href="#battle-pirates">Battle Pirates</a> (2006)</li>
-    <li><a href="#santa-in-hell">Santa in Hell</a> (2007)</li>
-    <li><a href="#rocket-car">Rocket Car</a> (2007)</li>
-    <li><a href="#rocket-car-2">Rocket Car 2</a> (2007)</li>
-    <li><a href="#bomb-detonator">Bomb Detonator</a> (2007)</li>
-    <li><a href="#fruit-catcher">Fruit Catcher</a> (2008)</li>
-    <li><a href="#ice-cream-adventure">Hansjürgen von Eckleburt's Excellent Ice Cream Adventure</a> (2008)</li>
-    <li><a href="#the-ultimate-gamer-challenge">The Ultimate Gamer Challenge</a> (2008)</li>
-</ol>
+<hr>
 
 
 
@@ -99,12 +88,28 @@ image: /assets/images/projects/flash-games-mosaic.jpg
         <figcaption>The main menu</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-instructions.jpg' | relative_url }}" alt="Instructions page on creating and modifying teams" loading="lazy">
-        <figcaption>Instructions</figcaption>
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-weapon-menu.jpg' | relative_url }}" alt="The weapon panel open with Treasure Strike selected: launches a pirate ship to drop treasure chests" loading="lazy">
+        <figcaption>Choosing the Treasure Strike</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-tips.jpg' | relative_url }}" alt="Hints and tips: careless pirates might slip, pirates can't swim, powerful shots" loading="lazy">
-        <figcaption>Hints and tips</figcaption>
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-treasure-ship.jpg' | relative_url }}" alt="A pirate ship sailing across the sky to drop treasure chests" loading="lazy">
+        <figcaption>The Treasure Strike ship</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-barrel-flings.jpg' | relative_url }}" alt="A barrel blast flinging gold and bottles across the sky, with Billy the Kid hit for 84" loading="lazy">
+        <figcaption>A barrel goes off</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-scruffy-flung.jpg' | relative_url }}" alt="Pirates and debris flung through the air after a blast" loading="lazy">
+        <figcaption>Scruffy goes flying</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-scruffy-meets-elvis.jpg' | relative_url }}" alt="Banner: Scruffy the Carpenter has gone to meet Elvis" loading="lazy">
+        <figcaption>Scruffy the Carpenter has gone to meet Elvis</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-after-match-stats.jpg' | relative_url }}" alt="After-match stats: the Cowboys won, with pirate of the match, most boring and worst aim" loading="lazy">
+        <figcaption>After-match stats</figcaption>
     </figure>
     <figure>
         <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-gold-shoppe.jpg' | relative_url }}" alt="The Gold Shoppe weapons list: shotgun, rum bottle, homing parrot strike, Davey Jones's Locker" loading="lazy">
@@ -119,8 +124,12 @@ image: /assets/images/projects/flash-games-mosaic.jpg
         <figcaption>Levels for sale</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-audio.jpg' | relative_url }}" alt="Options: sound and music volume sliders" loading="lazy">
-        <figcaption>Audio options</figcaption>
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-match-settings.jpg' | relative_url }}" alt="Match setup: the Outcasts versus the Cowboys, with turn time and health settings" loading="lazy">
+        <figcaption>Setting up a match</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-level-select.jpg' | relative_url }}" alt="Choosing a level: The Moon, Indirect Fight or PegLeg Island" loading="lazy">
+        <figcaption>Choosing a level</figcaption>
     </figure>
     <figure>
         <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-pirate-names.jpg' | relative_url }}" alt="Choosing pirate names: Redbeard, Peg Leg Pete, Salty Sam" loading="lazy">
@@ -131,24 +140,12 @@ image: /assets/images/projects/flash-games-mosaic.jpg
         <figcaption>Customising your pirates</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-save-data.jpg' | relative_url }}" alt="Save, load and delete game data, with a warning about Flash storage space" loading="lazy">
-        <figcaption>Saving and loading</figcaption>
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-instructions.jpg' | relative_url }}" alt="Instructions page on creating and modifying teams" loading="lazy">
+        <figcaption>Instructions</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-credits.jpg' | relative_url }}" alt="The credits rolling between two galleons" loading="lazy">
-        <figcaption>The credits</figcaption>
-    </figure>
-    <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-credits-end.jpg' | relative_url }}" alt="The end of the credits: Back to Main Menu, CorkySurprise.com, TalkLikeAPirate.com, Contact" loading="lazy">
-        <figcaption>Copyright CorkySurprise.com 2006</figcaption>
-    </figure>
-    <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-match-settings.jpg' | relative_url }}" alt="Match setup: the Outcasts versus the Cowboys, with turn time and health settings" loading="lazy">
-        <figcaption>Setting up a match</figcaption>
-    </figure>
-    <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-level-select.jpg' | relative_url }}" alt="Choosing a level: The Moon, Indirect Fight or PegLeg Island" loading="lazy">
-        <figcaption>Choosing a level</figcaption>
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-tips.jpg' | relative_url }}" alt="Hints and tips: careless pirates might slip, pirates can't swim, powerful shots" loading="lazy">
+        <figcaption>Hints and tips</figcaption>
     </figure>
     <figure>
         <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-tip-quick-match.jpg' | relative_url }}" alt="Loading tip: no time to set up a match? Choose Quick Match" loading="lazy">
@@ -163,33 +160,25 @@ image: /assets/images/projects/flash-games-mosaic.jpg
         <figcaption>Loading tip: the beach ball</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-barrel-flings.jpg' | relative_url }}" alt="A barrel blast flinging gold and bottles across the sky, with Billy the Kid hit for 84" loading="lazy">
-        <figcaption>A barrel goes off</figcaption>
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-audio.jpg' | relative_url }}" alt="Options: sound and music volume sliders" loading="lazy">
+        <figcaption>Audio options</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-scruffy-meets-elvis.jpg' | relative_url }}" alt="Banner: Scruffy the Carpenter has gone to meet Elvis" loading="lazy">
-        <figcaption>Scruffy the Carpenter has gone to meet Elvis</figcaption>
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-save-data.jpg' | relative_url }}" alt="Save, load and delete game data, with a warning about Flash storage space" loading="lazy">
+        <figcaption>Saving and loading</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-weapon-menu.jpg' | relative_url }}" alt="The weapon panel open with Treasure Strike selected: launches a pirate ship to drop treasure chests" loading="lazy">
-        <figcaption>Choosing the Treasure Strike</figcaption>
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-credits.jpg' | relative_url }}" alt="The credits rolling between two galleons" loading="lazy">
+        <figcaption>The credits</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-treasure-ship.jpg' | relative_url }}" alt="A pirate ship sailing across the sky to drop treasure chests" loading="lazy">
-        <figcaption>The Treasure Strike ship</figcaption>
-    </figure>
-    <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-scruffy-flung.jpg' | relative_url }}" alt="Pirates and debris flung through the air after a blast" loading="lazy">
-        <figcaption>Scruffy goes flying</figcaption>
-    </figure>
-    <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-after-match-stats.jpg' | relative_url }}" alt="After-match stats: the Cowboys won, with pirate of the match, most boring and worst aim" loading="lazy">
-        <figcaption>After-match stats</figcaption>
+        <img src="{{ '/assets/images/projects/flash-shots/battle-pirates-credits-end.jpg' | relative_url }}" alt="The end of the credits: Back to Main Menu, CorkySurprise.com, TalkLikeAPirate.com, Contact" loading="lazy">
+        <figcaption>Copyright CorkySurprise.com 2006</figcaption>
     </figure>
 </div>
 </div>
 <figure class="game-video">
-        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/battle-pirates-treasure-ship.jpg' | relative_url }}">
+        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/battle-pirates-main-menu.jpg' | relative_url }}">
             <source src="{{ '/assets/videos/flash/battle-pirates.mp4' | relative_url }}" type="video/mp4">
         </video>
         <figcaption>A match against the computer: the Outcasts take on the Cowboys</figcaption>
@@ -200,6 +189,10 @@ image: /assets/images/projects/flash-games-mosaic.jpg
 <p>Three months of work, and a chance to experiment with graphical styles.</p>
 <div class="shot-carousel">
 <div class="shot-track">
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/santa-10-title.jpg' | relative_url }}" alt="Santa In Hell title screen: Santa chained up over Play, Credits and More Games" loading="lazy">
+        <figcaption>The title screen</figcaption>
+    </figure>
     <figure>
         <img src="{{ '/assets/images/projects/flash-shots/santa-01-twas-new-years-eve.jpg' | relative_url }}" alt="A snowy rooftop: Twas New Year's Eve, and through the night came strange signs that all was not right" loading="lazy">
         <figcaption>’Twas New Year’s Eve, and through the night came strange signs that all was not right</figcaption>
@@ -237,10 +230,6 @@ image: /assets/images/projects/flash-games-mosaic.jpg
         <figcaption>And now Santa Claus is stuck in hell</figcaption>
     </figure>
     <figure>
-        <img src="{{ '/assets/images/projects/flash-shots/santa-10-title.jpg' | relative_url }}" alt="Santa In Hell title screen: Santa chained up over Play, Credits and More Games" loading="lazy">
-        <figcaption>The title screen</figcaption>
-    </figure>
-    <figure>
         <img src="{{ '/assets/images/projects/flash-shots/santa-11-your-last-chance.jpg' | relative_url }}" alt="A hanging sign in the tutorial: your last chance" loading="lazy">
         <figcaption>The tutorial</figcaption>
     </figure>
@@ -263,7 +252,7 @@ image: /assets/images/projects/flash-games-mosaic.jpg
 </div>
 </div>
 <figure class="game-video">
-        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/santa-12-hoop-over-lava.jpg' | relative_url }}">
+        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/santa-10-title.jpg' | relative_url }}">
             <source src="{{ '/assets/videos/flash/santa-in-hell.mp4' | relative_url }}" type="video/mp4">
         </video>
         <figcaption>A playthrough: buttons, a hoop over the lava and the bull’s cave</figcaption>
@@ -309,7 +298,7 @@ image: /assets/images/projects/flash-games-mosaic.jpg
 </div>
 </div>
 <figure class="game-video">
-        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/rocket-car-level3.jpg' | relative_url }}">
+        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/rocket-car-menu.jpg' | relative_url }}">
             <source src="{{ '/assets/videos/flash/rocket-car.mp4' | relative_url }}" type="video/mp4">
         </video>
         <figcaption>A playthrough: levels 1 to 5</figcaption>
@@ -399,7 +388,7 @@ image: /assets/images/projects/flash-games-mosaic.jpg
 </div>
 </div>
 <figure class="game-video">
-        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/rocket-car-2-level17.jpg' | relative_url }}">
+        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/rocket-car-2-menu.jpg' | relative_url }}">
             <source src="{{ '/assets/videos/flash/rocket-car-2.mp4' | relative_url }}" type="video/mp4">
         </video>
         <figcaption>A playthrough: levels 16 and 17</figcaption>
@@ -433,7 +422,7 @@ image: /assets/images/projects/flash-games-mosaic.jpg
 </div>
 </div>
 <figure class="game-video">
-        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/bomb-detonator-level3.jpg' | relative_url }}">
+        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/bomb-detonator-menu.jpg' | relative_url }}">
             <source src="{{ '/assets/videos/flash/bomb-detonator.mp4' | relative_url }}" type="video/mp4">
         </video>
         <figcaption>A playthrough: the first five levels</figcaption>
@@ -511,7 +500,7 @@ image: /assets/images/projects/flash-games-mosaic.jpg
 </div>
 </div>
 <figure class="game-video">
-        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/ice-cream-crab-stomp.jpg' | relative_url }}">
+        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/ice-cream-title.jpg' | relative_url }}">
             <source src="{{ '/assets/videos/flash/ice-cream-adventure.mp4' | relative_url }}" type="video/mp4">
         </video>
         <figcaption>A playthrough: keeping to the shade and stomping crabs</figcaption>
@@ -610,10 +599,14 @@ image: /assets/images/projects/flash-games-mosaic.jpg
         <img src="{{ '/assets/images/projects/flash-shots/ugc-20.jpg' | relative_url }}" alt="A monkey running through the jungle ahead of a crocodile" loading="lazy">
         <figcaption>20. Quick Decisions</figcaption>
     </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/ugc-epic-win.jpg' | relative_url }}" alt="Challenge Done: a thumbs-up badge and an Epic Win!! starburst, with the points gained" loading="lazy">
+        <figcaption>Challenge done: Epic Win!!</figcaption>
+    </figure>
 </div>
 </div>
 <figure class="game-video">
-        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/ugc-epic-win.jpg' | relative_url }}">
+        <video controls preload="none" playsinline poster="{{ '/assets/images/projects/flash-shots/ugc-home.jpg' | relative_url }}">
             <source src="{{ '/assets/videos/flash/ultimate-gamer-challenge-highlights.mp4' | relative_url }}" type="video/mp4">
         </video>
         <figcaption>Highlights: a few seconds from each of the twenty challenges, all the way to an Epic Win</figcaption>

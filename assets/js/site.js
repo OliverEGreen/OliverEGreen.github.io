@@ -546,9 +546,7 @@
   });
 
   // 7b) Screenshot carousels: the strip scroll-snaps on its own; add prev/next buttons over the images,
-  //     left/right keys when focused, wrap-around, and a gentle auto-rotate while the carousel is on screen
-  //     (paused on hover/focus, after a manual step, while the lightbox is open, and for reduced motion).
-  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  //     left/right keys when focused, and wrap-around. They only move when the reader moves them.
   var chevron = function (dir) {
     return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + (dir < 0 ? 'M14.5 5.5 8 12l6.5 6.5' : 'M9.5 5.5 16 12l-6.5 6.5') + '"/></svg>';
   };
@@ -586,33 +584,21 @@
       var s = slides[((i % n) + n) % n];
       track.scrollTo({ left: s.offsetLeft - track.offsetLeft - (track.clientWidth - s.offsetWidth) / 2, behavior: instant ? 'auto' : 'smooth' });
     };
-    var restUntil = 0, hovering = false, onScreen = false, target = 0, targetT = 0;
+    var target = 0, targetT = 0;
     // Quick repeated clicks build on the slide being scrolled to, not on wherever the strip is mid-animation.
     var step = function (d) {
-      restUntil = Date.now() + 12000;
       var from = Date.now() - targetT < 700 ? target : current();
       target = ((from + d) % n + n) % n; targetT = Date.now();
       go(target);
     };
     c._step = step;
-    c._goTo = function (i) { restUntil = Date.now() + 12000; go(i, true); };
+    c._goTo = function (i) { go(i, true); };
     c._index = current;
     prev.addEventListener('click', function () { step(-1); });
     next.addEventListener('click', function () { step(1); });
     track.addEventListener('keydown', function (e) {
       if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); step(e.key === 'ArrowLeft' ? -1 : 1); }
     });
-    c.addEventListener('mouseenter', function () { hovering = true; });
-    c.addEventListener('mouseleave', function () { hovering = false; });
-    track.addEventListener('pointerdown', function () { restUntil = Date.now() + 12000; });
-    if (!reduceMotion && 'IntersectionObserver' in window) {
-      new IntersectionObserver(function (es) { onScreen = es[0].isIntersecting; }, { threshold: 0.6 }).observe(track);
-      setInterval(function () {
-        if (!onScreen || hovering || document.hidden || Date.now() < restUntil) return;
-        if (c.contains(document.activeElement) || document.querySelector('dialog.lightbox[open]')) return;
-        go(current() + 1);
-      }, 4500);
-    }
   });
 
   // 8) Lightbox: click a project image to see it whole, scaled to fit.
