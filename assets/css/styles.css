@@ -688,17 +688,18 @@ article.post figure.game-video { position: relative; margin-bottom: 32px; }
 article.post figure.game-video video { margin-bottom: 0; }
 .video-play {
   position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
-  width: 96px; height: 96px; padding: 0; border-radius: 50%;
+  width: 80px; height: 80px; padding: 0; border-radius: 50%;
   display: grid; place-items: center; cursor: pointer;
   background: rgba(22, 21, 18, 0.82); border: 3px solid #fff; color: #fff;
-  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.5);
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.55), 0 2px 6px rgba(0, 0, 0, 0.35);
   transition: background-color .15s ease, transform .15s ease;
 }
 .video-play[hidden] { display: none; }
-.video-play svg { width: 46px; height: 46px; fill: currentColor; margin-left: 4px; }
+/* The triangle's centre of mass sits on the centre of the circle (see the path in site.js). */
+.video-play svg { display: block; width: 36px; height: 36px; fill: currentColor; }
 .video-play:hover { background: rgba(22, 21, 18, 0.96); transform: translate(-50%, -50%) scale(1.08); }
 .video-play:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
-@media (max-width: 600px) { .video-play { width: 72px; height: 72px; } .video-play svg { width: 34px; height: 34px; } }
+@media (max-width: 600px) { .video-play { width: 64px; height: 64px; } .video-play svg { width: 29px; height: 29px; } }
 .shot-track {
   display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory;
   scroll-behavior: smooth; overscroll-behavior-x: contain; scrollbar-width: none;
@@ -706,6 +707,12 @@ article.post figure.game-video video { margin-bottom: 0; }
   -webkit-mask-image: linear-gradient(to right, transparent, #000 56px, #000 calc(100% - 56px), transparent);
           mask-image: linear-gradient(to right, transparent, #000 56px, #000 calc(100% - 56px), transparent);
 }
+/* At the far left (class set by site.js): no left fade and no left arrow. */
+.shot-carousel.at-start .shot-track {
+  -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 56px), transparent);
+          mask-image: linear-gradient(to right, #000 calc(100% - 56px), transparent);
+}
+.shot-carousel.at-start .shot-btn.prev { display: none; }
 .shot-track::-webkit-scrollbar { display: none; }
 article.post .shot-track figure { flex: 0 0 auto; margin: 0; scroll-snap-align: center; }
 /* Fixed-height strip; each screenshot keeps its own shape (the ratio is only a placeholder until it loads). */

@@ -552,7 +552,12 @@
   };
   document.querySelectorAll('.shot-carousel').forEach(function (c) {
     var track = c.querySelector('.shot-track');
-    var slides = track ? track.children : [];
+    if (!track) return;
+    // At the far left there is nothing to go back to: CSS hides the left arrow and the left-edge fade.
+    var edge = function () { c.classList.toggle('at-start', track.scrollLeft <= 2); };
+    edge();
+    track.addEventListener('scroll', edge, { passive: true });
+    var slides = track.children;
     if (slides.length < 2) return;
     var prev = document.createElement('button'), next = document.createElement('button');
     prev.type = next.type = 'button';
@@ -609,7 +614,7 @@
     var b = document.createElement('button');
     b.type = 'button'; b.className = 'video-play';
     b.setAttribute('aria-label', 'Play video');
-    b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11.5-7z"/></svg>';
+    b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5v14L19 12z"/></svg>';
     f.appendChild(b);
     b.addEventListener('click', function () { v.play(); });
     v.addEventListener('play', function () { b.hidden = true; });
