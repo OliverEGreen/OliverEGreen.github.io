@@ -185,7 +185,6 @@ image: /assets/images/projects/flash-games-mosaic.jpg
 
 <h2 id="santa-in-hell">Santa in Hell (2007)</h2>
 <p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/357910" target="_blank" rel="noopener">Play Santa in Hell <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
-<p>Three months of work, and a chance to experiment with graphical styles.</p>
 <p>Santa in Hell was based on one of those cheeky, youthful ideas. We were only a few months away from Christmas and I thought perhaps we could release something in time for the holiday season.</p>
 <p>It was inspired by another game we loved, Abe's Oddysee, and we borrowed some of its dark humour and game mechanics. It was also the first time we'd ever done an introductory cutscene to a game, so we got to play around with a different visual style and more directorial storytelling.</p>
 <div class="shot-carousel">
