@@ -714,7 +714,9 @@ article.post figure.game-video video { margin-bottom: 0; }
 }
 .shot-carousel.at-start .shot-btn.prev { display: none; }
 .shot-track::-webkit-scrollbar { display: none; }
-article.post .shot-track figure { flex: 0 0 auto; margin: 0; scroll-snap-align: center; }
+/* position: relative keeps each hidden caption inside its own figure; without it the captions of off-screen
+   screenshots are placed against the whole carousel and stretch the page sideways. */
+article.post .shot-track figure { position: relative; flex: 0 0 auto; margin: 0; scroll-snap-align: center; }
 /* Fixed-height strip; each screenshot keeps its own shape (the ratio is only a placeholder until it loads). */
 article.post .shot-track img { height: 115px; width: auto; max-width: none; aspect-ratio: auto var(--ar, 14 / 11); margin: 0; }
 /* Captions show in the lightbox, not under the thumbnails. */
