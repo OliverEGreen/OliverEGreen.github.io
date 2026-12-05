@@ -683,6 +683,22 @@ article.post .play-note { font-size: 13.5px; color: var(--ink-faint); }
 /* A playthrough video right under a carousel sits as close to it as the screenshots sit to each other. */
 .shot-carousel:has(+ figure.game-video) { margin-bottom: 14px; }
 article.post .shot-carousel + figure.game-video, article.post .shot-carousel + figure.game-video video { margin-top: 0; }
+/* Big central play button over a game video's poster (added by site.js). */
+article.post figure.game-video { position: relative; margin-bottom: 32px; }
+article.post figure.game-video video { margin-bottom: 0; }
+.video-play {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  width: 96px; height: 96px; padding: 0; border-radius: 50%;
+  display: grid; place-items: center; cursor: pointer;
+  background: rgba(22, 21, 18, 0.82); border: 3px solid #fff; color: #fff;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.5);
+  transition: background-color .15s ease, transform .15s ease;
+}
+.video-play[hidden] { display: none; }
+.video-play svg { width: 46px; height: 46px; fill: currentColor; margin-left: 4px; }
+.video-play:hover { background: rgba(22, 21, 18, 0.96); transform: translate(-50%, -50%) scale(1.08); }
+.video-play:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+@media (max-width: 600px) { .video-play { width: 72px; height: 72px; } .video-play svg { width: 34px; height: 34px; } }
 .shot-track {
   display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory;
   scroll-behavior: smooth; overscroll-behavior-x: contain; scrollbar-width: none;

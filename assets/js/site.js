@@ -601,6 +601,21 @@
     });
   });
 
+  // 7c) Game videos: a big play button in the middle of the poster. The browser's own controls take over
+  //     once the video is playing; the button comes back when it ends.
+  document.querySelectorAll('figure.game-video').forEach(function (f) {
+    var v = f.querySelector('video');
+    if (!v) return;
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'video-play';
+    b.setAttribute('aria-label', 'Play video');
+    b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11.5-7z"/></svg>';
+    f.appendChild(b);
+    b.addEventListener('click', function () { v.play(); });
+    v.addEventListener('play', function () { b.hidden = true; });
+    v.addEventListener('ended', function () { b.hidden = false; });
+  });
+
   // 8) Lightbox: click a project image to see it whole, scaled to fit.
   //    Native <dialog> supplies Esc-to-close and the backdrop for free.
   var lbTargets = document.querySelectorAll('article.post.project-page figure img, article.post .project figure img');
