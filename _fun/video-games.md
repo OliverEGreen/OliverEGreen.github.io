@@ -305,7 +305,7 @@ image: /assets/images/projects/flash-games-mosaic.jpg
 
 <h2 id="rocket-car-2">Rocket Car 2 (2007)</h2>
 <p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/458381" target="_blank" rel="noopener">Play Rocket Car 2 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
-<p>The sequel, with the engine, graphics and gameplay overhauled: new kinds of level, bosses, a choice of cars and high scores.</p>
+<p>The sequel to Rocket Car, and personally the game I'm most proud of. I feel we achieved a real level of refinement in the graphical style, the gameplay. We got the balance of difficulties right. We introduced new game mechanics such as anti-gravity and boss battles. And it even had a pretty solid original soundtrack composed for it. So this game is very close to my heart. I hope you'll have fun playing it if you do.</p>
 <div class="shot-carousel">
 <div class="shot-track">
     <figure>
