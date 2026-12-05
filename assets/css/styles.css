@@ -708,7 +708,7 @@ article.post figure.game-video + .shot-carousel { margin: 0 0 32px; }
   transition: background-color .15s ease, transform .15s ease;
 }
 .video-play[hidden] { display: none; }
-/* The triangle's centre sits on the centre of the circle (see the path in site.js). */
+/* The triangle is placed by eye, a touch left of dead centre (see the path in site.js). */
 .video-play svg { display: block; width: 34px; height: 34px; fill: currentColor; }
 .video-play:hover { background: rgba(22, 21, 18, 0.96); transform: translate(-50%, -50%) scale(1.08); }
 .video-play:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
