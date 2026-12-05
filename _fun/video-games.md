@@ -14,10 +14,12 @@ image: /assets/images/projects/flash-games-mosaic.jpg
     <figcaption>Ten of our Flash games</figcaption>
 
 </figure>
-<p>As a teenager I built online Flash games with my brother—he wrote all the ActionScript, I handled creative vision, graphics and animation.</p>
-<p>We found an audience and ended up selling our games to several American and Canadian gaming companies—a hobby that quietly turned into a small business with full creative control.</p>
-<p>Across three years and roughly twenty games—multiplayer leaderboards, antigravity simulations, robot opponents, upgrade systems—I picked up the rudiments of graphic design, animation and UI/UX. I still see gaming as the pinnacle of UX: it exists purely for its own joy.</p>
-<p>These are the ones I worked on, in order. Between them they've been played around 2.5 million times and reviewed more than 2,300 times. You can still play them: each opens on Newgrounds, where it runs in your browser with nothing to install.</p>
+<p>Back in the early 2000s (shudder), I somehow fell into the habit of making Flash games with my little brother. It was his fault, really.</p>
+<p>But the gig appealed to my budding love for art, graphic design and general nonsense. Slowly, through evenings, half-terms and other school breaks, I taught myself the basics of UI design, user interaction and different styles of animation (like frame-by-frame or tweening).</p>
+<p>Across three years and about ten games—multiplayer leaderboards, antigravity simulations, robot opponents, upgrade systems—I picked up the rudiments of graphic design, animation and UI/UX. I still see gaming as the pinnacle of UX: it exists purely for its own joy. We took short breaks between games, which were a great time to reflect on what we'd made and chew on some new ideas for game mechanics and visual styling.</p>
+<p>It really started as just a passion project. But, somehow, some budding Internet business mogul was willing to pay for one of our earlier games. This took us completely by surprise. And that was just the start of it. As we grew, so did our games become more ambitious, fully featured and of a higher quality. We'd found an audience and ended up selling our games to several American and Canadian gaming companies. Our hobby had turned into a small business, one in which we'd retained full creative control.</p>
+<p>Below is a chronological library of all the games I worked on. It's a real mixed-bag. Some of them were tributes to our favourite games growing up (Abe's Odyssey, or Worms Armageddon) while others were more original.</p>
+<p>The early internet was a different time, not that many people were putting out content back then, so whatever you did could easily garner a lot of attention. Our games saw around 2.5 million organic plays and over 2,300 user reviews. Despite their age, you can still play most of them by clicking the links below.</p>
 <ol>
     <li><a href="#fun-hats">Fun Hats</a> (2005)</li>
     <li><a href="#gundomination">Gundomination</a> (2005)</li>
