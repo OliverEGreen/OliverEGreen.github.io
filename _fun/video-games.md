@@ -427,7 +427,7 @@ image: /assets/images/projects/flash-games-mosaic.jpg
 
 <h2 id="fruit-catcher">Fruit Catcher (2008)</h2>
 <p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/526063" target="_blank" rel="noopener">Play Fruit Catcher <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a><span class="play-note">Needs the Newgrounds Player app on Windows.</span></p>
-<p>A mini arcade game of balloons and explosions: fight through levels, enemies and power-ups.</p>
+<p>Fruit Catcher was made during a spate of mini-games we created, perhaps deciding to take a break from the bigger, more involved mechanics to release smaller games faster. It's just a slightly original idea where you'd play as a hot air balloon with a cannon attached, and you'd basically go to war and defeat your enemies, shooting cannons at each other in the sky, while simultaneously trying to collect fruit that's falling from the trees above. It didn't make a ton of sense, and it didn't need to make a ton of sense. It was a simple, fun game.</p>
 <div class="shot-carousel">
 <div class="shot-track">
     <figure>
