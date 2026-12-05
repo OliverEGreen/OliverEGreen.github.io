@@ -4,14 +4,14 @@ year: 2005 – 2008
 start: 2005
 kicker: Cooking up fresh nonsense while in school — for fun and profit!
 order: 3
-image: /assets/images/projects/flash-games.jpg
+image: /assets/images/projects/flash-games-mosaic.jpg
 ---
 
 <figure>
 
-    <img src="{{ '/assets/images/projects/flash-games.jpg' | relative_url }}" alt="Menu screen of The Ultimate Gamer Challenge, one of around twenty Flash games">
+    <img class="mosaic" src="{{ '/assets/images/projects/flash-games-mosaic.jpg' | relative_url }}" alt="A mosaic of screenshots from ten of our Flash games: The Ultimate Gamer Challenge, Gundomination, Fruit Catcher, Santa in Hell, Battle Pirates, Fun Hats, Rocket Car 2, the Ice Cream Adventure, Rocket Car and Bomb Detonator">
 
-    <figcaption>The Ultimate Gamer Challenge</figcaption>
+    <figcaption>Ten of our Flash games</figcaption>
 
 </figure>
 <p>As a teenager I built online Flash games with my brother—he wrote all the ActionScript, I handled creative vision, graphics and animation.</p>

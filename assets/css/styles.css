@@ -658,6 +658,9 @@ article.post .project img, article.post.project-page img {
   transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
 }
 article.post .project img.crop-center, article.post.project-page img.crop-center { object-position: center; }
+/* A ready-made mosaic header: shown whole at its own shape; its tiles carry their own rounded corners. */
+article.post.project-page img.mosaic { height: auto; object-fit: fill; border: 0; border-radius: 0; background: none; }
+article.post.project-page img.mosaic:hover { transform: none; box-shadow: none; }
 article.post .project img:hover, article.post.project-page img:hover {
   transform: scale(1.015);
   box-shadow: 0 10px 30px rgba(38, 35, 28, 0.14);
