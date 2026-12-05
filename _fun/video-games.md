@@ -77,6 +77,10 @@ image: /assets/images/projects/flash-games-mosaic.jpg
         <figcaption>Saloon shootout</figcaption>
     </figure>
     <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/fun-hats-leaping-gunfight.jpg' | relative_url }}" alt="Gameplay: the cowboy in mid-leap, firing down at a gunman behind a saloon table" loading="lazy">
+        <figcaption>Leaping gunfight</figcaption>
+    </figure>
+    <figure>
         <img src="{{ '/assets/images/projects/flash-shots/fun-hats-bartender.jpg' | relative_url }}" alt="Gameplay: a bartender in a Fun Hat firing two pistols from behind the bar" loading="lazy">
         <figcaption>The bartender</figcaption>
     </figure>
@@ -95,6 +99,10 @@ image: /assets/images/projects/flash-games-mosaic.jpg
     <figure>
         <img src="{{ '/assets/images/projects/flash-shots/fun-hats-boss-fight.jpg' | relative_url }}" alt="Gameplay: the cowboy and the boss facing each other with guns drawn in the rain" loading="lazy">
         <figcaption>The boss fight</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/flash-shots/fun-hats-boss-fight-leap.jpg' | relative_url }}" alt="Gameplay: the cowboy jumping over the boss and firing downwards in the rain" loading="lazy">
+        <figcaption>Leaping over the boss</figcaption>
     </figure>
     <figure>
         <img src="{{ '/assets/images/projects/flash-shots/fun-hats-dragon.jpg' | relative_url }}" alt="Gameplay: the cowboy firing at a red dragon" loading="lazy">
