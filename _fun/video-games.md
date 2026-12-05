@@ -443,7 +443,8 @@ image: /assets/images/projects/flash-games-mosaic.jpg
 
 <h2 id="ice-cream-adventure">Hansjürgen von Eckleburt's Excellent Ice Cream Adventure (2008)</h2>
 <p class="play-action"><a class="btn-pill" href="https://www.newgrounds.com/portal/view/500497" target="_blank" rel="noopener">Play Ice Cream Adventure <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></a></p>
-<p>It's hot out. Keep your ice cream from melting by staying beneath the clouds, and jump on enemies Mario-style.</p>
+<p>Hans-Jürgen was one of our final mini-games, and clearly I was feeling in a very random mood. I wanted to create a vibrant, silly world the user could step into and lose themselves for a few minutes.</p>
+<p>I experimented with an ice-cream colour palette (obviously) and a kooky style of humour. You run along the beach and collect packages for your friend Erik (who pays you in ice cream) avoiding hostile beach critters along the way. And watch out, it's hot outside and your ice cream is already melting!</p>
 <div class="shot-carousel">
 <div class="shot-track">
     <figure>
