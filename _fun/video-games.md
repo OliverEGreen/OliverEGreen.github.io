@@ -1,8 +1,8 @@
 ---
-title: Video Games Design
+title: Flash Games
 year: 2005 – 2008
 start: 2005
-kicker: Flash games sold to American & Canadian gaming companies
+kicker: Cooking up fresh nonsense while in school — for fun and profit!
 order: 3
 image: /assets/images/projects/flash-games.jpg
 ---
