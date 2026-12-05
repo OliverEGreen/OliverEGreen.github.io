@@ -667,8 +667,24 @@ article.post.project-page img.mosaic:hover { transform: none; box-shadow: none; 
    4 x 3 tiles (372 x 292 px with 8 px gaps in a 1512 x 892 image). */
 article.post figure.mosaic-fig { position: relative; }
 .mosaic-links { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(4, 1fr); grid-template-rows: repeat(3, 1fr); column-gap: 0.529%; row-gap: 0.897%; }
-article.post .mosaic-links a { display: block; background: none; text-decoration: none; border-radius: 2.7% / 3.4%; transition: box-shadow .15s ease, background-color .15s ease; }
-article.post .mosaic-links a:hover { background: rgba(255, 255, 255, 0.12); box-shadow: inset 0 0 0 3px #fff, 0 4px 16px rgba(38, 35, 28, 0.25); }
+/* Each link shows its own tile (the mosaic again, as a sprite), so a tile can lift off the image on hover. */
+article.post .mosaic-links a {
+  display: block; text-decoration: none; border-radius: 2.7% / 3.4%;
+  background: url('../images/projects/flash-games-mosaic.jpg') no-repeat; background-size: 406.452% 305.479%;
+  transition: transform .18s cubic-bezier(.2,.8,.2,1), box-shadow .18s ease;
+}
+article.post .mosaic-links a:nth-child(4n+1) { background-position-x: 0; }
+article.post .mosaic-links a:nth-child(4n+2) { background-position-x: 33.333%; }
+article.post .mosaic-links a:nth-child(4n+3) { background-position-x: 66.667%; }
+article.post .mosaic-links a:nth-child(4n+4) { background-position-x: 100%; }
+article.post .mosaic-links a:nth-child(-n+4) { background-position-y: 0; }
+article.post .mosaic-links a:nth-child(n+5):nth-child(-n+8) { background-position-y: 50%; }
+article.post .mosaic-links a:nth-child(n+9) { background-position-y: 100%; }
+article.post .mosaic-links a:hover, article.post .mosaic-links a:focus-visible {
+  transform: scale(1.06); z-index: 2; position: relative;
+  box-shadow: 0 12px 30px rgba(38, 35, 28, 0.38), 0 3px 8px rgba(38, 35, 28, 0.22);
+}
+article.post .mosaic-links a:hover, article.post .mosaic-links a:active { background-color: transparent; background-size: 406.452% 305.479%; }
 article.post .mosaic-links a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 article.post .project img:hover, article.post.project-page img:hover {
   transform: scale(1.015);
@@ -683,7 +699,7 @@ article.post p.play-action { font-family: var(--sans); display: flex; align-item
 article.post .play-note { font-size: 13.5px; color: var(--ink-faint); }
 /* Game sections: the title and its Play button share a line where they fit (the button drops below when they
    don't), and these titles carry no permalink dot. */
-article.post h2.game-title { display: inline-block; vertical-align: middle; margin: 6px 14px 6px 0; }
+article.post h2.game-title { display: inline-block; vertical-align: middle; margin: 6px 12px 6px 0; }
 article.post h2.game-title .head-dot { display: none; }
 article.post h2.game-title + p.play-action { display: inline-flex; vertical-align: middle; margin: 6px 0; }
 article.post h2.game-title + p.play-action + * { margin-top: 18px; }

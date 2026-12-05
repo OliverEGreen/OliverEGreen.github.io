@@ -615,8 +615,8 @@
     b.type = 'button'; b.className = 'video-play';
     b.setAttribute('aria-label', 'Play video');
     // An equilateral triangle with corners softened by a round-joined stroke. Its centre of mass would sit dead
-    // centre at M8.25; it is drawn 1.41 units (2px at this size) further left, where it looks centred by eye.
-    b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.84 5.5v13L18.1 12z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>';
+    // centre at M8.25; it is drawn 0.71 units (1px at this size) further left, where it looks centred by eye.
+    b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.54 5.5v13L18.8 12z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>';
     f.appendChild(b);
     b.addEventListener('click', function () { v.play(); });
     v.addEventListener('play', function () { b.hidden = true; });
