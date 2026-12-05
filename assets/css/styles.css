@@ -732,7 +732,7 @@ article.post figure.game-video + .shot-carousel { margin: 0 0 32px; }
 .video-play:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 @media (max-width: 600px) { .video-play { width: 52px; height: 52px; } .video-play svg { width: 30px; height: 30px; } }
 .shot-track {
-  display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory;
+  display: flex; gap: 14px; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory;
   scroll-behavior: smooth; overscroll-behavior-x: contain; scrollbar-width: none;
   /* Fade the left and right edges; the arrow buttons sit outside the track, so they stay solid. */
   -webkit-mask-image: linear-gradient(to right, transparent, #000 56px, #000 calc(100% - 56px), transparent);
@@ -754,7 +754,9 @@ article.post .shot-track figure { position: relative; flex: 0 0 auto; margin: 0;
 /* Fixed-height strip; each screenshot keeps its own shape (the ratio is only a placeholder until it loads). */
 article.post .shot-track img { height: 115px; width: auto; max-width: none; aspect-ratio: auto var(--ar, 14 / 11); margin: 0; }
 /* Captions show in the lightbox, not under the thumbnails. */
-article.post .shot-track figcaption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+/* Pinned to the figure's top-left corner: left where it would naturally fall (below the image) it made the strip
+   scroll 10px vertically, which cut the tops off the screenshots. */
+article.post .shot-track figcaption { position: absolute; top: 0; left: 0; margin: 0; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 /* Round dark arrow buttons with a white ring, used over carousels and in the lightbox. */
 .shot-btn, .lightbox-step {
   width: 44px; height: 44px; padding: 0; border-radius: 50%;
