@@ -9,9 +9,9 @@ image: /assets/images/projects/flash-games-mosaic.jpg
 
 <figure>
 
-    <img class="mosaic" src="{{ '/assets/images/projects/flash-games-mosaic.jpg' | relative_url }}" alt="A mosaic of screenshots from ten of our Flash games: The Ultimate Gamer Challenge, Santa in Hell, Battle Pirates, Gundomination, the Ice Cream Adventure, Fruit Catcher, Fun Hats, Bomb Detonator, Rocket Car 2 and Rocket Car">
+    <img class="mosaic" src="{{ '/assets/images/projects/flash-games-mosaic.jpg' | relative_url }}" alt="A mosaic of screenshots from nine of our Flash games: The Ultimate Gamer Challenge, Santa in Hell, Battle Pirates, Gundomination, the Ice Cream Adventure, Fruit Catcher, Rocket Car 2, Bomb Detonator and Rocket Car">
 
-    <figcaption>Ten of our Flash games</figcaption>
+    <figcaption>Nine of our Flash games</figcaption>
 
 </figure>
 <p>Back in the early 2000s (shudder), I somehow fell into the habit of making Flash games with my little brother. It was his fault, really.</p>
