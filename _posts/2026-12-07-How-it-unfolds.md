@@ -5,7 +5,7 @@ post_id: 21
 permalink: /posts/21/how-it-unfolds/
 kind: non-technical
 temperature: 0.8
-tagline: "My best educated guesswork"
+tagline: "The difficult rebirth, in three parts"
 ---
 
 Nobody really knows where this rollercoaster existence is going. If they tell you they do, they're lying. What follows is my best educated guesswork. I hope you enjoy.
