@@ -8,7 +8,7 @@ temperature: 0.8
 tagline: "The difficult rebirth, in three parts"
 ---
 
-Nobody really knows where this rollercoaster existence is going. If they tell you they do, they're lying. What follows is my best educated guesswork. I hope you enjoy.
+*Nobody really knows where this rollercoaster existence is going. If they tell you they do, they're lying. What follows is my best educated guesswork. I hope you enjoy.*
 
 ## 1. Before the flood
 
@@ -16,7 +16,7 @@ A great cultural moment needs a spark.
 
 Some shocking event, which crystallises and comes to represent the shift from then to now.
 
-The Germans have a beautiful term, "Die Wende", to refer to the 1989 fall of the Berlin Wall. It roughly translates as "The Turn". The instance in which everything suddenly changed.
+The Germans have a beautiful term, "*Die Wende*", to refer to the 1989 fall of the Berlin Wall. It roughly translates as "The Turn". The instance in which everything suddenly changed.
 
 Similar more recent turns were the attacks of 9/11 or the 2020 Covid outbreak. Each time, we're left with story. Something to help us explain to ourselves what just happened.
 
@@ -66,9 +66,9 @@ With food and shelter needs met, some semblance of stability can be found. It bu
 
 After the rioting and chaos comes a period of reflection. The big questions start surfacing.
 
-What are we now?  
-What is our place in the world?  
-Without work, why do we exist?
+*What are we now?*  
+*What is our place in the world?*  
+*Without work, why do we exist?*
 
 People are existentially uncomfortable.
 
@@ -82,9 +82,9 @@ After a few years, this aversion dissipates. Seeing robots going about their dai
 
 The social clubs, both online and offline, begin growing into a core component of people's everyday lives. Many of them are started by online streamers as a way to grow their communities and fan base.
 
-A few of these begin to snowball into personality cults and inter-cult disputes become a welcome form of distraction. Various shades of cult give people a sense of meaning again, a role to play. Something to be and to do. It's not hoods and robes, but it's a club which gives you back your lost sense of identity.
+A few of these begin to snowball into personality cults and inter-cult disputes become a welcome form of distraction. Various shades of cult give people a sense of meaning again, a role to play. Something to *be* and to *do*. It's not hoods and robes, but it's a club which gives you back your lost sense of identity.
 
-Others take the opportunity to move back towards nature. Some become neo-medievalists, living like Hobbits. Theirs might be a romantic life of allotments, fishing by the streams and sleeping out under the stars. It's an escape, a denial of reality, but one that most closely aligns with our Homo sapiens cognitive mould. It's hard work to keep up the act sometimes, but it has its moments of genuine peace and tranquillity.
+Others take the opportunity to move back towards nature. Some become neo-medievalists, living like Hobbits. Theirs might be a romantic life of allotments, fishing by the streams and sleeping out under the stars. It's an escape, a denial of reality, but one that most closely aligns with our *Homo sapiens* cognitive mould. It's hard work to keep up the act sometimes, but it has its moments of genuine peace and tranquillity.
 
 The third class of people never quite steps off the treadmill. These are the hard workers who use AI to dive deeper on science, engineering and maths problems than ever before. The futurists who seek to engage with the machine, to blend with it and become some new form of neurally enhanced cyborg beings. To them, the glory is all for the taking and the race is only speeding up.
 
