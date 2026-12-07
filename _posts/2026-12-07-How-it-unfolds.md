@@ -14,7 +14,11 @@ Nobody really knows where this rollercoaster existence is going. If they tell yo
 
 A great cultural moment needs a spark.
 
-Some shocking event, which crystallises and comes to represent the shift from then to now. Like the fall of the Berlin Wall, 9/11 or the Covid outbreak. A story we tell ourselves about what happened.
+Some shocking event, which crystallises and comes to represent the shift from then to now.
+
+The Germans have a beautiful term, "Die Wende", to refer to the 1989 fall of the Berlin Wall. It roughly translates as "The Turn". The instance in which everything suddenly changed.
+
+Similar more recent turns were the attacks of 9/11 or the 2020 Covid outbreak. Each time, we're left with story. Something to help us explain to ourselves what just happened.
 
 Boiling the frog doesn't give us those moments. It requires a sharp jab that causes a deep cultural reaction, one that brings about national crisis meetings (like those we had during Covid). This is because politicians like to move slowly — and, even then, only under duress.
 
