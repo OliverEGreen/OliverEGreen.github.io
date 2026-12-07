@@ -22,7 +22,7 @@ Similar more recent turns were the attacks of 9/11 or the 2020 Covid outbreak. E
 
 Boiling the frog doesn't give us those moments. It requires a sharp jab that causes a deep cultural reaction, one that brings about national crisis meetings (like those we had during Covid). This is because politicians like to move slowly — and, even then, only under duress.
 
-The Big Moment finally arrives in the summer of 2029, but it has long been foreshadowed. The rapid rise of AI has rotted through our social contract. From late 2027 the unemployment numbers start rising. At first, slowly, but the rate of change starts to rise at a concerning pace throughout 2028.
+*The Big Moment* finally arrives in the summer of 2029, but it has long been foreshadowed. The rapid rise of AI has rotted through our social contract. From late 2027 the unemployment numbers start rising. At first, slowly, but the rate of change starts to rise at a concerning pace throughout 2028.
 
 The disinformation police try to counter these unhelpful narratives. The BBC distracts us with a mixture of nostalgia and good stories. But the truth is plain and conspicuous.
 
