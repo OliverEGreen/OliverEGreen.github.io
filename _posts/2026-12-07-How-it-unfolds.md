@@ -94,7 +94,7 @@ The funny part is — it never really does. Even though it feels like it should.
 
 Barring an improbable Armageddon, life will just... keep on moving forward. We are a storytelling species. One of our foibles is a profound need for a narrative arc. We boil our realities down into stories until they fit.
 
-Gosh, I'm annoying. It's so unsatisfying to leave the story halfway done as I have here. Truthfully, nobody will be able to extrapolate towards 2050 at the rate we're moving. If they can, I commend their imagination.
+Gosh, I'm annoying. It's so *unsatisfying* to leave the story halfway done as I have here. Truthfully, nobody will be able to extrapolate towards 2050 at the rate we're moving. If they can, I commend their imagination.
 
 That is, unless the AIs crack the code and prove that this is all a simulation.
 
