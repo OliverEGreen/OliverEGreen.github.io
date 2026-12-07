@@ -14,7 +14,7 @@ tagline: "The difficult rebirth, in three parts"
 
 A great cultural moment needs a spark.
 
-Some shocking event, which crystallises and comes to represent the shift from then to now.
+Some shocking event, which crystallises and comes to represent the shift from *then* to *now*.
 
 The Germans have a beautiful term, "*Die Wende*", to refer to the 1989 fall of the Berlin Wall. It roughly translates as "The Turn". The instance in which everything suddenly changed.
 
