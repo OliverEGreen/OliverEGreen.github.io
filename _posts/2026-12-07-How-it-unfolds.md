@@ -14,7 +14,7 @@ tagline: "The difficult rebirth, in three parts"
 
 Every great cultural moment needs a spark; some shocking event, which crystallises and comes to represent the shift from *then* to *now*.
 
-[Boiling the frog](https://en.wikipedia.org/wiki/Boiling_frog) doesn't give us those moments. It takes a sharp, sudden jab which sets off a deep cultural reaction before logic or reason can step in to mediate.
+[Boiling the frog](https://en.wikipedia.org/wiki/Boiling_frog) doesn't give us those moments. It takes a sharp, sudden jab which sets off a deep cultural reaction before logic or reason has the chance to step in and mediate.
 
 Germans have a beautiful term, '[*Die Wende*](https://en.wikipedia.org/wiki/Peaceful_Revolution)', to refer to the 1989 fall of the Berlin Wall. It roughly translates as 'The Turn'[^1]. That shocking instance in which *everything* changed and the next chapter began.
 
@@ -115,7 +115,7 @@ Within minutes, several dozen have made their way onto the roof of Parliament. S
 
 Nobody's exactly sure about the next part: some say it's an accident arising from a protestor's flare gun discharging, others claim it's deliberate arson. Either way, there is a spark—and soon, the roof of Westminster starts emitting small puffs of darkly coloured smoke.
 
-Parliament's on fire ([again](https://en.wikipedia.org/wiki/Burning_of_Parliament)).
+Parliament's on fire[^3].
 
 The emergency services respond at once, but the heaving masses of people on the streets below make it nearly impossible to reach the palace. Furthermore, the presence of protestors on the delicate historic roof means that water jets can't be used for safety reasons.
 
@@ -219,3 +219,4 @@ And then we all wake up.
 
 [^1]: It also reminds me of [this Mitchell & Webb sketch](https://www.youtube.com/watch?v=aWSN5kaQ1oM).
 [^2]: At least [let us eat cake](https://en.wikipedia.org/wiki/Let_them_eat_cake).
+[^3]: [Again](https://en.wikipedia.org/wiki/Burning_of_Parliament).
