@@ -18,7 +18,7 @@ Every great cultural moment needs a spark; some shocking event, which crystallis
 
 Germans have a beautiful term, '[*Die Wende*](https://en.wikipedia.org/wiki/Peaceful_Revolution)', to refer to the 1989 fall of the Berlin Wall. It roughly translates as 'The Turn'[^1]. That shocking instance in which *everything* changed and the next chapter began.
 
-Similar more recent turns were the attacks of 9/11 or the 2020 Covid outbreak. Each time, we were left with story. It doesn't matter whether the story is entirely accurate; it's just a self-soothing instrument, the narrative we're given to help us rationalise and absorb what just happened.
+Similar more recent turns were the attacks of 9/11 or the 2020 Covid outbreak. Each time, we were left with a story. It doesn't matter whether the story is entirely accurate; it's just a self-soothing instrument, the narrative we're given to help us rationalise and absorb what just happened.
 
 I suspect we may once again be at the precipice of another Big Moment. The sudden and exponential rise of AI—once fiction, now tangible—has caused widespread, tectonic shifts in the established power dynamics underlying our Zeitgeist. [The centre simply cannot hold](https://www.poetryfoundation.org/poems/43290/the-second-coming).
 
