@@ -14,7 +14,7 @@ tagline: "The difficult rebirth, in three parts"
 
 Every great cultural moment needs a spark; some shocking event, which crystallises and comes to represent the shift from *then* to *now*.
 
-[Boiling the frog](https://en.wikipedia.org/wiki/Boiling_frog) doesn't give us those moments. It takes a sharp, sudden jab which sets off a deep cultural reaction before logic or reason has the chance to step in and mediate.
+[Boiling the frog](https://en.wikipedia.org/wiki/Boiling_frog) doesn't give us those moments. It takes a sharp, sudden jab which sets off a deep cultural reaction before logic or reason has the chance to step in and mediate. Politicians like to move slowly—and, even then, only under duress.
 
 Germans have a beautiful term, '[*Die Wende*](https://en.wikipedia.org/wiki/Peaceful_Revolution)', to refer to the 1989 fall of the Berlin Wall. It roughly translates as 'The Turn'[^1]. That shocking instance in which *everything* changed and the next chapter began.
 
