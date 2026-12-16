@@ -14,40 +14,34 @@ tagline: "The difficult rebirth, in three parts"
 
 Every great cultural moment needs a spark; some shocking event, which crystallises and comes to represent the shift from *then* to *now*.
 
-[Boiling the frog](https://en.wikipedia.org/wiki/Boiling_frog) doesn't give us those moments. It takes a sharp, sudden jab which sets off a deep cultural reaction before logic or reason has the chance to step in and mediate. Politicians like to move slowly—and, even then, only under duress.
+[Boiling the frog](https://en.wikipedia.org/wiki/Boiling_frog) doesn't give us those moments. It's the sharp, sudden jab which sets off a deep cultural reaction before logic or reason has a chance to step in and mediate.
 
-Germans have a beautiful term, '[*Die Wende*](https://en.wikipedia.org/wiki/Peaceful_Revolution)', to refer to the 1989 fall of the Berlin Wall. It roughly translates as 'The Turn'[^1]. That shocking instance in which *everything* changed and the next chapter began.
+Germans have a beautiful term, '[*Die Wende*](https://en.wikipedia.org/wiki/Peaceful_Revolution)', to refer to the 1989 fall of the Berlin Wall. It roughly translates as 'The Turn'[^1]. That shocking instance in which *everything* changed and the next chapter began. It wasn't some gradual process. Politicians like to move slowly and carefully—and, even then, only under duress.
 
-Similar more recent turns were the attacks of 9/11 or the 2020 Covid outbreak. Each time, we were left with a story. It doesn't matter whether the story is entirely accurate; it's just a self-soothing instrument, the narrative we're given to help us rationalise and absorb what just happened.
+Similar more recent turns were the attacks of 9/11 or the 2020 Covid outbreak. Each time, once the dust had cleared, we were left with a story. It doesn't matter whether the story is entirely accurate; it's just a self-soothing instrument, the narrative we cling to that helps us rationalise and absorb what just happened.
 
-I suspect we may once again be at the precipice of another Big Moment. The sudden and exponential rise of AI—once fiction, now tangible—has caused widespread, tectonic shifts in the established power dynamics underlying our Zeitgeist. [The centre simply cannot hold](https://www.poetryfoundation.org/poems/43290/the-second-coming).
+I suspect we may once again be at the precipice of another *Big Moment*.
 
-The downturn of the 1980s saw the UK's long-established industrial centres [close down their mines](https://en.wikipedia.org/wiki/1984%E2%80%931985_United_Kingdom_miners%27_strike), car plants and steelworks. Many lifetimes of pride, hopes, dreams and stories all went with them. The anguish of the dispossessed captured the public imagination, spawning lamentatious [songs](https://en.wikipedia.org/wiki/Ghost_Town_(The_Specials_song)), novels and [television](https://en.wikipedia.org/wiki/Boys_from_the_Blackstuff) documentaries.
+The sudden and exponential rise of AI—once fiction, now tangible—has caused widespread, tectonic shifts in the established power dynamics underlying our Zeitgeist. [The centre cannot hold](https://www.poetryfoundation.org/poems/43290/the-second-coming).
 
-Given *the Great Automation* that lies on the horizon, this may come to seem like small fry. It really feels like a *Big Moment* is overdue: are we ready for whatever the AI/cyber version of 9/11 might look like?
+Looking back, the big downturn of the 1980s saw the UK's long-established industrial centres [close down their mines](https://en.wikipedia.org/wiki/1984%E2%80%931985_United_Kingdom_miners%27_strike), car plants and steelworks. Many lifetimes of pride, hopes, dreams and stories all went with them. The anguish of the dispossessed captured the public imagination, spawning lamentatious [songs](https://en.wikipedia.org/wiki/Ghost_Town_(The_Specials_song)), novels and [television](https://en.wikipedia.org/wiki/Boys_from_the_Blackstuff) documentaries. Given *the Great Automation* that lies on the horizon, this may come to seem like small fry.
+
+If our next *Big Moment* really is overdue, are we ready for whatever the AI version of 9/11 might look like?
 
 To critical thinkers, the tsunami siren has been blaring all throughout 2026. Yet, despite this, nobody really seems to want to talk about [what's coming next](/posts/3/what-comes-next/).
 
 * Not the politicians; they seemingly have nothing to say. If anything, they've been conspicuously silent on this matter.
-* Not the great industrialists; they like to gesture at the horizon and claim credit for the '[hyperabundance](https://ia.samaltman.com/)' maybe 10-15 years from now. Sure, I guess.
-
-The only thing that the podcast class seem to admit (when they must) is that the immediate years ahead may be 'disruptive' or a 'bit of a rough patch'.
-
-...is that really all they have to say? We're treated to the crumbs of a few vague and daunting hints from the billionaire class. *That's it*? It seems they just find the whole subject too awkward to address[^2].
+* Not the great industrialists; they like to gesture at the horizon and claim credit for the '[hyperabundance](https://ia.samaltman.com/)' maybe 10-15 years from now. Sure... I guess? The only thing that the podcast class seem to admit (when they must) is that the immediate years ahead may be 'disruptive' or a 'bit of a rough patch' ...is that really all they have to say? We're treated to the crumbs of a few vague and daunting hints from the billionaire class. *That's it*? It seems they just find the whole subject too awkward to address[^2].
 
 Who, then, will address the elephant in the room?
 
-[**"If not you, who? If not now, when?"**](https://en.wikiquote.org/wiki/Hillel_the_Elder)
+As they say: [**"If not you, who? If not now, when?"**](https://en.wikiquote.org/wiki/Hillel_the_Elder)
 
-Ok, fine. I'll do it.
-
-What's written below is not meant to be a [positive or negative spin](/posts/20/the-bull-case/) on that 'rough patch' ahead. Anyway, I've always been a realist so instead I want to explore what the *most believable* path of events unfolding might look like.
-
-Despite this, it will still probably read a lot like an episode of [Black Mirror](https://en.wikipedia.org/wiki/Black_Mirror). At least you can't say I didn't warn you.
+What's written below is not meant to be a [positive or negative spin](/posts/20/the-bull-case/) on that 'rough patch' ahead. Anyway, I've always been a realist so instead I want to explore what the *most believable* path of events unfolding might look like. Despite this, it will still probably read a lot like an episode of [Black Mirror](https://en.wikipedia.org/wiki/Black_Mirror). At least you can't say I didn't warn you.
 
 # 1. Before the flood
 
-*The Big Moment* arrives in the summer of 2029. But we're already getting ahead of ourselves.
+*The Big Moment* arrives in the summer of 2029. But we're getting ahead of ourselves.
 
 The groundwork is already set: the rapid rise of AI has rotted right through our social contract, having taken hold in the mid-2020s. Like a bridge that collapses: everything mostly looks fine—until it suddenly isn't.
 
@@ -139,15 +133,19 @@ Wholesale societal change "will be tough", he continues, but the government stan
 
 Then comes the bit everyone has been waiting for.
 
-"In these unprecedented times" (he says it again?), later this year, the government will begin rolling out a pilot scheme of Universal Basic Income.
+"In these unprecedented times" (he says it again?), "later this year, the government will begin rolling out a pilot scheme of Universal Basic Income".
 
 People hold their breath.
 
 Initially funded by raising debt, he announces, the government's goal is to help everyone find some breathing room and to help relieve the tension that led to the destruction of our national treasure.
 
-Secretly, this is a scenario that has been workshopped for years in Whitehall, but which everyone has strategically avoided addressing until *absolutely necessary*.
+Secretly, this is a scenario that has been workshopped for years in Whitehall, but which everyone has strategically avoided addressing until *absolutely necessary*. 
 
-They push the button and buy themselves time; the 'temporary' UBI winds up staying for good.
+The SPADs had drawn up a range of options and ministers debated making tweaks to Universal Credit before reneging to simply calling it UBI—the *Big Moment* requires an heroic new policy. They pat themselves on the back. 
+
+Later that week, the Government votes to push the button and buy themselves time. The "temporary" UBI winds up staying for good.
+
+We exhale.
 
 ## Feeding the useless eaters
 
@@ -159,7 +157,7 @@ In the meantime, the government buys whatever cheap and long-lasting food reserv
 
 Eventually, what follows from this programme is not an especially glamorous outcome, but one that is more reminiscent of the USSR's breadlines. A range of government-provided food and drink is able to be distributed around the country. It's not great, a bit like Tesco's Value range, but the hungry can, at least, eat. We grumble but, yes, food lands on the table. Not exactly a free lunch, but nobody has to pay anything for it (well, except their dignity).
 
-## Space wars
+## Class war
 
 With nutrition (mostly) taken care of, the next hot-button topic becomes rent and mortgages. How are we to pay for our homes? Most of us don't own property outright.
 
@@ -171,17 +169,19 @@ Once they flee, the second and third homes start getting occupied by the disenfr
 
 Food is solvable but the shelter situation remains an uncomfortable subject that nobody really wants to address or think too hard about.
 
+## The hard bargain
+
 The government announces plans to wind down income tax in a staggered fashion. This would put more money in people's pockets. They fund this by raising corporation taxes. Terms like 'AI windfall' and 'automation tax' get thrown around.
 
 Again, this doesn't come for free. The bargain they force upon us is the long shopping list of their favourite demands: digital-only currency, digital ID, some form of constant tracking and biometric data for everyone. It's to "counter fraud", they say. Again, the government seizes its chance. Just like Covid. "Never let a good crisis go to waste."
 
 Few believe this excuse but it doesn't matter. With their backs against the wall, people begrudgingly accept these terms. There are always a few hold-outs.
 
-# 2. After the flood
-
 With food and shelter needs met, some semblance of stability can be found. It buys everyone some time. Social mobility grinds to a halt. People are largely stuck in stasis for a while. They let out an apprehensive sigh of relief.
 
-After the rioting and chaos comes a period of reflection. The big questions start surfacing.
+# 2. After the flood
+
+After the chaos comes a period of reflection. The big questions start surfacing.
 
 *What are we now?*  
 *What is our place in the world?*  
