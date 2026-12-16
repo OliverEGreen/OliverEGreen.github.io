@@ -148,19 +148,20 @@
       }).catch(function () {});
     });
   });
-  // 1a1) Tear-off separators: a subtle dashed line between the big
-  //      sections only. Where a page has top-level (h1) sections, the
-  //      lines go before those and its h2 subsections get none; a page
-  //      with only h2 sections gets them there. Never before the
-  //      Contents block or the first real section, never after a
-  //      heading, never trailing the article.
+  // 1a1) Tear-off separators: a subtle dashed line before each section
+  //      heading — but strictly between big blocks of text. Never before
+  //      the Contents block or the first real section, never after a
+  //      heading, never trailing the article. A post whose front matter
+  //      says `separators: sections` gets them only between its big
+  //      (top-level, h1) sections; its h2 subsections get none.
   var tearFirstSkipped = false;
   var tearLines = [];
-  var tearLevel = headDots.some(function (h) { return h.tagName === 'H1'; }) ? 'H1' : 'H2';
+  var tearArticle = document.querySelector('article.post[data-separators="sections"]');
+  var tearBigOnly = !!tearArticle && headDots.some(function (h) { return h.tagName === 'H1'; });
   headDots.forEach(function (h) {
     if (h.id === 'contents') return;
     if (!tearFirstSkipped) { tearFirstSkipped = true; return; }
-    if (h.tagName !== tearLevel) return;
+    if (tearBigOnly && h.tagName !== 'H1') return;
     var prev = h.previousElementSibling;
     if (!prev || /^H[1-6]$/.test(prev.tagName)) return;
     var tear = document.createElement('div');

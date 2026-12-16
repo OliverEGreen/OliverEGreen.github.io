@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-<article class="post writing-post">
+<article class="post writing-post"{% if page.separators %} data-separators="{{ page.separators }}"{% endif %}>
     <header>
         {% if page.unfinished %}<p class="unfinished-tag">Unfinished — still a work in progress</p>{% endif %}
         <div class="title-row">

@@ -6,6 +6,7 @@ permalink: /posts/21/how-it-unfolds/
 kind: non-technical
 temperature: 0.8
 tagline: "The difficult rebirth, in three parts"
+separators: sections
 ---
 
 *Nobody really knows where this rollercoaster existence is going. If they tell you they do, they're lying. What follows is my best educated guesswork. I hope you enjoy.*
