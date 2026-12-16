@@ -31,7 +31,11 @@ If our next *Big Moment* really is overdue, are we ready for whatever the AI ver
 To critical thinkers, the tsunami siren has been blaring all throughout 2026. Yet, despite this, nobody really seems to want to talk about [what's coming next](/posts/3/what-comes-next/).
 
 * Not the politicians; they seemingly have nothing to say. If anything, they've been conspicuously silent on this matter.
-* Not the great industrialists; they like to gesture at the horizon and claim credit for the '[hyperabundance](https://ia.samaltman.com/)' maybe 10-15 years from now. Sure... I guess? The only thing that the podcast class seem to admit (when they must) is that the immediate years ahead may be 'disruptive' or a 'bit of a rough patch' ...is that really all they have to say? We're treated to the crumbs of a few vague and daunting hints from the billionaire class. *That's it*? It seems they just find the whole subject too awkward to address[^2].
+* Not the great industrialists; they like to gesture at the horizon and claim credit for the '[hyperabundance](https://ia.samaltman.com/)' maybe 10-15 years from now. Sure... I guess?
+
+The only thing that the podcast class seem to admit (when they must) is that the immediate years ahead may be 'disruptive' or a 'bit of a rough patch'.
+
+...is that really all they have to say? We're treated to the crumbs of a few vague and daunting hints from the billionaire class. *That's it*? It seems they just find the whole subject too awkward to address[^2].
 
 Who, then, will address the elephant in the room?
 
@@ -141,9 +145,9 @@ Initially funded by raising debt, he announces, the government's goal is to help
 
 Secretly, this is a scenario that has been workshopped for years in Whitehall, but which everyone has strategically avoided addressing until *absolutely necessary*. 
 
-The SPADs had drawn up a range of options and ministers debated making tweaks to Universal Credit before reneging to simply calling it UBI—the *Big Moment* requires an heroic new policy. They pat themselves on the back. 
+The SPADs have drawn up a range of options and ministers have debated making tweaks to Universal Credit before resorting to simply calling it UBI—the *Big Moment* requires a heroic new policy. They pat themselves on the back. 
 
-Later that week, the Government votes to push the button and buy themselves time. The "temporary" UBI winds up staying for good.
+Later that week, the Government votes to push the button and buy themselves time. The 'temporary' UBI winds up staying for good.
 
 We exhale.
 
