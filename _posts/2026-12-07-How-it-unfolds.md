@@ -11,7 +11,7 @@ separators: sections
 
 *Nobody really knows where this rollercoaster existence is going. If they tell you they do, they're lying. What follows is my best educated guesswork. I hope you enjoy.*
 
-## Die Wende
+# Die Wende
 
 Every great cultural moment needs a spark; some shocking event, which crystallises and comes to represent the shift from *then* to *now*.
 
@@ -44,7 +44,7 @@ As they say: [**"If not you, who? If not now, when?"**](https://en.wikiquote.org
 
 What's written below is not meant to be a [positive or negative spin](/posts/20/the-bull-case/) on that 'rough patch' ahead. Anyway, I've always been a realist so instead I want to explore what the *most believable* path of events unfolding might look like. Despite this, it will still probably read a lot like an episode of [Black Mirror](https://en.wikipedia.org/wiki/Black_Mirror). At least you can't say I didn't warn you.
 
-# 1. Before the flood
+# Before the flood
 
 *The Big Moment* arrives in the summer of 2029. But we're getting ahead of ourselves.
 
@@ -56,21 +56,23 @@ From late 2027 the UK's unemployment numbers start noticeably rising. Slowly eno
 
 Simultaneously, job postings for open roles gradually begin to simmer away. The [NEET](https://en.wikipedia.org/wiki/NEET) conversation enters the mainstream, with young graduates finding it impossible to score a suitable entry-level job, regardless of their academic credentials. In desperation, most of them will turn to minimum-wage roles, physical labour and gig work.
 
-Many sectors now seem like a hopeless dead-end: mathematicians are cooked, yes, but also VFX artists, writers, game developers, illustrators. Knowledge sector workers remain for now—only because nobody has figured out a way to sue an LLM (yet) but they know their situation is precarious. AI can already automate their tasks, they just need a human to act as an occasional blame sponge.
+Many sectors now seem like a hopeless dead-end: mathematicians are cooked, yes, but also VFX artists, writers, game developers, illustrators. Universities begin announcing their plans to close; they can no longer justify their existence. Private tuition has fallen off a cliff. 
+
+Knowledge sector workers remain for now—only because nobody has figured out a way to sue an LLM (yet) but they know their situation is precarious. AI can already automate their tasks, they just need a human to act as an occasional blame sponge[^3].
 
 On top of this, AI has made both hiring and being hired impossible, leaving almost no way to sift signal from the noise when everything reads like high-quality [AI slop](https://en.wikipedia.org/wiki/AI_slop).
 
 For those still clinging onto their employment, the UK's growth numbers start looking remotely positive: a record number of new startups emerge, with seemingly everyone trying their hand at solo entrepreneurship or starting an automated micro-business on the side. We've rebuilt our internal software stacks and have seemingly never been so productive or busy.
 
-But this froth of activity is hiding a toxic underlying truth. Yes, we've been busy, but in reality consumption is falling off a cliff edge. As frontier AI progresses, we stop really *needing* one another for anything. When it comes to knowledge work, we've become capable of tackling everything solo.
+But this froth of activity is hiding a toxic underlying truth. It's a mirage. Yes, we've been busy, but in reality consumption is falling off a cliff edge. As frontier AI progresses, we stop really *needing* one another for anything. When it comes to knowledge work, we've become capable of tackling everything more or less solo.
 
 What emerges is a quiet pandemic of anxiety that we try to drown out in our productivity porn. Some serial entrepreneurs will be finding new ways to get ahead, but the pace of change is bewildering for most of us and we become like a deer stuck in the headlights. When we're no longer needed, how do we continue to make money?
 
-Instinctively, we tighten our purse strings. Consumer spending starts to fade and people stop splurging on holidays and restaurant visits. We begin to self-ration.
+Instinctively, we tighten our purse strings. Consumer spending starts to fade and people stop splurging on holidays and restaurant visits. We begin to self-ration. The lines at food banks begin to grow.
 
 ## Anger and betrayal
 
-As 2028 closes out, the hope people held for a brighter future is largely gone. Unusually, it is not solely the poor who are victimised. The machine has claimed many industries outright, with much of their senior leadership wondering what to do next. There is a sense that the rug has been pulled out from under nearly all of us.
+As 2028 closes out, the hope people held for a brighter future is largely gone. Unusually, it is not solely the poor who are victimised. The machine has claimed many industries outright, with much of their senior leadership wondering what to do next. There is the feeling that the rug has been pulled out from under nearly all of us.
 
 A profound sense of societal anger foments.
 
@@ -114,31 +116,43 @@ Within minutes, several dozen have made their way onto the roof of Parliament. S
 
 Nobody's exactly sure about the next part: some say it's an accident arising from a protestor's flare gun discharging, others claim it's deliberate arson. Either way, there is a spark—and soon, the roof of Westminster starts emitting small puffs of darkly coloured smoke.
 
-Parliament's on fire[^3].
+Soon, reality sets in. Parliament's on fire[^4].
 
 The emergency services respond at once, but the heaving masses of people on the streets below make it nearly impossible to reach the palace. Furthermore, the presence of protestors on the delicate historic roof means that water jets can't be used for safety reasons.
 
 For years, we've been hearing how Westminster is in dire need of renovation, how it's a gigantic tinderbox just waiting for an impending [Notre-Dame-style disaster](https://en.wikipedia.org/wiki/Notre-Dame_fire). Here it finally is—and they were right.
 
-In a moment, the country comes to a standstill. People stare, transfixed at their screens. Silently bearing witness to the new Big Moment.
+In one horrifying moment, the country comes to a standstill. People stare in wide-eyed horror, transfixed at their screens. Silently bearing witness to the new *Big Moment*.
 
-The police arrive and people are evacuated, much of Zone 1 is choked out in Victorian smoke. People go home, they can't believe what they've just witnessed. Many just go to bed.
+The police arrive and people are evacuated. Much of Zone 1 is choked out in Victorian smoke. Many people have no idea what to do. Most go home, they can't believe what they've just witnessed. Many just go to bed. Others wander the streets in a daze.
+
+What just happened.
 
 ## The aftermath
 
-By the next morning, the fires are put out. Just over half of the palace has been damaged: the Lords is gone, the Great Hall is partially destroyed. Big Ben stands, but ashen, covered in soot.
+By the next morning, the fires are put out. Despite everything that has happened, the sun still rises. The smoke has cleared and the morning news teams are setting up their cameras to report the damage. They'll be on-site all day reporting the damage.
 
-It's a national tragedy. Four protestors die in the fires. But, for many, we lose our great beautiful symbol of democracy. The nation carries a great pride in its beautiful parliament, famous all around the world.
+Just over half of the palace has been damaged: the Lords is gone, the Great Hall is partially destroyed. Big Ben stands, but ashen, covered in soot. This makes for an iconic image.
 
-Under terrible pressure, the government has no real options and quickly folds, announcing a press conference. The famous Covid-era lectern is brought out and the reporters assemble at Downing Street.
+It's a national tragedy: we lose our great beautiful symbol of democracy, famous all around the world. Condolence calls from foreign leaders start pouring in.
 
-An announcement is made: the PM begins by sympathising—the Government acknowledges the "strength of feeling" of its citizens in these unprecedented times. He then quickly pivots to berate the lawbreakers and remind us all that this administration has promised to be tough on crime. Correctly, nobody believes a word of this.
+It's not long before people start dissecting who's to blame. Could the government have acted differently? Weren't they aware of the safety risks of the ancient palace, but constantly voted to delay the actual work? The answer to both questions is a deeply awkward "yes".
 
-Wholesale societal change "will be tough", he continues, but the government stands by willing and able to assist with this transition. His slightly pompous and self-important speech evokes World War 2, and the challenges overcome by the steadfast British populace. Essentially, *[Keep Calm and Carry On](https://en.wikipedia.org/wiki/Keep_Calm_and_Carry_On).* Under their breath, many people tell the PM to go fuck himself.
+Did our deeply unpopular and incompetent government just oversee the destruction of our national monument to democracy? 
+
+Under terrible pressure, the Number Ten has no real options and quickly folds, announcing a press conference that very morning. The famous Covid-era lectern is brought out and the reporters scramble to Downing Street.
+
+It's running late. For half an hour, they're staring at an empty podium. Finally, it's almost 11am and the PM walks out, sheepishly, trying hard not to look nervous. 
+
+He clears his throat and begins by sympathising—the Government acknowledges the "strength of feeling" of its citizens in these unprecedented times and the terrible, tragic spectacle of last night. He promises that we will rebuild our national treasure[^5].
+
+The PM quickly pivots to berate the lawbreakers and remind us all that this administration has promised to be "tough on crime". Correctly, nobody believes a word of this. He pats himself on the back for his modular prisons before moving onto the most important part of the announcement: what will we do now we're staring down the barrel of AI's gun? How do we continue to operate as a society?
+
+Wholesale societal change "will be tough", he admits. "But the government stands by willing and able to assist with this transition". His slightly pompous and self-important speech goes on to evoke World War 2, and the challenges overcome by the steadfast British populace. Essentially, it's *[Keep Calm and Carry On](https://en.wikipedia.org/wiki/Keep_Calm_and_Carry_On).* Under their breath, many people tell the PM to go fuck himself.
 
 Then comes the bit everyone has been waiting for.
 
-"In these unprecedented times" (he says it again?), "later this year, the government will begin rolling out a pilot scheme of Universal Basic Income".
+"In these unprecedented times" (he says it again?), "and in response to rapid technological change, the government will begin rolling out a pilot scheme of Universal Basic Income".
 
 People hold their breath.
 
@@ -146,25 +160,31 @@ Initially funded by raising debt, he announces, the government's goal is to help
 
 Secretly, this is a scenario that has been workshopped for years in Whitehall, but which everyone has strategically avoided addressing until *absolutely necessary*. 
 
-The SPADs have drawn up a range of options and ministers have debated making tweaks to Universal Credit before resorting to simply calling it UBI—the *Big Moment* requires a heroic new policy. They pat themselves on the back. 
+The SPADs drew up a range of options and ministers debated making tweaks to Universal Credit before resorting to simply calling it UBI—the *Big Moment* requires a heroic new policy. 
 
-Later that week, the Government votes to push the button and buy themselves time. The 'temporary' UBI winds up staying for good.
+Later that week, the Government votes and it's nearly unanimous—they decide to push the button and buy themselves time. Of course, the 'temporary' UBI winds up staying for good.
 
 We exhale.
 
-## Feeding the useless eaters
+# The details
 
-Beyond this, the government begins investing in agriculture. Whitehall devises a list of the UK's most vital food and drink requirements—simply what we need to *survive*. The list immediately becomes contentious, with items such as tea being marked as an unnecessary luxury. We grumble. It doesn't matter.
+The UBI starts off as a small amount, £250 per person, per week. People at least have some income. They've been quelled, at least for now.
+
+The main problems to be solved are how to provide everyone with adequate, affordable food and shelter. Food needs to become cheap. Rent needs to be addressed.
+
+The government begins investing in agriculture. Whitehall devises a list of the UK's most vital food and drink requirements—simply what we need to *survive*. The list immediately becomes contentious, with items such as tea being marked as an unnecessary luxury. We grumble. It doesn't matter.
 
 A centralised fund is created, paying farmers to increasingly automate their production, with the goal of providing a baseline of nutrition to everyone. The big consulting firms are brought in to oversee the programme and a guaranteed base rate is paid for the most vital crops. Equipment is sourced, distributed and put to work. About a third of it gets lost or stolen en route.
 
-In the meantime, the government buys whatever cheap and long-lasting food reserves it can find on the global market. To supplement this, many people start learning how to grow basic crops in their back gardens. [Dig for Victory](https://en.wikipedia.org/wiki/Dig_for_Victory).
+In the meantime, the government buys whatever cheap and long-lasting food reserves it can find on the global market. To supplement this, many people start learning how to grow basic crops in their back gardens. Dig for Victory.
 
-Eventually, what follows from this programme is not an especially glamorous outcome, but one that is more reminiscent of the USSR's breadlines. A range of government-provided food and drink is able to be distributed around the country. It's not great, a bit like Tesco's Value range, but the hungry can, at least, eat. We grumble but, yes, food lands on the table. Not exactly a free lunch, but nobody has to pay anything for it (well, except their dignity).
+Eventually, what follows from this programme is not an especially glamorous outcome, but one that is more reminiscent of the USSR's breadlines. A range of government-provided food and drink is able to be distributed around the country.
+
+It's not great, a bit like Tesco's Value range, but the hungry can, at least, eat. We grumble but, yes, food lands on the table. Not exactly a free lunch, but nobody has to pay anything for it (well, except their dignity).
 
 ## Class war
 
-With nutrition (mostly) taken care of, the next hot-button topic becomes rent and mortgages. How are we to pay for our homes? Most of us don't own property outright.
+With nutrition (mostly) taken care of, the next hot-button topic becomes rent and mortgages. How are we to pay for our homes? 
 
 Enormous social pressure begins to mount on profiteering landlords and the wealthy with their many large, unused extra homes. In defiance, many of them use their platforms to clap back. This winds up being a painful mistake.
 
@@ -184,7 +204,7 @@ Few believe this excuse but it doesn't matter. With their backs against the wall
 
 With food and shelter needs met, some semblance of stability can be found. It buys everyone some time. Social mobility grinds to a halt. People are largely stuck in stasis for a while. They let out an apprehensive sigh of relief.
 
-# 2. After the flood
+# After the flood
 
 After the chaos comes a period of reflection. The big questions start surfacing.
 
@@ -210,7 +230,7 @@ Others take the opportunity to move back towards nature. Some become neo-medieva
 
 The third class of people never quite steps off the treadmill. These are the hard workers who use AI to dive deeper on science, engineering and maths problems than ever before. The futurists who seek to engage with the machine, to blend with it and become some new form of neurally enhanced cyborg beings. To them, the glory is all for the taking and the race is only speeding up.
 
-# 3. How it all ends
+# How it all ends
 
 The funny part is—it never really does. Even though it feels like it should.
 
@@ -224,4 +244,6 @@ And then we all wake up.
 
 [^1]: It also reminds me of [this Mitchell & Webb sketch](https://www.youtube.com/watch?v=aWSN5kaQ1oM).
 [^2]: At least [let us eat cake](https://en.wikipedia.org/wiki/Let_them_eat_cake).
-[^3]: [Again](https://en.wikipedia.org/wiki/Burning_of_Parliament).
+[^3]: Eventually, this problem solves itself. The AI gets so good that it nearly never makes mistakes, and the AI labs are able to settle the lawsuits instantly—or defend them using superintelligence.
+[^4]: [Again](https://en.wikipedia.org/wiki/Burning_of_Parliament).
+[^5]: Ironically, burning the palace down and rebuilding it from scratch winds up being much faster and cheaper than the anticipated restoration programme.
