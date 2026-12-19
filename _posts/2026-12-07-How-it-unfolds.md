@@ -11,7 +11,7 @@ separators: sections
 
 *Nobody really knows where this rollercoaster existence is going. If they tell you they do, they're lying. What follows is my best educated guesswork. I hope you enjoy.*
 
-# Die Wende
+## Die Wende
 
 Every great cultural moment needs a spark; some shocking event, which crystallises and comes to represent the shift from *then* to *now*.
 
@@ -196,7 +196,7 @@ Later that week, the Government votes and it's nearly unanimous—they decide to
 
 We exhale.
 
-# The details
+## The details
 
 The UBI starts off as a small amount, £250 per person, per week. People at least have some income. They've been quelled, at least for now.
 
