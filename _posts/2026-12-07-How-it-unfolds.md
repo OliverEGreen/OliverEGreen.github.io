@@ -162,7 +162,7 @@ In one horrifying moment, the country comes to a standstill. People stare in wid
 
 The police arrive and people are evacuated. Much of Zone 1 is being choked out by Victorian smoke. The speed at which the blaze spreads is breathtaking. The whole sky is bathed in orange. History loves a good rhyme.
 
-For those evacuated, many simply have no idea what to do now. Most will go home. They can't believe what they've just witnessed. Many just go to bed. Others continue to wander the streets in a daze.
+For the recently evacuated protestors, many are lost. They simply have no idea what to do now. Eventually, most will go home. But they can't believe what they've just witnessed. Many just go to bed. Others continue to wander the streets in a state of shock.
 
 What just happened.
 
