@@ -206,7 +206,7 @@ Later that week, the Government votes and it's nearly unanimous—they decide to
 
 We exhale.
 
-## The details
+## The nitty gritty
 
 The UBI starts off as a small amount, £250 per person, per week. People at least have some income. They've been quelled, at least for now.
 
