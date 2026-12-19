@@ -208,7 +208,13 @@ We exhale.
 
 ## The nitty gritty
 
-The UBI starts off as a small amount, £250 per person, per week. People at least have some income. They've been quelled, at least for now.
+Later that day, people can be seen anxiously refreshing their phone screens to see if the UBI details are out. How much do we get? Is it really universal? What if I'm not a citizen? Is it free as in free? I've heard the one in Norway it's really generous.
+
+Many questions remain open. Around teatime, the news finally drops.
+
+Initially, every resident will be entitled to £250 a week. Not nothing, but not much if it's your only income. The answer only begets more questions. Many are outraged, but they'll still begrudgingly take the money.
+
+Of course, this level of spending could never be sustained in regular times. The government's approach is based on a wing and a prayer: if AI can suddenly make us drastically more productive, this should drive down the cost of basic goods and services to something universally affordable.
 
 The main problems to be solved are how to provide everyone with adequate, affordable food and shelter. Food needs to become cheap. Rent needs to be addressed.
 
