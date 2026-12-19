@@ -68,7 +68,7 @@ From late 2027 the UK's unemployment numbers start noticeably rising. Creeping u
 
 Simultaneously, job postings for open roles gradually begin to simmer away. With this, the [NEET](https://en.wikipedia.org/wiki/NEET) conversation enters the mainstream, with young graduates finding it impossible to score a suitable entry-level job, regardless of their academic credentials. In desperation, most of them will turn to minimum-wage roles, physical labour and gig work. Living with one's parents becomes the norm.
 
-Many professional sectors now seem like hopeless dead-ends: mathematicians are cooked, yes, but also VFX artists, writers, game developers, illustrators. The list goes on. Ideas about working your 'dream job' are left by the wayside, as many start leaning hard towards STEM.
+Many professional sectors now seem like hopeless dead-ends: mathematicians are cooked, yes, but also VFX artists, writers, game developers, illustrators. The list goes on. Ideas about working your 'dream job' are left by the wayside, as many start leaning hard towards STEM. Unfortunately, these efforts are in vain: the productive frontier is accelerating too quickly for them to ever realistically catch up.
 
 Universities no longer have a raison d'être. Many of the star professors and even PhD students have been poached by AI startups in various sectors, promising astronomical wages, access to compute and career glory.
 
@@ -140,7 +140,7 @@ Westminster's neo-gothic gargoyles, peeping through the green safety mesh, have 
 
 Beyond growing in scale, the crowd has also become increasingly restless. Some are more or less full-time citizens of the square. The noise is unbearable. People wave banners, blow whistles, block all traffic and let off the occasional flare.
 
-In early July 2029, an outbreak of protestors slips past the relatively light police presence and many make their way toward the scaffolding. Gaining access is light work, and within minutes, several dozen have made their way onto the semi-disassembled roof of Parliament.
+In early July 2029, an outbreak of protestors slips past a thinned and exhausted police force and many make their way toward the scaffolding. Gaining access is light work, and within minutes, several dozen have made their way onto the semi-disassembled roof of Parliament.
 
 A symbolic moment, certainly. A little bit like the British [January 6th](https://en.wikipedia.org/wiki/January_6_United_States_Capitol_attack). Jolly good.
 
