@@ -144,7 +144,7 @@ In early July 2029, an outbreak of protestors slips past the relatively light po
 
 A symbolic moment, certainly. A little bit like the British [January 6th](https://en.wikipedia.org/wiki/January_6_United_States_Capitol_attack). Jolly good.
 
-Some of the roofwalkers begin unfurling banners and wave flags. Down below, people laugh and cheer them on. Their exploits are being streamed live on social media. 
+Some of the roofwalkers begin unfurling banners and waving flags. Down below, people laugh and cheer them on. Their exploits are being streamed live on social media. 
 
 Nobody's exactly sure about the next part. Some say it was an accident: a protestor's flare gun discharged. Others allege it was deliberate arson. Either way, there is our spark—and soon, the roof of Westminster starts emitting small puffs of darkly coloured smoke.
 
@@ -174,7 +174,7 @@ It's not long before people start dissecting who's to blame. Could the governmen
 
 *Did our deeply unpopular and incompetent government just oversee the destruction of our national monument to democracy?* 
 
-Under terrible pressure, the Number Ten has no real options and quickly folds, announcing a press conference that very morning. The famous Covid-era lectern is brought out and the reporters scramble to Downing Street.
+Under terrible pressure, Number Ten has no real options and quickly folds, announcing a press conference that very morning. The famous Covid-era lectern is brought out and the reporters scramble to Downing Street.
 
 Of course they're running late. For half an hour, the reporters stare at an empty podium. Finally, it's almost 11am and the PM walks out looking oddly grey. Sheepishly, he takes position. He's trying hard not to look nervous. 
 
