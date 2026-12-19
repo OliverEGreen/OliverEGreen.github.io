@@ -9,6 +9,12 @@ tagline: "The difficult rebirth, in three parts"
 separators: sections
 ---
 
+## Contents
+{:.no_toc}
+
+* TOC
+{:toc}
+
 *Nobody really knows where this rollercoaster existence is going. If they tell you they do, they're lying. What follows is my best educated guesswork. I hope you enjoy.*
 
 ## Die Wende
