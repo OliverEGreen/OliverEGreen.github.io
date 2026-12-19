@@ -144,7 +144,7 @@ In early July 2029, an outbreak of protestors slips past a thinned and exhausted
 
 A symbolic moment, certainly. A little bit like the British [January 6th](https://en.wikipedia.org/wiki/January_6_United_States_Capitol_attack). Jolly good.
 
-Some of the roofwalkers begin unfurling banners and waving flags. Down below, people laugh and cheer them on. Their exploits are being streamed live on social media. 
+Some of the roofwalkers begin unfurling banners and waving flags. Down below, people laugh and cheer them on. Their exploits are being streamed live on social media. "Fuck the government!" 
 
 Nobody's exactly sure about the next part. Some say it was an accident: a protestor's flare gun discharged. Others allege it was deliberate arson. Either way, there is our spark—and soon, the roof of Westminster starts emitting small puffs of darkly coloured smoke.
 
