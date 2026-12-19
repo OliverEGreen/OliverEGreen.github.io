@@ -36,7 +36,7 @@ To deeper thinkers, the tsunami siren has been blaring all throughout 2026. Yet,
 There are presumably a myriad of policy changes which will need to be enacted and adapted to our rapidly evolving societal needs. So why is everyone avoiding the subject?
 
 * Politicians seemingly have nothing to say. If anything, they've been conspicuously silent on this matter.
-* Neither the great industrialists; they like to gesture at the horizon and claim credit for the '[hyperabundance](https://ia.samaltman.com/)' maybe 10-15 years from now. The only thing that the podcast class begrudgingly admit is that the immediate years ahead may be 'disruptive' or a 'bit of a rough patch'.
+* Nor the great industrialists; they like to gesture at the horizon and claim credit for the '[hyperabundance](https://ia.samaltman.com/)' maybe 10-15 years from now. The only thing that the podcast class begrudgingly admit is that the immediate years ahead may be 'disruptive' or a 'bit of a rough patch'.
 
 ...is that really all they have to say? We're treated to the crumbs of a few vague and daunting hints from a handful of billionaires. *That's it*? It seems they just find the whole subject too awkward to address[^2].
 
@@ -74,7 +74,7 @@ On top of this, AI has made both hiring and being hired impossible, leaving almo
 
 For a few quarters, for those still clinging onto their employment, the UK's growth numbers start looking remotely positive. A record number of new startups emerge, with seemingly everyone trying their hand at solo entrepreneurship or starting an automated micro-business on the side.
 
-They've rebuilt their internal software stacks and have seemingly never been so productive or busy. But this froth of activity is hiding a toxic underlying truth. It's a mirage. Yes, we've been busy, but in reality consumption is falling off a cliff edge.
+We've rebuilt our internal software stacks and have seemingly never been so productive or busy. But this froth of activity is hiding a toxic underlying truth. It's a mirage. Yes, we've been busy, but in reality consumption is falling off a cliff edge.
 
 As frontier AI progresses, we stop really *needing* one another for anything. When it comes to knowledge work, we've become capable of tackling everything more or less solo.
 
@@ -174,7 +174,7 @@ Of course they're running late. For half an hour, the reporters stare at an empt
 
 He clears his throat and begins by striking a conciliatory tone—the Government acknowledges the "strength of feeling" of its citizens. These are unprecedented times. He speaks of the terrible, tragic spectacle of last night. He promises that we will rebuild our national treasure[^5].
 
-The PM briefly pivots to berate the lawbreakers and remind us all that this administration has promised to be "tough on crime". Correctly, nobody believes a word of this. He pats himself on the back for his modular prisons before reading the room and quickly moving onto the most important part of the announcement. 
+The PM briefly pivots to berate the lawbreakers and remind us all that this administration has promised to be "tough on crime". Correctly, nobody believes a word of this. He pats himself on the back for his modular prisons before reading the room and quickly moving on to the most important part of the announcement. 
 
 What will we do now that we're staring down the barrel of AI's gun? How can we continue to operate as a society?
 
