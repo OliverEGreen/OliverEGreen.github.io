@@ -120,6 +120,8 @@ Towards the end of the high street, Selfridges falls. Its private security flees
 
 A broad sense of mob justice prevails: "They've taken everything from us, so we're taking it back." The media tries to redirect these narratives, but Facebook and Instagram comments are staunchly pro-rioter. It's become Us-versus-Them.
 
+Across Europe, variants of this same scene are playing out. The rage against the machine is palpable. As the social unrest unfolds, Europe's insurance giants are pleading with the government for something to be done: the very industry is at risk of collapse if these revolts carry on at scale.
+
 ## The crackdown
 
 To its credit, the government has been preparing for this part and launches its plans into action: a number of temporary modular prisons are rapidly constructed up and down the country, evoking the [Nightingale hospitals](https://en.wikipedia.org/wiki/NHS_Nightingale_Hospitals) of Covid. A state of emergency is called and due process is temporarily lifted.
@@ -129,8 +131,6 @@ The UK's sophisticated and deeply entrenched digital weaponry is then turned tow
 But they move too quickly.
 
 The modular jails are quickly filled far beyond capacity. With the jail system gridlocked, they can act only as a symbolic gesture and the government's empty threat is exposed. The friends and relatives of the locked-up are newly aggrieved. And Number Ten has just painted a massive target on itself.
-
-Across Europe, variants of this same scene are playing out. The rage against the machine is palpable. As the social unrest unfolds, Europe's insurance giants are pleading with the government for something to be done: the very industry is at risk of collapse if these revolts carry on at scale.
 
 ## The spark
 
