@@ -524,7 +524,9 @@ article.post figure.inset > a, article.post figure.inset > img { display: block;
 article.post figure.inset > a { background: none; text-decoration: none; }
 article.post figure.inset img { margin: 0 auto; transition: opacity .15s ease; }
 article.post figure.inset > a:hover img { opacity: .88; }
-article.post hr { border: 0; height: 1px; background: var(--rule); margin: 44px 0; }
+/* A pause in the text: a line of *** in a post. Three small dots, centred: a lighter beat than the tear-off line
+   between big sections, in the same dotted language. */
+article.post hr { border: 0; height: 5px; width: 66px; margin: 34px auto; background: radial-gradient(circle, var(--rule-dark) 2.4px, transparent 2.9px) 0 0 / 22px 5px repeat-x; }
 
 .post-nav { margin-top: 28px; }
 .post-nav a { font-family: var(--sans); font-size: 14.5px; font-weight: 500; color: var(--ink-soft); }
