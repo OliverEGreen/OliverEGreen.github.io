@@ -152,7 +152,7 @@ Nobody's exactly sure about the next part.
 
 Some say it was an accident: a protestor's flare gun discharged. Others allege it was deliberate arson. Either way, the spark has now arrived. Soon, the roof of Westminster starts emitting small puffs of darkly coloured smoke.
 
-Moments later, reality sets in. Parliament's on fire[^4]. The jovial mood switches instantly to terror.
+Moments later, reality sets in. Parliament's on fire[^4]. The jovial mood switches instantly to a bloodcurdling terror.
 
 The emergency services respond at once, but the heaving masses of people on the streets below make it nearly impossible to reach the palace. Furthermore, the presence of protestors on the delicate historic roof means that water jets can't be used for safety reasons.
 
