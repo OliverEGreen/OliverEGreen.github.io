@@ -168,7 +168,7 @@ What just happened.
 
 ## The aftermath
 
-By the next morning, all but the smallest of fires are put out. Despite everything that has happened, the sun still rises. The smoke has cleared and the morning news teams are setting up their cameras to report the damage. They'll be on-site all day, repeating the facts on loop.
+By the next morning, all but the smallest of fires are put out. And despite the awful scenes of the night before, the sun still rises. The smoke has cleared and the morning news teams are setting up their cameras to report the damage. They'll be on-site all day, repeating the facts on loop.
 
 Just over half of the palace has been damaged: the Lords is completely lost, the Great Hall is partially destroyed. Big Ben still stands proudly, but ashen, covered in soot. This makes for an iconic image.
 
