@@ -54,7 +54,7 @@ What's written below is not meant to be a [positive or negative spin](/posts/20/
 
 At least you can't say I didn't warn you.
 
-# Before the flood
+# Part 1. Before the flood
 
 *The Big Moment* arrives in the summer of 2029.
 
@@ -240,7 +240,7 @@ Few believe this excuse but it doesn't matter. With their backs against the wall
 
 With food and shelter needs met, some semblance of stability can be found. It buys everyone some time. Social mobility grinds to a halt. People are largely stuck in stasis for a while. They let out an apprehensive sigh of relief.
 
-# After the flood
+# Part 2. After the flood
 
 After the chaos comes a period of reflection. The big questions start surfacing.
 
@@ -266,7 +266,7 @@ Others take the opportunity to move back towards nature. Some become neo-medieva
 
 The third class of people never quite steps off the treadmill. These are the hard workers who use AI to dive deeper on science, engineering and maths problems than ever before. The futurists who seek to engage with the machine, to blend with it and become some new form of neurally enhanced cyborg beings. To them, the glory is all for the taking and the race is only speeding up.
 
-# How it all ends
+# Part 3. How it all ends
 
 The funny part is—it never really does. Even though it feels like it should.
 
