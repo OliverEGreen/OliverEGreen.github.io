@@ -15,108 +15,134 @@ separators: sections
 
 Every great cultural moment needs a spark; some shocking event, which crystallises and comes to represent the shift from *then* to *now*.
 
-[Boiling the frog](https://en.wikipedia.org/wiki/Boiling_frog) doesn't give us those moments. It's the sharp, sudden jab which sets off a deep cultural reaction before logic or reason has a chance to step in and mediate.
+[Boiling the frog](https://en.wikipedia.org/wiki/Boiling_frog) doesn't give us those moments. It takes a sudden jab, which sets off a deep cultural reaction before logic or reason gets the chance to step in and mediate.
 
-Germans have a beautiful term, '[*Die Wende*](https://en.wikipedia.org/wiki/Peaceful_Revolution)', to refer to the 1989 fall of the Berlin Wall. It roughly translates as 'The Turn'[^1]. That shocking instance in which *everything* changed and the next chapter began. It wasn't some gradual process. Politicians like to move slowly and carefully—and, even then, only under duress.
+Germans have a beautiful term, '[*Die Wende*](https://en.wikipedia.org/wiki/Peaceful_Revolution)', to refer to the 1989 fall of the Berlin Wall. It roughly translates as 'The Turn'[^1]. It wasn't some gradual, coordinated process. Politicians like to move slowly and carefully—and, even then, only under duress. Instead, Die Wende was the shocking instance in which *everything* changed and the next chapter began.
 
-Similar more recent turns were the attacks of 9/11 or the 2020 Covid outbreak. Each time, once the dust had cleared, we were left with a story. It doesn't matter whether the story is entirely accurate; it's just a self-soothing instrument, the narrative we cling to that helps us rationalise and absorb what just happened.
+Similar more recent turns were the attacks of 9/11 or the 2020 Covid outbreak. Each time, once the dust had settled, we were left with a story. And it doesn't really matter whether the story is entirely accurate. It's just a self-soothing instrument: the narrative we cling to that helps us rationalise and absorb what just happened.
 
 I suspect we may once again be at the precipice of another *Big Moment*.
 
-The sudden and exponential rise of AI—once fiction, now tangible—has caused widespread, tectonic shifts in the established power dynamics underlying our Zeitgeist. [The centre cannot hold](https://www.poetryfoundation.org/poems/43290/the-second-coming).
+The sudden and exponential rise of AI—once fiction, now tangible—has caused widespread, tectonic shifts in the established power dynamics underlying our Zeitgeist. Several cornerstone ideas underpinning modern society, such as the value of knowledge work, intellectual property and university education all suddenly seem starkly outdated. I wonder if, before long, [the centre cannot hold](https://www.poetryfoundation.org/poems/43290/the-second-coming).
 
-Looking back, the big downturn of the 1980s saw the UK's long-established industrial centres [close down their mines](https://en.wikipedia.org/wiki/1984%E2%80%931985_United_Kingdom_miners%27_strike), car plants and steelworks. Many lifetimes of pride, hopes, dreams and stories all went with them. The anguish of the dispossessed captured the public imagination, spawning lamentatious [songs](https://en.wikipedia.org/wiki/Ghost_Town_(The_Specials_song)), novels and [television](https://en.wikipedia.org/wiki/Boys_from_the_Blackstuff) documentaries. Given *the Great Automation* that lies on the horizon, this may come to seem like small fry.
+Looking back, the big downturn of the 1980s saw several of the UK's long-established industrial centres [close down their mines](https://en.wikipedia.org/wiki/1984%E2%80%931985_United_Kingdom_miners%27_strike), car plants and steelworks. Many lifetimes of pride, hopes, dreams and stories all went along with them.
 
-If our next *Big Moment* really is overdue, are we ready for whatever the AI version of 9/11 might look like?
+The anguish of the dispossessed captured the public imagination, spawning lamentatious [songs](https://en.wikipedia.org/wiki/Ghost_Town_(The_Specials_song)), novels and [television](https://en.wikipedia.org/wiki/Boys_from_the_Blackstuff) documentaries. Given *the Great Automation* that lies on the horizon, this may come to seem like small fry.
 
-To critical thinkers, the tsunami siren has been blaring all throughout 2026. Yet, despite this, nobody really seems to want to talk about [what's coming next](/posts/3/what-comes-next/).
+If our next *Big Moment* really is overdue, are we ready for whatever the AI version of Die Wende or 9/11 might look like?
 
-* Not the politicians; they seemingly have nothing to say. If anything, they've been conspicuously silent on this matter.
-* Not the great industrialists; they like to gesture at the horizon and claim credit for the '[hyperabundance](https://ia.samaltman.com/)' maybe 10-15 years from now. Sure... I guess?
+To deeper thinkers, the tsunami siren has been blaring all throughout 2026. Yet, despite this, nobody really seems to want to talk about [what's coming next](/posts/3/what-comes-next/). And by this I don't mean 30 years from now—I'm specifically interested in the next five or so years. 
 
-The only thing that the podcast class seem to admit (when they must) is that the immediate years ahead may be 'disruptive' or a 'bit of a rough patch'.
+There are presumably a myriad of policy changes which will need to be enacted and adapted to our rapidly evolving societal needs. So why is everyone avoiding the subject?
 
-...is that really all they have to say? We're treated to the crumbs of a few vague and daunting hints from the billionaire class. *That's it*? It seems they just find the whole subject too awkward to address[^2].
+* Politicians seemingly have nothing to say. If anything, they've been conspicuously silent on this matter.
+* Neither the great industrialists; they like to gesture at the horizon and claim credit for the '[hyperabundance](https://ia.samaltman.com/)' maybe 10-15 years from now. The only thing that the podcast class begrudgingly admit is that the immediate years ahead may be 'disruptive' or a 'bit of a rough patch'.
+
+...is that really all they have to say? We're treated to the crumbs of a few vague and daunting hints from a handful of billionaires. *That's it*? It seems they just find the whole subject too awkward to address[^2].
 
 Who, then, will address the elephant in the room?
 
 As they say: [**"If not you, who? If not now, when?"**](https://en.wikiquote.org/wiki/Hillel_the_Elder)
 
-What's written below is not meant to be a [positive or negative spin](/posts/20/the-bull-case/) on that 'rough patch' ahead. Anyway, I've always been a realist so instead I want to explore what the *most believable* path of events unfolding might look like. Despite this, it will still probably read a lot like an episode of [Black Mirror](https://en.wikipedia.org/wiki/Black_Mirror). At least you can't say I didn't warn you.
+What's written below is not meant to be a [positive or negative spin](/posts/20/the-bull-case/) on that 'rough patch' ahead. Anyway, I've always been a realist so instead I want to explore what the *most believable* path of events unfolding might look like. Despite this, it will still probably read a lot like an episode of [Black Mirror](https://en.wikipedia.org/wiki/Black_Mirror).
+
+At least you can't say I didn't warn you.
 
 # Before the flood
 
-*The Big Moment* arrives in the summer of 2029. But we're getting ahead of ourselves.
+*The Big Moment* arrives in the summer of 2029.
 
-The groundwork is already set: the rapid rise of AI has rotted right through our social contract, having taken hold in the mid-2020s. Like a bridge that collapses: everything mostly looks fine—until it suddenly isn't.
+But we're getting ahead of ourselves. The groundwork is already set: the rapid rise of AI has rotted right through our social contract, having taken hold in the mid-2020s.
+
+Like a bridge that collapses: everything mostly looks fine—until it suddenly isn't.
 
 ## The labour crisis
 
-From late 2027 the UK's unemployment numbers start noticeably rising. Slowly enough at first, but the rate of change begins to accelerate at a concerning pace throughout early 2028. It's only getting started.
+From late 2027 the UK's unemployment numbers start noticeably rising. Creeping up at first, but the rate of change begins to accelerate at a concerning pace throughout early 2028. It's only getting started.
 
-Simultaneously, job postings for open roles gradually begin to simmer away. The [NEET](https://en.wikipedia.org/wiki/NEET) conversation enters the mainstream, with young graduates finding it impossible to score a suitable entry-level job, regardless of their academic credentials. In desperation, most of them will turn to minimum-wage roles, physical labour and gig work.
+Simultaneously, job postings for open roles gradually begin to simmer away. With this, the [NEET](https://en.wikipedia.org/wiki/NEET) conversation enters the mainstream, with young graduates finding it impossible to score a suitable entry-level job, regardless of their academic credentials. In desperation, most of them will turn to minimum-wage roles, physical labour and gig work. Living with one's parents becomes the norm.
 
-Many sectors now seem like a hopeless dead-end: mathematicians are cooked, yes, but also VFX artists, writers, game developers, illustrators. Universities begin announcing their plans to close; they can no longer justify their existence. Private tuition has fallen off a cliff. 
+Many professional sectors now seem like hopeless dead-ends: mathematicians are cooked, yes, but also VFX artists, writers, game developers, illustrators. The list goes on. Ideas about working your 'dream job' are left by the wayside, as many start leaning hard towards STEM.
 
-Knowledge sector workers remain for now—only because nobody has figured out a way to sue an LLM (yet) but they know their situation is precarious. AI can already automate their tasks, they just need a human to act as an occasional blame sponge[^3].
+Universities no longer have a raison d'être. Many of the star professors and even PhD students have been poached by AI startups in various sectors, promising astronomical wages, access to compute and career glory.
 
-On top of this, AI has made both hiring and being hired impossible, leaving almost no way to sift signal from the noise when everything reads like high-quality [AI slop](https://en.wikipedia.org/wiki/AI_slop).
+Outclassed, universities simply can no longer justify their existence. They act mostly as a social mixing ground for young professionals to network. A few smaller ones begin announcing their plans to close forever; the larger ones will follow.
 
-For those still clinging onto their employment, the UK's growth numbers start looking remotely positive: a record number of new startups emerge, with seemingly everyone trying their hand at solo entrepreneurship or starting an automated micro-business on the side. We've rebuilt our internal software stacks and have seemingly never been so productive or busy.
+Knowledge sector workers remain for now—only because nobody has (yet) figured out a way to sue an LLM. They know their situation is precarious. AI can already automate their tasks, they just need a human to act as an occasional blame sponge[^3]. This situation is also temporary.
 
-But this froth of activity is hiding a toxic underlying truth. It's a mirage. Yes, we've been busy, but in reality consumption is falling off a cliff edge. As frontier AI progresses, we stop really *needing* one another for anything. When it comes to knowledge work, we've become capable of tackling everything more or less solo.
+On top of this, AI has made both hiring and being hired impossible, leaving almost no way to sift signal from the noise when everything reads like high-quality [AI slop](https://en.wikipedia.org/wiki/AI_slop). Is it really worth the hassle when you can just spin up another 10 agents?
 
-What emerges is a quiet pandemic of anxiety that we try to drown out in our productivity porn. Some serial entrepreneurs will be finding new ways to get ahead, but the pace of change is bewildering for most of us and we become like a deer stuck in the headlights. When we're no longer needed, how do we continue to make money?
+For a few quarters, for those still clinging onto their employment, the UK's growth numbers start looking remotely positive. A record number of new startups emerge, with seemingly everyone trying their hand at solo entrepreneurship or starting an automated micro-business on the side.
+
+They've rebuilt their internal software stacks and have seemingly never been so productive or busy. But this froth of activity is hiding a toxic underlying truth. It's a mirage. Yes, we've been busy, but in reality consumption is falling off a cliff edge.
+
+As frontier AI progresses, we stop really *needing* one another for anything. When it comes to knowledge work, we've become capable of tackling everything more or less solo.
+
+What emerges is a quiet pandemic of anxiety that we try to drown out in our productivity porn. Some serial entrepreneurs will be finding new ways to get ahead, but the pace of change is bewildering for most of us and we become like a deer stuck in the headlights.
+
+When we're no longer needed, how do we continue to make money?
 
 Instinctively, we tighten our purse strings. Consumer spending starts to fade and people stop splurging on holidays and restaurant visits. We begin to self-ration. The lines at food banks begin to grow.
 
 ## Anger and betrayal
 
-As 2028 closes out, the hope people held for a brighter future is largely gone. Unusually, it is not solely the poor who are victimised. The machine has claimed many industries outright, with much of their senior leadership wondering what to do next. There is the feeling that the rug has been pulled out from under nearly all of us.
+As 2028 closes out, the hope people held for a brighter future is largely gone. 
 
-A profound sense of societal anger foments.
+Unusually, it is not solely the poor who are victimised. The machine has claimed many industries outright, with much of their senior leadership wondering what to do next. There is the feeling that the rug has been pulled out from under nearly all of us. 
 
-The rage begins to bubble up, at first through the podcasts. People start recounting their stories, how they've lost years of time and effort investing in themselves. How disappointed they are that the state isn't helping them.
+A profound sense of societal anger foments. For a rare moment, we are unified.
 
-The light-footed state media does its best to counter 'unhelpful narratives'. It doesn't address the claims directly, but gently hints that the unemployed are simply lacking the right training to get back out into the world of work. The BBC distracts us with a mixture of nostalgia and silver linings.
+The rage begins to bubble up, at first through the podcasts. People start recounting their stories, how they've lost decades of time and effort investing in themselves. How disappointed they are that the state isn't helping them.
 
-But the truth is plain and conspicuous.
+The light-footed state media does its best to counter 'unhelpful narratives'. It doesn't address the claims directly, but gently hints that the unemployed are simply lacking the right training to get back out into the world of work.
 
-What starts as small, local incidents of social unrest begins to gradually accelerate (like those first tiny bubbles that appear when you boil the frog).
+The BBC tries to distract us with a mixture of nostalgia and silver linings.
 
-The bubbles keep coming. Larger. And faster.
+But the truth is plain and conspicuous...
 
-At first, the media (being largely centrally controlled) refuses to cover these incidents. Until the larger protests start blocking out key parts of London and, following this, we see a surprisingly rapid descent into full-scale rioting, reminiscent of [the 2011 riots](https://en.wikipedia.org/wiki/2011_England_riots).
+What starts as a slew of small, local incidents of social unrest begins to rapidly accelerate (like those first tiny bubbles that appear when you boil the frog).
+
+The bubbles keep coming. Faster. And larger.
+
+At first, the state media simply refuses to cover these incidents. No use normalising this kind of behaviour. Until the larger protests start blocking out key parts of London and in the days following this, we see a swift descent into full-scale rioting, reminiscent of [the 2011 riots](https://en.wikipedia.org/wiki/2011_England_riots).
 
 With very little left to lose, far more people begin looting than could have been anticipated; for many, it becomes their only source of income.
 
 Oxford Street, looking its best having finally been pedestrianised, is largely hollowed out by the surge of citizens-turned-desperados. Windows are smashed, shops raided and two London buses are set ablaze. What takes place is an organic frenzy, a blend of protest, opportunistic looting and social media spectacle.
 
-Towards the end of the high street, Selfridges falls. Its private security flees at first sight of the angry mob. Thousands ransack this magnificent monument to excess, shattering its windows and leaving graffiti on its stoic Edwardian edifice.
+Towards the end of the high street, Selfridges falls. Its private security flees at first sight of the angry mob. Thousands ransack this magnificent monument to excess, shattering its windows and leaving graffiti across its stoic Edwardian edifice.
+
+A broad sense of mob justice prevails: "They've taken everything from us, so we're taking it back." The media tries to redirect these narratives, but Facebook and Instagram comments are staunchly pro-rioter. It's become Us-versus-Them.
 
 ## The crackdown
 
-To its credit, the government has been preparing for this part: a number of temporary modular prisons are rapidly constructed up and down the country, evoking the [Nightingale hospitals](https://en.wikipedia.org/wiki/NHS_Nightingale_Hospitals) of Covid. A state of emergency is called and due process is temporarily lifted.
+To its credit, the government has been preparing for this part and launches its plans into action: a number of temporary modular prisons are rapidly constructed up and down the country, evoking the [Nightingale hospitals](https://en.wikipedia.org/wiki/NHS_Nightingale_Hospitals) of Covid. A state of emergency is called and due process is temporarily lifted.
 
 The UK's sophisticated and deeply entrenched digital weaponry is then turned towards its inhabitants. Within hours, the police begin raiding addresses across the country to arrest anyone who could remotely be traced to the unrest.
 
 But they move too quickly.
 
-The modular jails are quickly filled far beyond capacity and act only as a symbolic gesture. The government's empty threat is exposed. The friends and relatives of those locked up are now newly aggrieved—Number Ten has just painted a massive target on itself.
+The modular jails are quickly filled far beyond capacity. With the jail system gridlocked, they can act only as a symbolic gesture and the government's empty threat is exposed. The friends and relatives of the locked-up are newly aggrieved. And Number Ten has just painted a massive target on itself.
 
-Across Europe, variants of this same scene are playing out. The rage against the machine is palpable. As the destruction unfolds, Europe's insurance giants are pleading with the government for something to be done: the very industry is at risk of collapse if these protests carry on at scale.
+Across Europe, variants of this same scene are playing out. The rage against the machine is palpable. As the social unrest unfolds, Europe's insurance giants are pleading with the government for something to be done: the very industry is at risk of collapse if these revolts carry on at scale.
 
 ## The spark
 
-In mid-2028, scaffolding had been erected around the Palace of Westminster, in preparation for [long-delayed architectural restoration work](https://www.restorationandrenewal.uk/) to the UNESCO World Heritage Site.
+In mid-2028, a hulking great scaffolding was erected around the Palace of Westminster, in preparation for [long-delayed architectural restoration work](https://www.restorationandrenewal.uk/) to the UNESCO World Heritage Site.
 
-One year later, a surge of protestors at Westminster quickly overcomes the relatively light police presence and many make their way toward this scaffolding.
+Westminster's neo-gothic gargoyles, peeping through the green safety mesh, have overseen a year's worth of cost-of-living protests down in the public square below. What started off as a weekly gathering of several hundred has gradually transformed into a full-time occupation of the space. 
 
-Within minutes, several dozen have made their way onto the roof of Parliament. Symbolic, certainly. A little bit like the British [January 6th](https://en.wikipedia.org/wiki/January_6_United_States_Capitol_attack). Jolly good.
+Beyond growing in scale, the crowd has also become increasingly restless. Some are more or less full-time citizens of the square. The noise is unbearable. People wave banners, blow whistles, block all traffic and let off the occasional flare.
 
-Nobody's exactly sure about the next part: some say it's an accident arising from a protestor's flare gun discharging, others claim it's deliberate arson. Either way, there is a spark—and soon, the roof of Westminster starts emitting small puffs of darkly coloured smoke.
+In early July 2029, an outbreak of protestors slips past the relatively light police presence and many make their way toward the scaffolding. Gaining access is light work, and within minutes, several dozen have made their way onto the semi-disassembled roof of Parliament.
 
-Soon, reality sets in. Parliament's on fire[^4].
+A symbolic moment, certainly. A little bit like the British [January 6th](https://en.wikipedia.org/wiki/January_6_United_States_Capitol_attack). Jolly good.
+
+Some of the roofwalkers begin unfurling banners and wave flags. Down below, people laugh and cheer them on. Their exploits are being streamed live on social media. 
+
+Nobody's exactly sure about the next part. Some say it was an accident: a protestor's flare gun discharged. Others allege it was deliberate arson. Either way, there is our spark—and soon, the roof of Westminster starts emitting small puffs of darkly coloured smoke.
+
+Moments later, reality sets in. Parliament's on fire[^4]. The jovial mood switches instantly to terror.
 
 The emergency services respond at once, but the heaving masses of people on the streets below make it nearly impossible to reach the palace. Furthermore, the presence of protestors on the delicate historic roof means that water jets can't be used for safety reasons.
 
@@ -124,29 +150,33 @@ For years, we've been hearing how Westminster is in dire need of renovation, how
 
 In one horrifying moment, the country comes to a standstill. People stare in wide-eyed horror, transfixed at their screens. Silently bearing witness to the new *Big Moment*.
 
-The police arrive and people are evacuated. Much of Zone 1 is choked out in Victorian smoke. Many people have no idea what to do. Most go home, they can't believe what they've just witnessed. Many just go to bed. Others wander the streets in a daze.
+The police arrive and people are evacuated. Much of Zone 1 is being choked out by Victorian smoke. The speed at which the blaze spreads is breathtaking. The whole sky is bathed in orange. History loves a poetic rhyme.
+
+For those evacuated, many simply have no idea what to do now. Most will go home. They can't believe what they've just witnessed. Many just go to bed. Others continue to wander the streets in a daze.
 
 What just happened.
 
 ## The aftermath
 
-By the next morning, the fires are put out. Despite everything that has happened, the sun still rises. The smoke has cleared and the morning news teams are setting up their cameras to report the damage. They'll be on-site all day reporting the damage.
+By the next morning, all but the smallest of fires are put out. Despite everything that has happened, the sun still rises. The smoke has cleared and the morning news teams are setting up their cameras to report the damage. They'll be on-site all day, repeating the facts on loop.
 
-Just over half of the palace has been damaged: the Lords is gone, the Great Hall is partially destroyed. Big Ben stands, but ashen, covered in soot. This makes for an iconic image.
+Just over half of the palace has been damaged: the Lords is completely lost, the Great Hall is partially destroyed. Big Ben still stands proudly, but ashen, covered in soot. This makes for an iconic image.
 
-It's a national tragedy: we lose our great beautiful symbol of democracy, famous all around the world. Condolence calls from foreign leaders start pouring in.
+It's a national tragedy. There are no other words for it. We lose our great beautiful symbol of democracy, famous all around the world. The condolence calls from foreign leaders start pouring in.
 
 It's not long before people start dissecting who's to blame. Could the government have acted differently? Weren't they aware of the safety risks of the ancient palace, but constantly voted to delay the actual work? The answer to both questions is a deeply awkward "yes".
 
-Did our deeply unpopular and incompetent government just oversee the destruction of our national monument to democracy? 
+*Did our deeply unpopular and incompetent government just oversee the destruction of our national monument to democracy?* 
 
 Under terrible pressure, the Number Ten has no real options and quickly folds, announcing a press conference that very morning. The famous Covid-era lectern is brought out and the reporters scramble to Downing Street.
 
-It's running late. For half an hour, they're staring at an empty podium. Finally, it's almost 11am and the PM walks out, sheepishly, trying hard not to look nervous. 
+Of course they're running late. For half an hour, the reporters stare at an empty podium. Finally, it's almost 11am and the PM walks out looking oddly grey. Sheepishly, he takes position. He's trying hard not to look nervous. 
 
-He clears his throat and begins by sympathising—the Government acknowledges the "strength of feeling" of its citizens in these unprecedented times and the terrible, tragic spectacle of last night. He promises that we will rebuild our national treasure[^5].
+He clears his throat and begins by striking a conciliatory tone—the Government acknowledges the "strength of feeling" of its citizens. These are unprecedented times. He speaks of the terrible, tragic spectacle of last night. He promises that we will rebuild our national treasure[^5].
 
-The PM quickly pivots to berate the lawbreakers and remind us all that this administration has promised to be "tough on crime". Correctly, nobody believes a word of this. He pats himself on the back for his modular prisons before moving onto the most important part of the announcement: what will we do now we're staring down the barrel of AI's gun? How do we continue to operate as a society?
+The PM briefly pivots to berate the lawbreakers and remind us all that this administration has promised to be "tough on crime". Correctly, nobody believes a word of this. He pats himself on the back for his modular prisons before reading the room and quickly moving onto the most important part of the announcement. 
+
+What will we do now that we're staring down the barrel of AI's gun? How can we continue to operate as a society?
 
 Wholesale societal change "will be tough", he admits. "But the government stands by willing and able to assist with this transition". His slightly pompous and self-important speech goes on to evoke World War 2, and the challenges overcome by the steadfast British populace. Essentially, it's *[Keep Calm and Carry On](https://en.wikipedia.org/wiki/Keep_Calm_and_Carry_On).* Under their breath, many people tell the PM to go fuck himself.
 
