@@ -150,7 +150,7 @@ Some of the roofwalkers begin unfurling banners and waving flags. Down below, pe
 
 Nobody's exactly sure about the next part.
 
-Some say it was an accident: a protestor's flare gun discharged. Others allege it was deliberate arson. Either way, there is our spark—and soon, the roof of Westminster starts emitting small puffs of darkly coloured smoke.
+Some say it was an accident: a protestor's flare gun discharged. Others allege it was deliberate arson. Either way, the spark has now arrived. Soon, the roof of Westminster starts emitting small puffs of darkly coloured smoke.
 
 Moments later, reality sets in. Parliament's on fire[^4]. The jovial mood switches instantly to terror.
 
