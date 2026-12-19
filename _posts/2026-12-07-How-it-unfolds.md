@@ -124,7 +124,7 @@ A broad sense of mob justice prevails: "They've taken everything from us, so we'
 
 To its credit, the government has been preparing for this part and launches its plans into action: a number of temporary modular prisons are rapidly constructed up and down the country, evoking the [Nightingale hospitals](https://en.wikipedia.org/wiki/NHS_Nightingale_Hospitals) of Covid. A state of emergency is called and due process is temporarily lifted.
 
-The UK's sophisticated and deeply entrenched digital weaponry is then turned towards its inhabitants. Within hours, the police begin raiding addresses across the country to arrest anyone who could remotely be traced to the unrest.
+The UK's sophisticated and deeply entrenched digital weaponry is then turned towards its inhabitants. Within hours, the police begin raiding addresses across the country to arrest anyone who could remotely be traced to the unrest. They arrive at your door and off you go.
 
 But they move too quickly.
 
