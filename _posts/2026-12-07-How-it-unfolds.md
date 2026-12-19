@@ -88,7 +88,7 @@ What emerges is a quiet pandemic of anxiety that we try to drown out in our prod
 
 When we're no longer needed, how do we continue to make money?
 
-Instinctively, we tighten our purse strings. Consumer spending starts to fade and people stop splurging on holidays and restaurant visits. We begin to self-ration. The lines at food banks begin to grow.
+Instinctively, we tighten our purse strings. Consumer spending starts to fade and people stop splurging on holidays and restaurant visits. We begin to self-ration. We do our best to keep up appearances, but many more of us are teetering close to the edge than we'd like to admit. The lines at food banks begin to grow.
 
 ## Anger and betrayal
 
