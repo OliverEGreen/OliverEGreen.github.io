@@ -170,6 +170,8 @@ What just happened.
 
 By the next morning, all but the smallest of fires are put out. And despite the awful scenes of the night before, the sun still rises. The smoke has cleared and the morning news teams are setting up their cameras to report the damage. They'll be on-site all day, repeating the facts on loop.
 
+![Parliament Square the morning after the fire](/assets/images/posts/parliament-square-4k.png)
+
 Just over half of the palace has been damaged: the Lords is completely lost, the Great Hall is partially destroyed. Big Ben still stands proudly, but ashen, covered in soot. This makes for an iconic image.
 
 It's a national tragedy. There are no other words for it. We lose our great beautiful symbol of democracy, famous all around the world. The condolence calls from foreign leaders start pouring in.
@@ -179,6 +181,8 @@ It's not long before people start dissecting who's to blame. Could the governmen
 *Did our deeply unpopular and incompetent government just oversee the destruction of our national monument to democracy?* 
 
 Under terrible pressure, Number Ten has no real options and quickly folds, announcing a press conference that very morning. The famous Covid-era lectern is brought out and the reporters scramble to Downing Street.
+
+![The empty lectern at Downing Street](/assets/images/posts/downing-street-2020.png)
 
 Of course they're running late. For half an hour, the reporters stare at an empty podium. Finally, it's almost 11am and the PM walks out looking oddly grey. Sheepishly, he takes position. He's trying hard not to look nervous. 
 
@@ -278,18 +282,46 @@ The third class of people never quite steps off the treadmill. These are the har
 
 # Part 3. How it all ends
 
-The funny part is—it never really does. Even though it feels like it should.
+The funny part—*it never really does* end. Even though it feels like it should.
 
-Barring an improbable Armageddon, life will just... keep on moving forward. We are a storytelling species. One of our foibles is a profound need for a narrative arc. We boil our realities down into stories until they fit.
+Barring an improbable Armageddon, and despite our instincts, life will probably just keep on moving forward. We are a storytelling species. One of our foibles is a profound need for a narrative arc. We boil our realities down into stories until they fit one of the shapes that naturally suits us best. 
 
-Gosh, I'm annoying. It's so *unsatisfying* to leave the story halfway done as I have here. Truthfully, nobody will be able to extrapolate towards 2050 at the rate we're moving. If they can, I commend their imagination.
+But it's just so *unsatisfying* to leave the story halfway done as I have here. So here we go. 
 
-That is, unless the AIs crack the code and prove that this is all a simulation.
+***
 
-And then we all wake up.
+It's early—a crisp, clear day in late April. The year is 2041. 
+
+Just like those covid years (*remember those?*), there is the sense that the British have woken up from a bit of a haze. A long, anxious and drawn-out fever dream.
+
+But this morning is quiet and we're back to Westminster, the heart of where everything always happens. A smattering of early-bird tourists are posing for pictures outside the newly-rebuilt Palace. 
+
+A young boy running past turns to his parents: "Can we go inside?"
+
+He's not wrong. It's open.
+
+"This is where the important people made all the big decisions".
+
+Even explained to a five-year-old, that's accurate.
+
+The Palace, the proud Victorian spectre haunting Parliament Square, the triumphant nest of the elites, was forever changed by the fire. Instead of being rebuilt, it was eventually decided to take things in a different direction.
+
+Simply too much has changed in the years since. The era of human governance was now over. We cannot rebuild the temple to their glory. The machines take care of more or less everything important now.
+
+The House of Commons now survives as a museum to its age. That stuffy gilded box in which power corrupted the lucky and the ambitious. Westminster hall was damaged, but was lovingly restored and retains much of its ancient splendour.
+
+The greatest change came for the House of Lords—now lordless—gutted down to its stonework. The decision was make Parliament fully open to visitors.
+
+Between the stone walls of the old Lords, the public can now enjoy its new purpose: a soaring glazed greenhouse much like Kew Gardens, a newly-built Victorian splender that spills out onto the Thames—The Lords Garden. Something light, something transparent, something public and something fair.
+
+Die Wende was a traumatic and joyous rebirth of a nation. One which led to a new parliament building, topped with a glazed public viewing dome. Beneath it, a new regime took shape. Its people had hoped for a new, revitalised land, with a more public, transparent and trustworthy system of governance. 
+
+History loves a good rhyme.
+
+![The Lords Garden](/assets/images/posts/lords-garden.png)
 
 [^1]: It also reminds me of [this Mitchell & Webb sketch](https://www.youtube.com/watch?v=aWSN5kaQ1oM).
 [^2]: At least [let us eat cake](https://en.wikipedia.org/wiki/Let_them_eat_cake).
 [^3]: Eventually, this problem solves itself. The AI gets so good that it nearly never makes mistakes, and the AI labs are able to settle the lawsuits instantly—or defend them using superintelligence.
 [^4]: [Again](https://en.wikipedia.org/wiki/Burning_of_Parliament).
-[^5]: Ironically, burning the palace down and rebuilding it from scratch winds up being much faster and cheaper than the anticipated restoration programme.
+[^5]: Ironically, burning the palace down and rebuilding it winds up being much faster and cheaper than the anticipated restoration programme.
