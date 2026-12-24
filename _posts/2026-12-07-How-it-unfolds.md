@@ -312,7 +312,7 @@ The House of Commons now survives as a museum to its age. That stuffy gilded box
 
 The greatest change came for the House of Lords—now lordless—gutted down to its stonework. The decision was make Parliament fully open to visitors.
 
-Between the stone walls of the old Lords, the public can now enjoy its new purpose: a soaring glazed greenhouse much like Kew Gardens, a newly-built Victorian splender that spills out onto the Thames—The Lords Garden. Something light, something transparent, something public and something fair.
+Between the stone walls of the old Lords, the public can now enjoy its new purpose: a soaring glazed greenhouse much like Kew Gardens. A newly-built Victorian splendour that spills out onto the Thames—The Lords Garden. Something light, something transparent, something public and something fair.
 
 Die Wende was a traumatic and joyous rebirth of a nation. One which led to a new parliament building, topped with a glazed public viewing dome. Beneath it, a new regime took shape. Its people had hoped for a new, revitalised land, with a more public, transparent and trustworthy system of governance. 
 
