@@ -98,8 +98,6 @@ There's still an awkward us-vs-them about it all. Many are still "staying afloat
 
 Old-world habits and coping mechanisms from harder times start reappearing. Online content about living simply and self-sufficiency starts taking off: "*In The GDR, this is how people used to-*".
 
-Rumours spread that private harems are springing up in the wealthier parts of outer London. Recruited via online burner accounts, some people wake up to farewell notes in the kitchen.
-
 ## Anger and betrayal
 
 As 2028 closes out, the hope people held for a brighter future is largely gone. 
@@ -236,7 +234,7 @@ We exhale.
 
 ## The nitty gritty
 
-Later that day, people can be seen anxiously refreshing their phone screens to see if the details of UBI are out yet. Many questions remain open: *How much do we get? Is it really universal? What if I'm not a citizen? Is it free as in free? I've heard the one in Norway it's really generous.*
+Later that day, people can be seen anxiously refreshing their phone screens to see if the details of UBI are out yet. Many questions remain open: *How much do we get? Is it really universal? What if I'm not a citizen? Is it free as in free? I've heard the one in Norway is really generous.*
 
 Around teatime, the news finally drops.
 
@@ -254,15 +252,15 @@ It's hand wavy but at least it sounds *a bit* like a plan. We're borrowing more 
 
 The American news outlets recoil in horror as the 'UK falls into socialism'. But few of us think that now is the time to jump ship, just as we've been gifted the thinnest of lifelines.
 
-Before long, the government announces is plans to focus on the two most pressing problems: Food needs to become cheap. Rent needs to be... well, *figured out*.
+Before long, the government announces its plans to focus on the two most pressing problems: Food needs to become cheap. Rent needs to be... well, *figured out*.
 
 ### Feeding the useless eaters
 
-Staying fed and watered is top of many peoples' minds. Luckily, this winds up being the easier of our two problems.
+Staying fed and watered is top of many people's minds. Luckily, this winds up being the easier of our two problems.
 
 Throughout 2028, food insecurity had gradually been creeping up. It started with the once-polite queues at food banks growing out of control and becoming restless. A few outbreaks go viral, spreading via memes. The talking heads pick this up and food security for the jobless becomes a prominent topic of public conversation.
 
-Society winds up providing a surprisingly-wide range of responses to this, from the private, the communal, the corporate and the state. Unlike the spark, this issue only slowly begins to dominate our consciousness, with many still able to afford the weekly shop.
+Society winds up providing a surprisingly wide range of responses to this, from the private, the communal, the corporate and the state. Unlike the spark, this issue only slowly begins to dominate our consciousness, with many still able to afford the weekly shop.
 
 With unemployment nearing 15%, some wealthy private citizens start donating food, 'doing their bit'. Some do so quietly, while the D-List celebrities or attention-starved influencers go large and hand out everything in public. 
 
@@ -276,23 +274,23 @@ To give themselves basic food security, some citizens start learning how to grow
 
 Spaces at allotments quickly run out and some people get territorial. Over time, the social rules begin to loosen: nearly any public space or flat roof can theoretically serve as a vegetable garden. And seeds and rain are free. 
 
-It's Dig for Victory all over again, albeit a little different: people have on their hands and it's a nice break from the doomscrolling.
+It's Dig for Victory all over again, albeit a little different: people have time on their hands and it's a nice break from the doomscrolling.
 
 ### Thinning the middle
 
 Private restaurants begin to struggle. The ultra elite experiences carry on steadfast, as a way for the wealthiest to intermingle and bury their heads in the sand with one another. Eating out is simply too expensive for many. 
 
-At the other end of the spectrum, fast food survives by doing what it's always done: staying cheap and accessible. The ingredients get watered down and the quality slips, but the very many who can't (or won't) cook, automated dark kitchen begin taking off nationwide. 
+At the other end of the spectrum, fast food survives by doing what it's always done: staying cheap and accessible. The ingredients get watered down and the quality slips, but for the very many who can't (or won't) cook, automated dark kitchens begin taking off nationwide. 
 
 The *dark takeaways* can be produced and delivered for rock-bottom prices. Essentially it's factory-to-plate for the masses. Many restaurants tinker with this approach, restricting menus to those items which can be affordably generated with a minimum of human oversight.
 
-It's the establishments which are neither rock-bottom or ultra-elite that are forced to close down. The numbers simply aren't there. Even in good times, margins were often slim.
+It's the establishments which are neither rock-bottom nor ultra-elite that are forced to close down. The numbers simply aren't there. Even in good times, margins were often slim.
 
 ### Drone on the ranch
 
 Eventually, the government decides it's time to step in.
 
-Back at the lectern, the poe-faced Prime Minister has a new announcement. He's looking a bit less grey about the gills today. And it's a quick one: in response to growing concerns and the very difficult situation at national food banks, he's announcing a new "multi-pronged" national programme for food security.
+Back at the lectern, the po-faced Prime Minister has a new announcement. He's looking a bit less grey about the gills today. And it's a quick one: in response to growing concerns and the very difficult situation at national food banks, he's announcing a new "multi-pronged" national programme for food security.
 
 Part One: The government begins heavily investing in our national agriculture. Whitehall devises a list of the UK's most vital food and drink requirements—simply what we need to *survive*. The goal is to source these nationally, as cheaply as possible. This 'survival list' immediately becomes contentious, with items like tea being left out as an unnecessary luxury. Outrageous. We grumble. It doesn't matter. We'll survive.
 
@@ -304,37 +302,67 @@ With some actual cash behind them, farmers start exploring new options for drone
 
 ### Our daily bread
 
-Part Two: In the meantime, the government has been buying up whatever cheap and long lasting food reserves it can find on the global market. It's doomer-style prepping but writ at the national scale.
+Part Two: In the meantime, the government has been buying up whatever cheap and long-lasting food reserves it can find on the global market. It's doomer-style prepping but writ at the national scale.
 
 It's better to be safe than sorry, and rice can last a long time if stored properly.
 
-What follows all of this is not a glamorous outcome. Vibes-wise, it feels maybe one step above the USSR's breadlines. But this doesn't matter: a range of government provided food and drink is able to be distributed around the country.
+What follows all of this is not a glamorous outcome. Vibes-wise, it feels maybe one step above the USSR's breadlines. But this doesn't matter: a range of government-provided food and drink is able to be distributed around the country.
 
-It's not great. It's the ultimate Value Range. But the hungry can, at least, eat. We grumble but, yes, food lands on the table. To those who can afford better, they turn their noses up at this nightmare scenario. To those in need: it's not exactly a free lunch but nobody has to pay anything for it (except their dignity).
+It's not great. It's the ultimate Value Range. But the hungry can, at least, eat. We grumble but, yes, food lands on the table. Those who can afford better turn their noses up at this nightmare scenario. To those in need: it's not exactly a free lunch but nobody has to pay anything for it (except their dignity).
 
-## Class war
+## Space for living
 
-With our nutritional needs (mostly) taken care of, the next natural point of contention is rent and mortgages.
+With our nutritional needs (mostly) taken care of, the next natural point of contention becomes rent and mortgages: *How are we to pay for our homes?* 
 
-*How are we to pay for our homes?* 
+This winds up being a very difficult problem. 
 
-This winds up being the very difficult problem. 
+On property, the government's hands are tied: either betray the idea of private land ownership (like in the USSR), claim it all back and build social housing for everybody... or just let people sort it out by themselves. 
 
-Brits are mostly ok with the uneven society we inhabit. We know class is mostly a game and that nobody is outright starving. We try not to think about it too hard. 
+Local councils can only manage the bare basics: some temporary hotel accommodation is offered to those in the greatest need. 
 
-What sweetens this bitter medicine that we believe in the idea of social mobility: the enterprising among us can get ahead if they've willing to take risks, be clever and produce something of value. If they can pull a rabbit out of the hat.
+People are encouraged to open up their homes, their spare bedrooms to the homeless. A few kind souls do this, but it's a token gesture at best.
 
-When the dream of getting ahead and improving ones standing starts to fade, that's when we begin to feel stuck, powerless to help ourselves.
+### The class war
 
-Enormous social pressure begins to mount on profiteering landlords and the wealthy with their many large, unused extra homes. In defiance, many of them use their platforms to clap back. This winds up being a painful mistake.
+Laid bare, the truth is that most Brits are *kind of okay* with the uneven society we inhabit. We don't love it, but it's clearly tolerated. The fact that it's always been this way means we're willing to squint and not to think about it too hard.
 
-Class war begins breaking out. People with money to burn start hiding their wealth. Some move abroad to resorts that are rapidly being knocked up (by enterprising fellows) on islands in the Caribbean.
+When push comes to shove, we know class is mostly a game and that almost nobody is outright starving.
 
-The peasants are revolting.
+But what sweetens this bitter medicine, what makes it tolerable, is that we also believe in the idea of social mobility. It's an unspoken promise: the enterprising among us can get ahead if they're willing to take risks, be clever and produce something of value. If they can pull the rabbit out of the hat.
 
-Once they flee, the second and third homes start getting occupied by the disenfranchised. Some temporary hotel accommodation is offered by local councils to those in need.
+When the dream of getting ahead and improving one's standing starts to fade, that's when we begin to feel stuck. Unable to climb out of our circumstances.
 
-Food is solvable but the shelter situation remains an uncomfortable subject that nobody really wants to address or think too hard about.
+With the social contract broken, the glimpses of our uneven lives start to grind on many. We all start to feel a little jealous. 
+
+Land retains its value. Legal rights to theoretical patches of dirt. It's an idea so ancient that even AI couldn't automate its worth away. Landlords, like everyone else, begin to feel the pinch.
+
+With UBI set so low, rents cave in overnight. New normals are rapidly debated about how much regular people should be paying for rent. Many ask why they should be paying rent at all. *They can't evict all of us!*
+
+Many people struggle to make rent, living month to month. Rumours spread that private harems are springing up in the wealthier parts of outer London. With women recruited via online burner accounts, some people wake up to farewell notes in the kitchen. Some of these offers are real—others lead straight into trafficking.
+
+Enormous social pressure begins to mount on profiteering landlords and the privately wealthy with their many large, unused extra homes.
+
+*"How is any of this fair?" "It's a disgrace!"*
+
+In defiance, some rich influencers use their platforms to clap back. In retrospect, perhaps it was just ragebait for views and clout. But it worked: the grotesque retorts come from casinos, Dubai, megayachts—all the classics. Of course it goes viral. 
+
+And it winds up being a painful mistake.
+
+To begin with, a few reckless souls decide to call their bluff: people naturally ask, "If they're in the Seychelles, then who's at home?"
+
+It's so easy to ask AI where these people live; the open models will output an exact address in seconds, given all the hours of content these idiots have put out. 
+
+The break-ins begin. The peasants are revolting and the police are too busy to deal with it all. 
+
+The same tycoons wind up being stalked and hunted across major cities. Several get carjacked on livestream in the same weekend.
+
+Some begin carrying weapons and a small-scale class war begins breaking out. 
+
+Suddenly, people with money to burn start trying to hide their wealth. Some will move abroad to resorts that are rapidly being knocked up on islands in the Caribbean. Ironically, this only places them in further jeopardy.
+
+Once they flee, the second and third homes begin getting occupied by the disenfranchised. It's not a mess anybody wants to try and sort out, so the squatters are left alone for now. At least they're looking after the place. 
+
+Food is solvable but the shelter situation remains an uncomfortable subject that nobody really wants to address or think too hard about. There's no way to truly solve this. The quietly desperate will simply have to improvise the roofs over their heads.
 
 ## The hard bargain
 
@@ -344,7 +372,7 @@ Again, this doesn't come for free. The bargain they force upon us is the long sh
 
 Few believe this excuse but it doesn't matter. With their backs against the wall, people begrudgingly accept these terms. There are always a few hold-outs.
 
-With food and shelter needs met, some semblance of stability can be found. It buys everyone some time. Social mobility grinds to a halt. People are largely stuck in stasis for a while. They let out an apprehensive sigh of relief.
+With food on the table but housing still up in the air, some semblance of stability can be found. It buys everyone some time. Social mobility grinds to a halt. People are largely stuck in stasis for a while. They let out an apprehensive sigh of relief.
 
 # Part 2. After the flood
 
@@ -372,7 +400,7 @@ Others take the opportunity to move back towards nature. Some become neo-medieva
 
 The third class of people never quite steps off the treadmill. These are the hard workers who use AI to dive deeper on science, engineering and maths problems than ever before. The futurists who seek to engage with the machine, to blend with it and become some new form of neurally enhanced cyborg beings. To them, the glory is all for the taking and the race is only speeding up.
 
-We'd all spent many countless hours at night dreading this future. We hated the uncertainty. The existential discomfort; silently chewing our tongues. Once it was here, we didn't know what to make of it. Some had moved onto other things anyway. Some never could.
+We'd all spent many countless hours at night dreading this future. We hated the uncertainty. The existential discomfort; silently chewing our tongues. Once it was here, we didn't know what to make of it. Some had moved on to other things anyway. Some never could.
 
 # Part 3. How it all ends
 
@@ -386,9 +414,9 @@ But it's just so *unsatisfying* to leave the story halfway done as I have here. 
 
 It's early—a crisp, clear day in late April. The year is 2041. 
 
-Just like those covid years (*remember those?*), there is the sense that the British have woken up from a bit of a haze. A long, anxious and drawn-out fever dream.
+Just like those Covid years (*remember those?*), there is the sense that the British have woken up from a bit of a haze. A long, anxious and drawn-out fever dream.
 
-But this morning is quiet and we're back to Westminster, the heart of where everything always happens. A smattering of early-bird tourists are posing for pictures outside the newly-rebuilt Palace. 
+But this morning is quiet and we're back to Westminster, the heart of where everything always happens. A smattering of early-bird tourists are posing for pictures outside the newly rebuilt Palace. 
 
 A young boy running past turns to his parents: "Can we go inside?"
 
@@ -402,11 +430,11 @@ The Palace, the proud Victorian spectre haunting Parliament Square, the triumpha
 
 Simply too much has changed in the years since. The era of human governance was now over. We cannot rebuild the temple to their glory. The machines take care of more or less everything important now.
 
-The House of Commons now survives as a museum to its age. That stuffy gilded box in which power corrupted the lucky and the ambitious. Westminster hall was damaged, but was lovingly restored and retains much of its ancient splendour.
+The House of Commons now survives as a museum to its age. That stuffy gilded box in which power corrupted the lucky and the ambitious. Westminster Hall was damaged, but was lovingly restored and retains much of its ancient splendour.
 
-The greatest change came for the House of Lords—now lordless—gutted down to its stonework. The decision was make Parliament fully open to visitors.
+The greatest change came for the House of Lords—now lordless—gutted down to its stonework. The decision was to make Parliament fully open to visitors.
 
-Between the stone walls of the old Lords, the public can now enjoy its new purpose: a soaring glazed greenhouse much like Kew Gardens. A newly-built Victorian splendour that spills out onto the Thames—The Lords Garden. Something light, something transparent, something public and something fair.
+Between the stone walls of the old Lords, the public can now enjoy its new purpose: a soaring glazed greenhouse much like Kew Gardens. A newly built Victorian splendour that spills out onto the Thames—The Lords Garden. Something light, something transparent, something public and something fair.
 
 Die Wende was a traumatic and joyous rebirth of a nation. One which led to a new parliament building, topped with a glazed public viewing dome. Beneath it, a new regime took shape. Its people had hoped for a new, revitalised land, with a more public, transparent and trustworthy system of governance. 
 
