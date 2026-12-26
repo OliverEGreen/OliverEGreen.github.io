@@ -78,6 +78,8 @@ Knowledge sector workers remain for now—only because nobody has (yet) figured 
 
 On top of this, AI has made both hiring and being hired impossible, leaving almost no way to sift signal from the noise when everything reads like high-quality [AI slop](https://en.wikipedia.org/wiki/AI_slop). Is it really worth the hassle when you can just spin up another 10 agents?
 
+### Hollow productivity
+
 For a few quarters, for those still clinging onto their employment, the UK's growth numbers start looking remotely positive. A record number of new startups emerge, with seemingly everyone trying their hand at solo entrepreneurship or starting an automated micro-business on the side.
 
 We've rebuilt our internal software stacks and have seemingly never been so productive or busy. But this froth of activity is hiding a toxic underlying truth. It's a mirage. Yes, we've been busy, but in reality consumption is falling off a cliff edge.
@@ -88,15 +90,23 @@ What emerges is a quiet pandemic of anxiety that we try to drown out in our prod
 
 When we're no longer needed, how do we continue to make money?
 
+### Treading water
+
 Instinctively, we tighten our purse strings. Consumer spending starts to fade and people stop splurging on holidays and restaurant visits. We begin to self-ration. We do our best to keep up appearances, but many more of us are teetering close to the edge than we'd like to admit. The lines at food banks begin to grow.
+
+There's still an awkward us-vs-them about it all. Many are still "staying afloat", but sense with an anxious dread that they, too, could soon find themselves sinking into this new and scary world. We tread water and count the days.
+
+Old-world habits and coping mechanisms from harder times start reappearing. Online content about living simply and self-sufficiency starts taking off: "*In The GDR, this is how people used to-*".
+
+Rumours spread that private harems are springing up in the wealthier parts of outer London. Recruited via online burner accounts, some people wake up to farewell notes in the kitchen.
 
 ## Anger and betrayal
 
 As 2028 closes out, the hope people held for a brighter future is largely gone. 
 
-Unusually, it is not solely the poor who are victimised. The machine has claimed many industries outright, with much of their senior leadership wondering what to do next. There is the feeling that the rug has been pulled out from under nearly all of us. 
+Unusually, it is not solely the poor who are victimised. The machine has claimed many industries outright, with much of their senior leadership wondering what to do next. There is the feeling that the rug has been pulled out from under nearly all of us. Not even our class will keep us safe. 
 
-A profound sense of societal anger foments. For a rare moment, we are unified.
+A profound sense of societal anger foments: For a rare moment, we are unified.
 
 The rage begins to bubble up, at first through the podcasts. People start recounting their stories, how they've lost decades of time and effort investing in themselves. How disappointed they are that the state isn't helping them.
 
@@ -112,7 +122,7 @@ The bubbles keep coming. Faster. And larger.
 
 At first, the state media simply refuses to cover these incidents. No use normalising this kind of behaviour. Until the larger protests start blocking out key parts of London and in the days following this, we see a swift descent into full-scale rioting, reminiscent of [the 2011 riots](https://en.wikipedia.org/wiki/2011_England_riots).
 
-With very little left to lose, far more people begin looting than could have been anticipated; for many, it becomes their only source of income.
+With very little left to lose, far more people begin looting than could have been anticipated; for many, it becomes their only source of income. Forgive us our trespasses.
 
 Oxford Street, looking its best having finally been pedestrianised, is largely hollowed out by the surge of citizens-turned-desperados. Windows are smashed, shops raided and two London buses are set ablaze. What takes place is an organic frenzy, a blend of protest, opportunistic looting and social media spectacle.
 
@@ -124,13 +134,13 @@ Across Europe, variants of this same scene are playing out. The rage against the
 
 ## The crackdown
 
-To its credit, the government has been preparing for this part and launches its plans into action: a number of temporary modular prisons are rapidly constructed up and down the country, evoking the [Nightingale hospitals](https://en.wikipedia.org/wiki/NHS_Nightingale_Hospitals) of Covid. A state of emergency is called and due process is temporarily lifted.
+To its credit, the government has been preparing for this part and launches its ready-made plans into action: a dozen or so temporary modular prisons are rapidly assembled up and down the country, evoking the [Nightingale hospitals](https://en.wikipedia.org/wiki/NHS_Nightingale_Hospitals) of Covid. A state of emergency is called and due process is temporarily lifted. One or two cabinet ministers struggle to hide their excitement.
 
-The UK's sophisticated and deeply entrenched digital weaponry is then turned towards its inhabitants. Within hours, the police begin raiding addresses across the country to arrest anyone who could remotely be traced to the unrest. They arrive at your door and off you go.
+The UK's sophisticated and deeply-entrenched digital weaponry is then turned towards its inhabitants. Within hours, the police begin raiding addresses across the country to arrest anyone who could remotely be traced to the unrest. They arrive at your door and that's it—off you go.
 
-But they move too quickly.
+But they move far too quickly. The modular jails are quickly filled beyond any reasonable capacity. This scenario had been considered, of course, but concerns were overridden or ignored.
 
-The modular jails are quickly filled far beyond capacity. With the jail system gridlocked, they can act only as a symbolic gesture and the government's empty threat is exposed. The friends and relatives of the locked-up are newly aggrieved. And Number Ten has just painted a massive target on itself.
+With the jail system gridlocked, they can act only as a symbolic gesture and the government's empty threat is exposed. Friends and relatives of the incarcerated are now newly aggrieved. And Number Ten has just painted a massive target on itself.
 
 ## The spark
 
@@ -140,43 +150,57 @@ Westminster's neo-gothic gargoyles, peeping through the green safety mesh, have 
 
 Beyond growing in scale, the crowd has also become increasingly restless. Some are more or less full-time citizens of the square. The noise is unbearable. People wave banners, blow whistles, block all traffic and let off the occasional flare.
 
-In early July 2029, an outbreak of protestors slips past a thinned and exhausted police force and many make their way toward the scaffolding. Gaining access is light work, and within minutes, several dozen have made their way onto the semi-disassembled roof of Parliament.
+In early July 2029, an outbreak of protestors slips past a thinned and exhausted police force. They do this every now and then. But this time several dozen make a bee-line straight for the scaffolding: gaining access is light work, and within minutes, they have made their way onto the semi-disassembled roof of Parliament.
 
-A symbolic moment, certainly. A little bit like the British [January 6th](https://en.wikipedia.org/wiki/January_6_United_States_Capitol_attack). Jolly good.
+A symbolic moment, certainly. A little bit like the British [January 6th](https://en.wikipedia.org/wiki/January_6_United_States_Capitol_attack). Jolly good. Some of the roofwalkers begin unfurling banners and waving flags.
 
-Some of the roofwalkers begin unfurling banners and waving flags. Down below, people laugh and cheer them on. Their exploits are being streamed live on social media. "Fuck the government!" People begin to chant. Sirens howl off somewhere in the distance. A cloud of parakeets screeches in the trees above. The cacophony melts into an almost delirious din.
+Down below, people laugh and cheer them on ecstatically. Their exploits are being streamed live on social media. People begin to chant: "*Fuck the government!*"
+
+Sirens howl off somewhere in the distance. A cloud of parakeets screeches in the trees above. The cacophony melts into an almost delirious din.
 
 ***
 
-Nobody's exactly sure about the next part.
+Nobody's exactly sure about the next part. Some say it was an accident: a protestor's flare gun discharged. Others allege it was deliberate arson.
 
-Some say it was an accident: a protestor's flare gun discharged. Others allege it was deliberate arson. Either way, the spark has now arrived. Soon, the roof of Westminster starts emitting small puffs of darkly coloured smoke.
+Either way, the spark has now arrived.
 
-Moments later, reality sets in. Parliament's on fire[^4]. The jovial mood switches instantly to a bloodcurdling terror.
+And soon, the roof of Westminster starts emitting small puffs of darkly coloured smoke.
 
-The emergency services respond at once, but the heaving masses of people on the streets below make it nearly impossible to reach the palace. Furthermore, the presence of protestors on the delicate historic roof means that water jets can't be used for safety reasons.
+Moments later, reality sets in. Parliament's on fire[^4].
 
-For years, we've been hearing how Westminster is in dire need of renovation, how it's a gigantic tinderbox just waiting for an impending [Notre-Dame-style disaster](https://en.wikipedia.org/wiki/Notre-Dame_fire). Here it finally is—and they were right.
+Our jovial mood switches instantly to a bloodcurdling terror.
+
+The emergency services respond at once, but the heaving masses of people on the streets below make it nearly impossible to reach the palace. Furthermore, the presence of protestors on the delicate historic roof means that it's too dangerous to use water jets.
+
+Oh, God.
+
+For years, we've been hearing how Westminster is in dire need of renovation, how it's a gigantic tinderbox just waiting for its own impending [Notre-Dame-disaster](https://en.wikipedia.org/wiki/Notre-Dame_fire).
+
+Here it finally is—and they were right.
 
 In one horrifying moment, the country comes to a standstill. People stare in wide-eyed horror, transfixed at their screens. Silently bearing witness to the new *Big Moment*.
 
-The police arrive and people are evacuated. Much of Zone 1 is being choked out by Victorian smoke. The speed at which the blaze spreads is breathtaking. The whole sky is bathed in orange. History loves a good rhyme.
+The police arrive. People are hastily evacuated. Much of Zone 1 is being choked out by Victorian smoke. The speed at which the blaze spreads is breathtaking. The Westminster sky is bathed in orange. History loves a good rhyme.
 
-For the recently evacuated protestors, many are lost. They simply have no idea what to do now. Eventually, most will go home. But they can't believe what they've just witnessed. Many just go to bed. Others continue to wander the streets in a state of shock.
+The crowds are split between the urge to escape and the urge to film. The tube stations are instantly clogged and shut down. Many wind up being forced to walk for miles before they can hear the sound of their own thoughts.
+
+For the recently evacuated, many are simply lost: they have no idea what to do with themselves now. Some haven't left the square in days.
+
+Eventually, most will go home. But they can't believe what they've just witnessed. Many just go straight to bed—others continue to wander the streets in a state of shock.
 
 What just happened.
 
 ## The aftermath
 
-By the next morning, all but the smallest of fires are put out. And despite the awful scenes of the night before, the sun still rises. The smoke has cleared and the morning news teams are setting up their cameras to report the damage. They'll be on-site all day, repeating the facts on loop.
+By the next morning, all but the smallest of fires are put out. And despite the awful scenes of the night before, the sun still rises. The smoke has mostly dissipated and the morning news teams are setting up their cameras to report the damage. They'll be on-site all day, repeating the facts on loop.
 
 ![Parliament Square the morning after the fire](/assets/images/posts/parliament-square-4k.png)
 
-Just over half of the palace has been damaged: the Lords is completely lost, the Great Hall is partially destroyed. Big Ben still stands proudly, but ashen, covered in soot. This makes for an iconic image.
+Just over half of the palace has been damaged: the Lords is completely lost, Westminster Hall is partly destroyed. The Commons was spared and Big Ben still stands proudly, but ashen, covered in soot. This makes for an iconic image.
 
-It's a national tragedy. There are no other words for it. We lose our great beautiful symbol of democracy, famous all around the world. The condolence calls from foreign leaders start pouring in.
+It's a national tragedy. There are no other words for it. All at once, we lose our great, beautiful symbol of democracy, famous all around the world. The condolence calls from foreign leaders start pouring in.
 
-It's not long before people start dissecting who's to blame. Could the government have acted differently? Weren't they aware of the safety risks of the ancient palace, but constantly voted to delay the actual work? The answer to both questions is a deeply awkward "yes".
+And it's not long before people start dissecting who's to blame. Could the government have acted differently? Weren't they aware of the safety risks of the ancient palace, but constantly voted to delay the actual work? The answer to both questions is a deeply awkward *yes*.
 
 *Did our deeply unpopular and incompetent government just oversee the destruction of our national monument to democracy?* 
 
@@ -212,33 +236,101 @@ We exhale.
 
 ## The nitty gritty
 
-Later that day, people can be seen anxiously refreshing their phone screens to see if the UBI details are out. How much do we get? Is it really universal? What if I'm not a citizen? Is it free as in free? I've heard the one in Norway it's really generous.
+Later that day, people can be seen anxiously refreshing their phone screens to see if the details of UBI are out yet. Many questions remain open: *How much do we get? Is it really universal? What if I'm not a citizen? Is it free as in free? I've heard the one in Norway it's really generous.*
 
-Many questions remain open. Around teatime, the news finally drops.
+Around teatime, the news finally drops.
 
-Initially, every resident will be entitled to £250 a week. Not nothing, but not much if it's your only income. The answer only begets more questions. Many are outraged, but they'll still begrudgingly take the money.
+Initially, every resident will be entitled to £250 a week. Not nothing. But also not much if it's your only income.
 
-Of course, this level of spending could never be sustained in regular times. The government's approach is based on a wing and a prayer: if AI can suddenly make us drastically more productive, this should drive down the cost of basic goods and services to something universally affordable.
+This answer only begets more questions "how can they expect us t-".
 
-The main problems to be solved are how to provide everyone with adequate, affordable food and shelter. Food needs to become cheap. Rent needs to be addressed.
+Up and down the country, people are outraged. Strangers come together to grumble. But they'll still begrudgingly take the money. What else. And it's up to us to figure out how to make ends meet.
 
-The government begins investing in agriculture. Whitehall devises a list of the UK's most vital food and drink requirements—simply what we need to *survive*. The list immediately becomes contentious, with items such as tea being marked as an unnecessary luxury. We grumble. It doesn't matter.
+From Number Ten's perspective, this level of spending could never be sustained. At least—not in regular times.
 
-A centralised fund is created, paying farmers to increasingly automate their production, with the goal of providing a baseline of nutrition to everyone. The big consulting firms are brought in to oversee the programme and a guaranteed base rate is paid for the most vital crops. Equipment is sourced, distributed and put to work. About a third of it gets lost or stolen en route.
+Their approach is based on a wing and a prayer. The fool's hope that *if* AI can make us drastically more productive, then this *should* drive down the cost of basic goods and services. Hopefully down to something we can actually afford. 
 
-In the meantime, the government buys whatever cheap and long-lasting food reserves it can find on the global market. To supplement this, many people start learning how to grow basic crops in their back gardens. Dig for Victory.
+It's hand wavy but at least it sounds *a bit* like a plan. We're borrowing more than a bit from the Scandis here. They already unveiled their plans earlier this year. 
 
-Eventually, what follows from this programme is not an especially glamorous outcome, but one that is more reminiscent of the USSR's breadlines. A range of government-provided food and drink is able to be distributed around the country.
+The American news outlets recoil in horror as the 'UK falls into socialism'. But few of us think that now is the time to jump ship, just as we've been gifted the thinnest of lifelines.
 
-It's not great, a bit like Tesco's Value range, but the hungry can, at least, eat. We grumble but, yes, food lands on the table. Not exactly a free lunch, but nobody has to pay anything for it (well, except their dignity).
+Before long, the government announces is plans to focus on the two most pressing problems: Food needs to become cheap. Rent needs to be... well, *figured out*.
+
+### Feeding the useless eaters
+
+Staying fed and watered is top of many peoples' minds. Luckily, this winds up being the easier of our two problems.
+
+Throughout 2028, food insecurity had gradually been creeping up. It started with the once-polite queues at food banks growing out of control and becoming restless. A few outbreaks go viral, spreading via memes. The talking heads pick this up and food security for the jobless becomes a prominent topic of public conversation.
+
+Society winds up providing a surprisingly-wide range of responses to this, from the private, the communal, the corporate and the state. Unlike the spark, this issue only slowly begins to dominate our consciousness, with many still able to afford the weekly shop.
+
+With unemployment nearing 15%, some wealthy private citizens start donating food, 'doing their bit'. Some do so quietly, while the D-List celebrities or attention-starved influencers go large and hand out everything in public. 
+
+Then the corporations get in on the act. Announcing ongoing food bank donations becomes the trendy new thing to do among comms and PR teams.
+
+For many smaller businesses, offering free lunches becomes a quick and easy way to draw in eyeballs. The free lunch is an old tactic—and if it ain't broke...
+
+### Dig for Victory
+
+To give themselves basic food security, some citizens start learning how to grow basic crops in their back gardens. Regular people are using apps to select the right crops for their soil types and maximise output given their gardens' solar exposure.
+
+Spaces at allotments quickly run out and some people get territorial. Over time, the social rules begin to loosen: nearly any public space or flat roof can theoretically serve as a vegetable garden. And seeds and rain are free. 
+
+It's Dig for Victory all over again, albeit a little different: people have on their hands and it's a nice break from the doomscrolling.
+
+### Thinning the middle
+
+Private restaurants begin to struggle. The ultra elite experiences carry on steadfast, as a way for the wealthiest to intermingle and bury their heads in the sand with one another. Eating out is simply too expensive for many. 
+
+At the other end of the spectrum, fast food survives by doing what it's always done: staying cheap and accessible. The ingredients get watered down and the quality slips, but the very many who can't (or won't) cook, automated dark kitchen begin taking off nationwide. 
+
+The *dark takeaways* can be produced and delivered for rock-bottom prices. Essentially it's factory-to-plate for the masses. Many restaurants tinker with this approach, restricting menus to those items which can be affordably generated with a minimum of human oversight.
+
+It's the establishments which are neither rock-bottom or ultra-elite that are forced to close down. The numbers simply aren't there. Even in good times, margins were often slim.
+
+### Drone on the ranch
+
+Eventually, the government decides it's time to step in.
+
+Back at the lectern, the poe-faced Prime Minister has a new announcement. He's looking a bit less grey about the gills today. And it's a quick one: in response to growing concerns and the very difficult situation at national food banks, he's announcing a new "multi-pronged" national programme for food security.
+
+Part One: The government begins heavily investing in our national agriculture. Whitehall devises a list of the UK's most vital food and drink requirements—simply what we need to *survive*. The goal is to source these nationally, as cheaply as possible. This 'survival list' immediately becomes contentious, with items like tea being left out as an unnecessary luxury. Outrageous. We grumble. It doesn't matter. We'll survive.
+
+A centralised fund is created, setting targets and rewarding farmers for increasingly automating their crop production. The big consulting firms are brought in to oversee this new programme and a guaranteed base rate is paid for the most vital national staples.
+
+Within months, automated farming equipment does get sourced. It faces the usual supply bottlenecks, red tape and suspiciously uneven distribution patterns. About a fifth of the first wave gets lost or stolen en route. Lessons will be learned.
+
+With some actual cash behind them, farmers start exploring new options for drone-based farm mapping, crop inspection and targeted weedkilling. Once put to work, the farmers' new toys *do* lead to an unexpectedly decent boost in core crop production (though they would only begrudgingly admit it).
+
+### Our daily bread
+
+Part Two: In the meantime, the government has been buying up whatever cheap and long lasting food reserves it can find on the global market. It's doomer-style prepping but writ at the national scale.
+
+It's better to be safe than sorry, and rice can last a long time if stored properly.
+
+What follows all of this is not a glamorous outcome. Vibes-wise, it feels maybe one step above the USSR's breadlines. But this doesn't matter: a range of government provided food and drink is able to be distributed around the country.
+
+It's not great. It's the ultimate Value Range. But the hungry can, at least, eat. We grumble but, yes, food lands on the table. To those who can afford better, they turn their noses up at this nightmare scenario. To those in need: it's not exactly a free lunch but nobody has to pay anything for it (except their dignity).
 
 ## Class war
 
-With nutrition (mostly) taken care of, the next hot-button topic becomes rent and mortgages. How are we to pay for our homes? 
+With our nutritional needs (mostly) taken care of, the next natural point of contention is rent and mortgages.
+
+*How are we to pay for our homes?* 
+
+This winds up being the very difficult problem. 
+
+Brits are mostly ok with the uneven society we inhabit. We know class is mostly a game and that nobody is outright starving. We try not to think about it too hard. 
+
+What sweetens this bitter medicine that we believe in the idea of social mobility: the enterprising among us can get ahead if they've willing to take risks, be clever and produce something of value. If they can pull a rabbit out of the hat.
+
+When the dream of getting ahead and improving ones standing starts to fade, that's when we begin to feel stuck, powerless to help ourselves.
 
 Enormous social pressure begins to mount on profiteering landlords and the wealthy with their many large, unused extra homes. In defiance, many of them use their platforms to clap back. This winds up being a painful mistake.
 
-Class war begins breaking out. People with money to burn start hiding their wealth; many move abroad to resorts that are rapidly being knocked up on islands in the Caribbean. The peasants are revolting.
+Class war begins breaking out. People with money to burn start hiding their wealth. Some move abroad to resorts that are rapidly being knocked up (by enterprising fellows) on islands in the Caribbean.
+
+The peasants are revolting.
 
 Once they flee, the second and third homes start getting occupied by the disenfranchised. Some temporary hotel accommodation is offered by local councils to those in need.
 
@@ -279,6 +371,8 @@ A few of these begin to snowball into personality cults and inter-cult disputes 
 Others take the opportunity to move back towards nature. Some become neo-medievalists, living like Hobbits. Theirs might be a romantic life of allotments, fishing by the streams and sleeping out under the stars. It's an escape, a denial of reality, but one that most closely aligns with our *Homo sapiens* cognitive mould. It's hard work to keep up the act sometimes, but it has its moments of genuine peace and tranquillity.
 
 The third class of people never quite steps off the treadmill. These are the hard workers who use AI to dive deeper on science, engineering and maths problems than ever before. The futurists who seek to engage with the machine, to blend with it and become some new form of neurally enhanced cyborg beings. To them, the glory is all for the taking and the race is only speeding up.
+
+We'd all spent many countless hours at night dreading this future. We hated the uncertainty. The existential discomfort; silently chewing our tongues. Once it was here, we didn't know what to make of it. Some had moved onto other things anyway. Some never could.
 
 # Part 3. How it all ends
 
