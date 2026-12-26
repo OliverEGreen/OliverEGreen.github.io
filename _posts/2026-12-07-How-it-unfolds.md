@@ -383,7 +383,21 @@ Again, this doesn't come for free. The bargain they force upon us is the long sh
 
 Few believe this excuse but it doesn't matter. With their backs against the wall, people begrudgingly accept these terms. There are always a few hold-outs.
 
+"It's all a bit totalitarian, isn't it?" Andrew Marr asks a junior minister.
+
+"Well, no, I wouldn't say that."
+
+"You wouldn't?"
+
+"Well, perhaps. Mildly."
+
+"Mildly totalitarian?"
+
+"Well, it's just the hand we've been dealt, isn't it?"
+
 With food on the table but housing still up in the air, some semblance of stability can be found. It buys everyone some time. Social mobility grinds to a halt. People are largely stuck in stasis for a while. They let out an apprehensive sigh of relief.
+
+The country has survived, people have accepted extraordinary concessions, and nobody quite knows what they've signed up for.
 
 # Part 2. After the flood
 
