@@ -22,7 +22,11 @@ Every great cultural moment needs a spark; some shocking event, which crystallis
 
 [Boiling the frog](https://en.wikipedia.org/wiki/Boiling_frog) doesn't give us those moments. It takes a sudden jab, which sets off a deep cultural reaction before logic or reason gets the chance to step in and mediate.
 
-Germans have a beautiful term, '[*Die Wende*](https://en.wikipedia.org/wiki/Peaceful_Revolution)', to refer to the 1989 fall of the Berlin Wall. It roughly translates as 'The Turn'[^1]. It wasn't some gradual, coordinated process. Politicians like to move slowly and carefully—and, even then, only under duress. Instead, Die Wende was the shocking instance in which *everything* changed and the next chapter began.
+Germans have a beautiful term, '[*Die Wende*](https://en.wikipedia.org/wiki/Peaceful_Revolution)', to refer to the 1989 fall of the Berlin Wall. It roughly translates as 'The Turn'[^1].
+
+It wasn't some gradual, coordinated process. Politicians like to move slowly and carefully—and, even then, only under duress.
+
+Instead, Die Wende was the shocking instance in which *everything* changed and the next chapter began.
 
 Similar more recent turns were the attacks of 9/11 or the 2020 Covid outbreak. Each time, once the dust had settled, we were left with a story. And it doesn't really matter whether the story is entirely accurate. It's just a self-soothing instrument: the narrative we cling to that helps us rationalise and absorb what just happened.
 
@@ -32,24 +36,28 @@ The sudden and exponential rise of AI—once fiction, now tangible—has caused 
 
 Looking back, the big downturn of the 1980s saw several of the UK's long-established industrial centres [close down their mines](https://en.wikipedia.org/wiki/1984%E2%80%931985_United_Kingdom_miners%27_strike), car plants and steelworks. Many lifetimes of pride, hopes, dreams and stories all went along with them.
 
-The anguish of the dispossessed captured the public imagination, spawning lamentatious [songs](https://en.wikipedia.org/wiki/Ghost_Town_(The_Specials_song)), novels and [television](https://en.wikipedia.org/wiki/Boys_from_the_Blackstuff) documentaries. Given *the Great Automation* that lies on the horizon, this may come to seem like small fry.
+The anguish of the dispossessed captured the public imagination, spawning lamentatious [songs](https://en.wikipedia.org/wiki/Ghost_Town_(The_Specials_song)), novels and [television](https://en.wikipedia.org/wiki/Boys_from_the_Blackstuff) documentaries.
+
+Given *the Great Automation* that lies on the horizon, this may come to seem like small fry.
 
 If our next *Big Moment* really is overdue, are we ready for whatever the AI version of Die Wende or 9/11 might look like?
 
 To deeper thinkers, the tsunami siren has been blaring all throughout 2026. Yet, despite this, nobody really seems to want to talk about [what's coming next](/posts/3/what-comes-next/). And by this I don't mean 30 years from now—I'm specifically interested in the next five or so years. 
 
-There are presumably a myriad of policy changes which will need to be enacted and adapted to our rapidly evolving societal needs. So why is everyone avoiding the subject?
+Presumably, a myriad of policy changes will be required to meet our rapidly evolving societal needs. So why is everyone avoiding the subject?
 
 * Politicians seemingly have nothing to say. If anything, they've been conspicuously silent on this matter.
 * Nor the great industrialists; they like to gesture at the horizon and claim credit for the '[hyperabundance](https://ia.samaltman.com/)' maybe 10-15 years from now. The only thing that the podcast class begrudgingly admit is that the immediate years ahead may be 'disruptive' or a 'bit of a rough patch'.
 
-...is that really all they have to say? We're treated to the crumbs of a few vague and daunting hints from a handful of billionaires. *That's it*? It seems they just find the whole subject too awkward to address[^2].
+...is that really all they have to say? We're treated to the crumbs of a few vague and daunting hints from a handful of billionaires. *That's it*? It seems they just find the whole subject too awkward to discuss[^2].
 
 Who, then, will address the elephant in the room?
 
-As they say: [**"If not you, who? If not now, when?"**](https://en.wikiquote.org/wiki/Hillel_the_Elder)
+As they say: ["If not you, who? If not now, when?"](https://en.wikiquote.org/wiki/Hillel_the_Elder)
 
-What's written below is not meant to be a [positive or negative spin](/posts/20/the-bull-case/) on that 'rough patch' ahead. Anyway, I've always been a realist so instead I want to explore what the *most believable* path of events unfolding might look like. Despite this, it will still probably read a lot like an episode of [Black Mirror](https://en.wikipedia.org/wiki/Black_Mirror).
+What's written below is not meant to be a [positive or negative spin](/posts/20/the-bull-case/) on that 'rough patch' ahead. Anyway, I've always been a realist so instead I want to explore what the *most believable* path of events unfolding might look like.
+
+Despite this, it will still probably read a lot like an episode of [Black Mirror](https://en.wikipedia.org/wiki/Black_Mirror).
 
 At least you can't say I didn't warn you.
 
@@ -63,15 +71,17 @@ Like a bridge that collapses: everything mostly looks fine—until it suddenly i
 
 ## The labour crisis
 
-From late 2027 the UK's unemployment numbers start noticeably rising. Creeping up at first, but the rate of change begins to accelerate at a concerning pace throughout early 2028. It's only getting started.
+From late 2027, UK unemployment begins to creep upwards. Slowly at first, then at an increasingly concerning pace throughout early 2028. Few people take much notice. But things are only getting started.
 
 Simultaneously, job postings for open roles gradually begin to simmer away. With this, the [NEET](https://en.wikipedia.org/wiki/NEET) conversation enters the mainstream, with young graduates finding it impossible to score a suitable entry-level job, regardless of their academic credentials. In desperation, most of them will turn to minimum-wage roles, physical labour and gig work. Living with one's parents becomes the norm.
 
-Many professional sectors now seem like hopeless dead-ends: mathematicians are cooked, yes, but also VFX artists, writers, game developers, illustrators. The list goes on. Ideas about working your 'dream job' are left by the wayside, as many start leaning hard towards STEM. Unfortunately, these efforts are in vain: the productive frontier is accelerating too quickly for them to ever realistically catch up.
+Many professional sectors now seem like hopeless dead-ends: mathematicians are cooked, yes, but also VFX artists, writers, game developers, illustrators. The list goes on.
 
-Universities no longer have a raison d'être. Many of the star professors and even PhD students have been poached by AI startups in various sectors, promising astronomical wages, access to compute and career glory.
+Ideas about working your 'dream job' are left by the wayside, as many start leaning hard towards STEM. Unfortunately, these efforts are in vain: the productive frontier is accelerating too quickly for them to ever realistically catch up.
 
-Outclassed, universities simply can no longer justify their existence. They act mostly as a social mixing ground for young professionals to network. A few smaller ones begin announcing their plans to close forever; the larger ones will follow.
+Universities have seemingly lost their raison d'être. Many of the star professors and even PhD students have been poached by AI startups in various sectors, promising astronomical wages, access to compute and career glory.
+
+What's left is a social mixing ground for young professionals. A few smaller universities begin announcing their plans to close forever; the larger ones will follow.
 
 Knowledge sector workers remain for now—only because nobody has (yet) figured out a way to sue an LLM. They know their situation is precarious. AI can already automate their tasks, they just need a human to act as an occasional blame sponge[^3]. This situation is also temporary.
 
@@ -347,7 +357,7 @@ Enormous social pressure begins to mount on profiteering landlords and the priva
 
 *"How is any of this fair?" "It's a disgrace!"*
 
-In defiance, some rich influencers use their platforms to clap back. In retrospect, perhaps it was just ragebait for views and clout. But it worked: the grotesque retorts come from casinos, Dubai, megayachts—all the classics. Of course it goes viral. 
+In defiance, the influencers among them use their platforms to clap back. In retrospect, perhaps it was just ragebait for views and clout. But it worked: the grotesque retorts come from casinos, Dubai, megayachts—all the classics. Of course it goes viral. 
 
 And it winds up being a painful mistake.
 
@@ -357,15 +367,13 @@ It's so easy to ask AI where these people live; the open models will output an e
 
 The break-ins begin. The peasants are revolting and the police are too busy to deal with it all. 
 
-The same tycoons wind up being stalked and hunted across major cities. Several get carjacked on livestream in the same weekend.
-
 Some begin carrying weapons and a small-scale class war begins breaking out. 
 
 Suddenly, people with money to burn start trying to hide their wealth. Some will move abroad to resorts that are rapidly being knocked up on islands in the Caribbean. Ironically, this only places them in further jeopardy.
 
 Once they flee, the second and third homes begin getting occupied by the disenfranchised. It's not a mess anybody wants to try and sort out, so the squatters are left alone for now. At least they're looking after the place. 
 
-Food is solvable but the shelter situation remains an uncomfortable subject that nobody really wants to address or think too hard about. There's no way to truly solve this. The quietly desperate will simply have to improvise the roofs over their heads.
+Food is solvable but the shelter situation remains an uncomfortable subject that nobody really wants to address or think too hard about. The quietly desperate will simply have to improvise the roofs over their heads. There are some deep-seated problems that even a magic AI can't fix.
 
 ## The hard bargain
 
