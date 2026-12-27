@@ -621,7 +621,7 @@ article.post a.pcard {
 article.post a.pcard img {
   width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: top center;
   display: block; margin: 0; border: 0; border-radius: 0; max-width: 100%; background: #1e1e18;
-  transform: scale(1.12); transition: transform 520ms cubic-bezier(.2,.8,.2,1);
+  transform: scale(var(--card-scale, 1.12)); transition: transform 520ms cubic-bezier(.2,.8,.2,1);
 }
 .pcard-body { padding: 22px 16px 18px; font-family: var(--sans); flex: 1; }
 article.post .pcard-title {
@@ -645,7 +645,7 @@ article.post .pcard-kicker {
 @media (hover: hover) and (pointer: fine) {
   article.post a.pcard:hover { background: #38382f; background-image: none; color: inherit; }
   article.post a.pcard:hover .pcard-inner { background: #26261f; }
-  article.post a.pcard:hover img { transform: scale(1.18); }
+  article.post a.pcard:hover img { transform: scale(calc(var(--card-scale, 1.12) + .06)); }
 }
 .pgrid .blob { position: absolute; width: 8px; height: 8px; border-radius: 999px; pointer-events: none; transition: background 320ms ease; }
 @media (prefers-reduced-motion: reduce) {
@@ -890,13 +890,24 @@ article.home-feed .section-head h2 { margin-right: auto; }
   white-space: nowrap; opacity: 0; pointer-events: none; z-index: 2;
 }
 .home-feed .modes button:is(:hover,:focus-visible)::after { opacity: 1; transition: opacity .1s 2s; }
+.home-feed .dense:not([hidden]) {
+  display: grid; grid-template-columns: max-content minmax(0, 1fr) max-content; column-gap: 16px;
+}
 article.home-feed .dense a {
-  display: flex; align-items: baseline; gap: 16px; font: 600 16px/1.3 var(--sans); color: var(--ink);
+  text-decoration: none;
+  display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; align-items: baseline;
+  font: 600 16px/1.3 var(--sans); color: var(--ink);
   padding: 10px 0; background: none; border-bottom: 1px solid var(--rule);
 }
+.home-feed .dense a span:first-child { justify-self: start; max-width: 15em; overflow-wrap: anywhere; }
+.home-feed .dense-tagline { font: 400 14px/1.35 var(--serif); color: var(--ink-mute); overflow-wrap: anywhere; }
 .home-feed .dense a span:last-child {
-  flex: none; font-size: 13px; color: var(--ink-mute); font-weight: 400;
-  margin-left: auto; font-variant-numeric: tabular-nums;
+  font-size: 13px; color: var(--ink-mute); font-weight: 400;
+  justify-self: end; font-variant-numeric: tabular-nums;
+}
+@media (max-width: 680px) {
+  .home-feed .dense:not([hidden]) { grid-template-columns: minmax(0, 1fr) max-content; column-gap: 10px; }
+  .home-feed .dense-tagline { grid-column: 1 / -1; grid-row: 2; margin-top: 2px; }
 }
 .home-feed .dense a:hover span:first-child { background: linear-gradient(transparent 40%,var(--sweep) 40%); }
 .home-feed .deck { position: relative; margin-top: 20px; }
@@ -910,7 +921,7 @@ article.home-feed a.pcard { padding: 6px; }
 article.home-feed a.pcard .pcard-media img {
   position: absolute; inset: 0; height: 100%; width: 100%; aspect-ratio: auto; object-position: center;
 }
-article.home-feed a.pcard[href*="/fun/mtrc/"] img { transform: none; object-position: 15% top; }
+article.home-feed a.pcard[href*="/fun/mtrc/"] img { --card-scale: 1; transform-origin: 15% 20%; object-position: 15% top; }
 .home-feed .pcard-body { padding: 12px 11px 15px; }
 article.home-feed .pcard-title { display: block; font-size: 15px; line-height: 1.24; text-wrap: pretty; }
 .home-feed .pcard-name { white-space: normal; overflow-wrap: anywhere; overflow: visible; }

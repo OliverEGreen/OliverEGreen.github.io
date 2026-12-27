@@ -78,9 +78,17 @@ layout: default
         <div class="dense" id="{{ key }}-list" hidden>
             {% for item in entries limit:6 %}
             {% if key == "projects" and forloop.index == 5 %}
-            <a href="https://github.com/OliverEGreen/OliverEGreen.github.io/tree/main/LLM-Learning"><span>LLM-Learning</span><span>2026</span></a>
+            <a href="https://github.com/OliverEGreen/OliverEGreen.github.io/tree/main/LLM-Learning">
+                <span>LLM-Learning</span>
+                <span class="dense-tagline">Hand-building language models from Word2Vec to GPT-2, documented post by post.</span>
+                <span>2026</span>
+            </a>
             {% endif %}
-            <a href="{{ item.url | relative_url }}"><span>{{ item.title | escape }}</span><span>{% if key == "writing" %}{{ item.date | date: "%-d %b %Y" }}{% else %}{{ item.year }}{% endif %}</span></a>
+            <a href="{{ item.url | relative_url }}">
+                <span>{{ item.title | escape }}</span>
+                <span class="dense-tagline">{{ item.tagline | default: item.kicker | escape }}</span>
+                <span>{% if key == "writing" %}{{ item.date | date: "%-d %b %Y" }}{% else %}{{ item.year }}{% endif %}</span>
+            </a>
             {% if key == "projects" and forloop.index == 5 %}{% break %}{% endif %}
             {% endfor %}
         </div>
