@@ -1,22 +1,74 @@
 ---
-title: MTRC Weather Dashboard
+title: MTRC Live
 year: 2026
 start: 2026
-kicker: Weather and tide for rowing on the Medway at Medway Towns Rowing Club, Rochester.
+kicker: A custom weather app for rowers
 image: /assets/images/projects/mtrc/rain.webp
 ---
 
-<p><a href="https://mtrc.live/">mtrc.live</a></p>
+<p>I love going rowing on the Medway, even when the season or the weather’s less than perfect.</p>
 
-<figure>
-    <img class="img-natural" src="{{ '/assets/images/projects/mtrc/rain.webp' | relative_url }}" width="2880" height="3140" alt="Desktop dashboard in dark mode with heavy rain expected and the tide turning during the row">
-</figure>
+<p>I wanted to build an equivalent of Apple’s Weather app in Liquid Glass specifically for rowers and rowing. That way we’d be able to look ahead and get an idea of the best times to go out on the river and which times we should avoid.</p>
 
-<figure style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr)); gap: 16px; align-items: start">
-    <img class="img-natural" src="{{ '/assets/images/projects/mtrc/mobile-rain.webp' | relative_url }}" width="780" height="1866" alt="Phone dashboard in dark mode showing heavy rain and the incoming tide">
-    <img class="img-natural" src="{{ '/assets/images/projects/mtrc/mobile-day.webp' | relative_url }}" width="780" height="1840" alt="Phone dashboard in light mode showing the morning rowing conditions and outgoing tide">
-</figure>
+<p class="play-action"><a class="btn-pill" href="https://mtrc.live/" target="_blank" rel="noopener">Open app <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a></p>
 
-<figure>
-    <img class="img-natural" src="{{ '/assets/images/projects/mtrc/day.webp' | relative_url }}" width="2880" height="2880" alt="Desktop dashboard in light mode showing the tide, wind, waves and hourly forecast on a dry morning">
-</figure>
+<div class="shot-carousel">
+<div class="shot-track" style="gap: 8px">
+    <figure>
+        <img src="{{ '/assets/images/projects/mtrc/rain.webp' | relative_url }}" alt="Desktop at night with heavy rain" loading="lazy">
+        <figcaption>Night. The rain leans with the wind and varies in intensity.</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/mtrc/dawn.webp' | relative_url }}" alt="Phone just before sunrise" loading="lazy">
+        <figcaption>Dawn. Sunrise falls within the selected hour.</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/mtrc/sunset.webp' | relative_url }}" alt="Phone in the golden hour before sunset" loading="lazy">
+        <figcaption>Golden hour. The tide turns just before sunset.</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/mtrc/day.webp' | relative_url }}" alt="Desktop on a clear morning" loading="lazy">
+        <figcaption>Daylight. The sky colour follows the sun over Rochester and the cloud cover.</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/mtrc/score.webp' | relative_url }}" alt="Hourly rowability scores" loading="lazy">
+        <figcaption>Rowability scores each hour out of 100. Here the wind is blowing against the tide.</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/mtrc/single.webp' | relative_url }}" alt="Single scull limits" loading="lazy">
+        <figcaption>Tap a boat to compare wind, gusts and waves with its limits. Here the wind puts a single just into caution.</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/mtrc/tide.webp' | relative_url }}" alt="Tide height selected at 09:20" loading="lazy">
+        <figcaption>Drag across the tide chart to read the predicted height at any point between high and low water.</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/mtrc/pattern.webp' | relative_url }}" alt="Club circulation diagram for an ebb tide" loading="lazy">
+        <figcaption>Tap the circulation pattern to see which route to follow as the tide goes out.</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/mtrc/wind.webp' | relative_url }}" alt="Wind compass over the Medway" loading="lazy">
+        <figcaption>The compass shows the wind relative to the bends in the river and whether it runs with the tide.</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/mtrc/waves.webp' | relative_url }}" alt="Wave heights from Wouldham to Upnor" loading="lazy">
+        <figcaption>Compare estimated wave heights along the river now and 30, 60 or 90 minutes ahead.</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/mtrc/radar.webp' | relative_url }}" alt="Rain forecast playing at 15 minutes ahead" loading="lazy">
+        <figcaption>Play the next hour of rainfall over the estuary. The dot marks the club.</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/mtrc/spills.webp' | relative_url }}" alt="Simulated sewage spills on the Medway" loading="lazy">
+        <figcaption>Simulated spills. The map shows which discharges the tide could carry towards the club during the row.</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/mtrc/moon.webp' | relative_url }}" alt="Moon phases and tidal range" loading="lazy">
+        <figcaption>The moon’s phases and the daily difference between high and low water, a week either side of the selected date.</figcaption>
+    </figure>
+    <figure>
+        <img src="{{ '/assets/images/projects/mtrc/harvest.webp' | relative_url }}" alt="The Harvest Moon explanation" loading="lazy">
+        <figcaption>Tap “Full moon” to reveal its traditional name and where it comes from. This one is the Harvest Moon.</figcaption>
+    </figure>
+</div>
+</div>
