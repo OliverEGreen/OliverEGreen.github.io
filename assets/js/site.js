@@ -471,6 +471,56 @@
     applyHash();
   }
 
+  // Each homepage section keeps its own view and scroll position.
+  document.querySelectorAll('.home-feed section').forEach(function (section) {
+    const deck = section.querySelector('.deck');
+    const grid = deck.querySelector('.pgrid');
+    const list = section.querySelector('.dense');
+    const controls = section.querySelectorAll('[data-mode]');
+
+    function edges() {
+      deck.classList.toggle('start', grid.scrollLeft <= 2);
+      deck.classList.toggle('end', grid.scrollLeft + grid.clientWidth >= grid.scrollWidth - 2);
+      deck.classList.toggle('fits', grid.scrollWidth <= grid.clientWidth + 1);
+    }
+
+    function step(direction) {
+      const cards = Array.from(grid.querySelectorAll('.pcard'));
+      const center = grid.getBoundingClientRect().left + grid.clientWidth / 2;
+      if (direction < 0) cards.reverse();
+      const target = cards.find(function (card) {
+        const bounds = card.getBoundingClientRect();
+        return direction > 0 ? bounds.left > center : bounds.right < center;
+      });
+      const distance = target ? target.getBoundingClientRect().left + target.offsetWidth / 2 - center : direction * grid.scrollWidth;
+      grid.scrollBy({left: distance, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
+    }
+
+    deck.querySelector('.prev').onclick = () => step(-1);
+    deck.querySelector('.next').onclick = () => step(1);
+    grid.addEventListener('scroll', edges, {passive: true});
+    if (window.ResizeObserver) new ResizeObserver(edges).observe(grid);
+    window.addEventListener('resize', edges);
+    edges();
+
+    controls.forEach(function (button) {
+      button.onclick = function () {
+        const asList = button.dataset.mode === 'list';
+        list.hidden = !asList;
+        deck.hidden = asList;
+        controls.forEach(b => b.setAttribute('aria-pressed', String(button === b)));
+        edges();
+      };
+      button.onkeydown = function (event) {
+        if (!['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
+        event.preventDefault();
+        const next = controls[button === controls[0] ? 1 : 0];
+        next.focus();
+        next.click();
+      };
+    });
+  });
+
   // 5) Post-nav back link: randomise the escape text per page load
   var backLink = document.querySelector('.post-nav a.escape-hatch');
   if (backLink) {
@@ -702,10 +752,11 @@
       return c;
     };
     var applyShape = function (card) {
+      var frame = card.closest(".home-feed") ? 6 : FRAME;
       var c = rollCorners(xorshift(card._seed));
       card.style.borderRadius = c.map(function (v) { return v + 'px'; }).join(' ');
       var inner = card.querySelector('.pcard-inner');
-      if (inner) inner.style.borderRadius = c.map(function (v) { return (v === 0 ? 0 : Math.max(2, v - FRAME)) + 'px'; }).join(' ');
+      if (inner) inner.style.borderRadius = c.map(function (v) { return (v === 0 ? 0 : Math.max(2, v - frame)) + 'px'; }).join(' ');
     };
     var cardIndex = 0;
     grids.forEach(function (g) {
@@ -775,21 +826,11 @@
         for (var k = spots.length; k < existing.length; k++) existing[k].remove();
       });
     };
-    // Home grid: show however many cards fill exactly two rows at this width
-    var homeGrid = document.querySelector('.section-projects .pgrid');
-    var trimRows = function () {
-      if (!homeGrid) return;
-      var cards = homeGrid.querySelectorAll('.pcard');
-      var cols = getComputedStyle(homeGrid).gridTemplateColumns.split(' ').length;
-      var max = Math.max(cols * 2, 4);
-      cards.forEach(function (c, i) { c.style.display = i < max ? '' : 'none'; });
-    };
-    trimRows();
     layBlobs();
     var blobRaf = 0;
     var queueBlobs = function () {
       if (blobRaf) return;
-      blobRaf = requestAnimationFrame(function () { blobRaf = 0; trimRows(); layBlobs(); });
+      blobRaf = requestAnimationFrame(function () { blobRaf = 0; layBlobs(); });
     };
     window.addEventListener('resize', queueBlobs);
     if (window.ResizeObserver) {

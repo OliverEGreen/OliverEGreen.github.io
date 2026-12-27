@@ -1,23 +1,21 @@
 ---
 layout: default
 ---
+{% if page.show_all %}
 <section id="writing">
     <div class="section-head">
         <h2>Writing</h2>
-        {% if page.show_all %}
         <div class="filter-toggle" role="group" aria-label="Filter posts">
             <button class="active" data-filter="all">All</button>
             <button data-filter="technical">Technical</button>
             <button data-filter="non-technical">Non-technical</button>
         </div>
-        {% endif %}
-        {% unless page.show_all %}<a class="see-all" href="{{ '/writing/' | relative_url }}">See all <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>{% endunless %}
     </div>
 
     {% assign writing_posts = site.posts | where_exp: "post", "post.fun != true" %}
-    <ul class="post-list"{% unless page.show_all %} data-limit="4"{% endunless %}>
+    <ul class="post-list">
         {% for post in writing_posts %}
-        <li data-kind="{{ post.kind | default: 'technical' }}"{% unless page.show_all %}{% if forloop.index > 4 %} class="hidden"{% endif %}{% endunless %}>
+        <li data-kind="{{ post.kind | default: 'technical' }}">
             <a href="{{ post.url | relative_url }}">
                 <span class="post-date"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %b %Y" }}</time></span>
                 <span class="post-main">
@@ -33,35 +31,60 @@ layout: default
         {% endfor %}
     </ul>
 </section>
-
-{% unless page.show_all %}
-<article class="post section-projects" id="projects">
-    <div class="section-head">
-        <h2>Projects</h2>
-        <a class="see-all" href="{{ '/projects/' | relative_url }}">See all <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
-    </div>
-    <div class="pgrid">
-        {% assign latest = site.projects | where: "section", "work" | where_exp: "pr", "pr.title != 'KOPE Market'" | sort: "order" %}
-        {% for pr in latest limit: 6 %}
-        <a class="pcard" href="{{ pr.url | relative_url }}">
-            <div class="pcard-inner">
-                <div class="pcard-media"><img src="{{ pr.image | relative_url }}" alt="{{ pr.title }}"></div>
-                <div class="pcard-body">
-                    <h3 class="pcard-title"><span class="pcard-name">{{ pr.title }}</span> <span class="cv-year">{{ pr.year }}</span></h3>
-                    <p class="pcard-kicker">{{ pr.kicker }}</p>
-                </div>
+{% else %}
+{% assign writing = site.posts | where_exp: "post", "post.fun != true" %}
+{% assign mtrc = site.fun | where: "title", "MTRC Live" %}
+{% assign ready = site.fun | where: "title", "Ready" %}
+{% assign work = site.projects | where: "section", "work" | sort: "order" %}
+{% assign projects = mtrc | concat: ready | concat: work %}
+{% assign sections = "Writing,Projects" | split: "," %}
+<article class="post home-feed">
+{% for heading in sections %}
+    {% assign key = heading | downcase %}
+    {% if key == "writing" %}
+        {% assign entries = writing %}
+    {% else %}
+        {% assign entries = projects %}
+    {% endif %}
+    <section id="{{ key }}">
+        <div class="section-head">
+            <h2>{{ heading }}</h2>
+            <div class="modes" role="group" aria-label="{{ heading }} layout">
+                <button data-mode="cards" aria-pressed="true" aria-controls="{{ key }}-cards" aria-label="Card view"><svg width="17" height="17" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect width="6" height="6" rx="1.3" x="1" y="1"/><rect width="6" height="6" rx="1.3" x="1" y="9"/><rect width="6" height="6" rx="1.3" x="9" y="1"/><rect width="6" height="6" rx="1.3" x="9" y="9"/></svg></button>
+                <button data-mode="list" aria-pressed="false" aria-controls="{{ key }}-list" aria-label="List view"><svg width="17" height="17" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="1" y="2" width="2" height="2" rx=".5"/><rect x="5" y="2" width="10" height="2" rx=".65"/><rect x="1" y="7" width="2" height="2" rx=".5"/><rect x="5" y="7" width="10" height="2" rx=".65"/><rect x="1" y="12" width="2" height="2" rx=".5"/><rect x="5" y="12" width="10" height="2" rx=".65"/></svg></button>
             </div>
-        </a>
-        {% endfor %}
-        <a class="pcard" href="https://github.com/OliverEGreen/OliverEGreen.github.io/tree/main/LLM-Learning">
-            <div class="pcard-inner">
-                <div class="pcard-media"><img src="{{ '/assets/images/projects/llm-learning.jpg' | relative_url }}" alt="A split-flap departure board misprinting Shakespeare's All the world's a stage"></div>
-                <div class="pcard-body">
-                    <h3 class="pcard-title"><span class="pcard-name">LLM-Learning</span> <span class="cv-year">2026</span></h3>
-                    <p class="pcard-kicker">Hand-building language models from Word2Vec to GPT-2, documented post by post.</p>
-                </div>
+            {% assign archive = "/" | append: key | append: "/" %}
+            <a class="see-all" href="{{ archive | relative_url }}">See all <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="deck start">
+            <div class="pgrid" id="{{ key }}-cards">
+                {% for item in entries limit:4 %}
+                {% assign thumbnail = item.image %}
+                {% if item.post_id == 21 %}{% assign thumbnail = "/assets/images/posts/downing-street-2020.png" %}{% endif %}
+                <a class="pcard" href="{{ item.url | relative_url }}">
+                    <div class="pcard-inner">
+                        {% if thumbnail %}<div class="pcard-media"><img src="{{ thumbnail | relative_url }}" alt=""></div>{% endif %}
+                        <div class="pcard-body">
+                            <h3 class="pcard-title"><span class="pcard-name">{{ item.title | escape }}</span><span class="cv-year">{% if item.year %}{{ item.year }}{% else %}{{ item.date | date: "%Y" }}{% endif %}</span></h3>
+                            <p class="pcard-kicker">{{ item.tagline | default: item.kicker | escape }}</p>
+                        </div>
+                    </div>
+                </a>
+                {% endfor %}
             </div>
-        </a>
-    </div>
+            <button class="shot-btn prev" aria-label="Previous card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg></button>
+            <button class="shot-btn next" aria-label="Next card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 5.5 16 12l-6.5 6.5"/></svg></button>
+        </div>
+        <div class="dense" id="{{ key }}-list" hidden>
+            {% for item in entries limit:6 %}
+            {% if key == "projects" and forloop.index == 5 %}
+            <a href="https://github.com/OliverEGreen/OliverEGreen.github.io/tree/main/LLM-Learning"><span>LLM-Learning</span><span>2026</span></a>
+            {% endif %}
+            <a href="{{ item.url | relative_url }}"><span>{{ item.title | escape }}</span><span>{% if key == "writing" %}{{ item.date | date: "%-d %b %Y" }}{% else %}{{ item.year }}{% endif %}</span></a>
+            {% if key == "projects" and forloop.index == 5 %}{% break %}{% endif %}
+            {% endfor %}
+        </div>
+    </section>
+{% endfor %}
 </article>
-{% endunless %}
+{% endif %}
