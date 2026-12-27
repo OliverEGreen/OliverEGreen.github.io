@@ -909,7 +909,7 @@ article.home-feed .dense a {
   .home-feed .dense:not([hidden]) { grid-template-columns: minmax(0, 1fr) max-content; column-gap: 10px; }
   .home-feed .dense-tagline { grid-column: 1 / -1; grid-row: 2; margin-top: 2px; }
 }
-.home-feed .dense a:hover span:first-child { background: linear-gradient(transparent 40%,var(--sweep) 40%); }
+article.home-feed .dense a:hover { background: rgba(38, 34, 24, .035); }
 .home-feed .deck { position: relative; margin-top: 20px; }
 .home-feed .shot-btn { display: none; }
 .home-feed .pgrid { margin: 0; grid-template-columns: repeat(4,minmax(0,1fr)); }
