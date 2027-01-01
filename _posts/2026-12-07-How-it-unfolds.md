@@ -247,11 +247,11 @@ Later that day, people can be seen anxiously refreshing their phone screens to s
 
 Around teatime, the news finally drops.
 
-Initially, every resident will be entitled to £250 a week. Not nothing. But also not much if it's your only income.
+Initially, every resident will be entitled to £250 a week. Not nothing. But also not much if it's your only income. 
 
 This answer only begets more questions "how can they expect us t-".
 
-Up and down the country, people are outraged. Strangers come together to grumble. But they'll still begrudgingly take the money. What else. And it's up to us to figure out how to make ends meet.
+Up and down the country, people are outraged. Strangers come together to grumble. But they'll still begrudgingly take the money. What else. And it's up to us to figure out how to make ends meet: the first UBI payments would start arriving in two months.
 
 From Number Ten's perspective, this level of spending could never be sustained. At least—not in regular times.
 
@@ -333,21 +333,23 @@ People are encouraged to open up their homes, their spare bedrooms to the homele
 
 ### The social contract
 
-Laid bare, the truth is that most Brits are *kind of okay* with the uneven society we inhabit. We don't love it, but it's clearly tolerated. The fact that it's always been this way means we're willing to squint and not to think about it too hard.
+Laid bare, the truth is that most Brits are *kind of okay* with the uneven society we inhabit. We don't love it. We know it's unfair—but it's clearly tolerated.
 
-When push comes to shove, we know class is mostly a game and that almost nobody is outright starving.
+The fact that it's always been this way means we're willing to squint and not to think about it too hard. When push comes to shove, we know class is mostly a game and hope that almost nobody is outright starving.
 
-But what sweetens this bitter medicine, what makes it tolerable, is that we also believe in the idea of social mobility. It's an unspoken promise: the enterprising among us can get ahead if they're willing to take risks, be clever and produce something of value. If they can pull the rabbit out of the hat.
+What sweetens this bitter situation, what makes it tolerable, is that we also believe in the idea of social mobility. It's an unspoken promise: the enterprising among us can get ahead if they're willing to take risks, be clever and produce something of value.
 
-When the dream of getting ahead and improving one's standing starts to fade, that's when we begin to feel stuck. Unable to climb out of our circumstances.
+If they can pull the rabbit out of the hat. 
 
-With the social contract broken, the glimpses of our uneven lives start to grind on many. We all start to feel a little jealous. 
+But. When the dream of getting ahead and improving one's standing starts to fade: that's when we begin to feel stuck. We become unable to climb out of our circumstances.
 
-Land retains its value. Legal rights to theoretical patches of dirt. It's an idea so ancient that even AI couldn't automate its worth away. Landlords, like everyone else, begin to feel the pinch.
+With the social contract broken, the glimpses of our uneven lives start to grind on many. We all start to feel a little jealous. Frustrations build.
 
-With UBI set so low, rents cave in overnight. New normals are rapidly debated about how much regular people should be paying for rent. Many ask why they should be paying rent at all. *They can't evict all of us!*
+The thing is, land retains its value. Our legal rights to theoretical patches of dirt. As they say: they're not making any more of it. Land ownership is an idea so ancient that even AI couldn't automate its worth away.
 
-Many people struggle to make rent, living month to month. Rumours spread that private harems are springing up in the wealthier parts of outer London. 
+Landlords, like everyone else, begin to feel the pinch. With UBI set so low, rents cave in overnight. Ever fewer people are able to make their old rents. New normals are rapidly debated about how much regular people should be paying for rent. Many ask why they should be paying at all: *They can't evict all of us!*
+
+Increasing numbers of people are living month to month. Rumours spread that private harems are springing up in the wealthier parts of outer London: In desperate times, the old ways re-emerge.
 
 With women recruited via online burner accounts, some people wake up to farewell notes in the kitchen. Some of these offers are real. Others lead straight into trafficking. A husband reads his wife's handwriting. Muffled sounds come from upstairs, the kids are getting out of bed.
 
@@ -357,7 +359,11 @@ Enormous social pressure begins to mount on profiteering landlords and the priva
 
 *"How is any of this fair?" "It's a disgrace!"*
 
-In defiance, the influencers among them use their platforms to clap back. In retrospect, perhaps it was just ragebait for views and clout. But it worked: the grotesque retorts come from casinos, Dubai, megayachts—all the classics. Of course it goes viral. 
+The optics aren't great.
+
+But then it gets worse.
+
+In defiance, a handful of influencers among them use their platforms to clap back (in retrospect, perhaps it was just ragebait for views and clout). But it works: the grotesque retorts come from casinos, Dubai, megayachts—all the classics. Of course it goes viral. 
 
 And it winds up being a painful mistake.
 
@@ -365,39 +371,67 @@ To begin with, a few reckless souls decide to call their bluff: people naturally
 
 It's so easy to ask AI where these people live; the open models will output an exact address in seconds, given all the hours of content these idiots have put out. 
 
-The break-ins begin. The peasants are revolting and the police are too busy to deal with it all. 
+And so the break-ins begin. The peasants are revolting and the police are too busy to deal with it all. Homeowners livestream the burglaries of their own homes from distant iPads. 
 
-Some begin carrying weapons and a small-scale class war begins breaking out. 
+Suddenly, people with money to burn start trying to hide their wealth.
 
-Suddenly, people with money to burn start trying to hide their wealth. Some will move abroad to resorts that are rapidly being knocked up on islands in the Caribbean. Ironically, this only places them in further jeopardy.
+Some will move abroad to resorts that are rapidly being knocked up on islands in the Caribbean. Ironically, this only places them in further jeopardy.
 
 Once they flee, the second and third homes begin getting occupied by the disenfranchised. It's not a mess anybody wants to try and sort out, so the squatters are left alone for now. At least they're looking after the place. 
 
-Food is solvable but the shelter situation remains an uncomfortable subject that nobody really wants to address or think too hard about. The quietly desperate will simply have to improvise the roofs over their heads. There are some deep-seated problems that even a magic AI can't fix.
+Food is solvable but the shelter situation remains an uncomfortable subject that nobody really wants to address or think too hard about. The quietly desperate will simply have to improvise the roofs over their heads.
+
+There are some deep-seated problems that even a magic AI can't fix.
 
 ## The hard bargain
 
-The government announces plans to wind down income tax in a staggered fashion. This would put more money in people's pockets. They fund this by raising corporation taxes. Terms like 'AI windfall' and 'automation tax' get thrown around.
+The government comes back with another update.
 
-Again, this doesn't come for free. The bargain they force upon us is the long shopping list of their favourite demands: digital-only currency, digital ID, some form of constant tracking and biometric data for everyone. It's to "counter fraud", they say. Again, the government seizes its chance. Just like Covid. "Never let a good crisis go to waste."
+They've opted for the shit sandwich. First, the remind everyone that UBI payments are coming imminently and that "the UK is leading the charge" on this issue globally. Sort of—there's a half-truth buried somewhere in that. 
 
-Few believe this excuse but it doesn't matter. With their backs against the wall, people begrudgingly accept these terms. There are always a few hold-outs.
+Now for the filling: in return, the government essentially decides now is the time to force their long shopping list of favourite demands on us. It's now or never, they think, and so the list is extensive.
 
-"It's all a bit totalitarian, isn't it?" Andrew Marr asks a junior minister.
+The big announcements are that cash is going to be wound down and the Pound is going fully digital. Digital national IDs are to be introduced, and everyone using the Internet in the UK will need to be identifiable.
 
-"Well, no, I wouldn't say that."
+It's to "counter fraud", they say. Or "to ensure safety".
 
-"You wouldn't?"
+Again, nobody believes them.
 
-"Well, perhaps. Mildly."
+As they say: "Never let a good crisis go to waste".
 
-"Mildly totalitarian?"
+There's one final announcement: they're unveiling plans to wind down income tax in a staggered fashion. Ultimately, they expect it might go away completely. 
 
-"Well, it's just the hand we've been dealt, isn't it?"
+It's true, this would put more money in *some* people's pockets. They're planning fund this by raising corporation taxes: Terms like 'AI windfall' and 'automation tax' get thrown around. Again, lots of self-congratulatory back-patting.
 
-With food on the table but housing still up in the air, some semblance of stability can be found. It buys everyone some time. Social mobility grinds to a halt. People are largely stuck in stasis for a while. They let out an apprehensive sigh of relief.
+Regular people, with their backs against the wall, people begrudgingly accept these terms. As ever, there are always a few hold-outs.
 
-The country has survived, people have accepted extraordinary concessions, and nobody quite knows what they've signed up for.
+----
+
+On the next morning's political talk show, an inexperienced junior minister is sacrificed to the lions. The host-in-command leans in, one eyebrow raised:
+
+"Bringing in all these controls at once—it's all a bit totalitarian, isn't it?"
+
+"Well, no, I wouldn't say that...", huffs the minister.
+
+"You wouldn't? Things that were legal only two days ago are suddenly being kept under lock and key by central government. Is that *not* totalitarian?"
+
+"Look. Only mildly."
+
+"*Mildly totalitarian!?*"
+
+"Well, it's just the—"
+
+Too late. Fucked it.
+
+In that moment a rising political career runs into a brick wall. The soundbite goes viral. "Mildly totalitarian" becomes one of those silly Westminster catchphrases that lives on forever. Heads roll. 
+
+----
+
+As 2029 draws to a close, food is on the table. Housing is still up in the air, oddly suspended like a Looney Toons character that's ran off a cliff's edge.
+
+Between these situations, an uneasy semblance of stability can be found. Some let out an apprehensive sigh of relief.
+
+The country has survived, people have accepted extraordinary concessions, and nobody quite knows what they've signed up for. The 2020s was a wilder ride than any of us had imagined.
 
 # Part 2. After the flood
 
